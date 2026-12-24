@@ -11,6 +11,7 @@
   "scripts": {
     "dev": "npm run content:manifest && vite",
     "content:manifest": "node scripts/generate-question-manifest.js",
+    "content:verify-listening": "node scripts/verify-listening.js",
     "content:pull": "node scripts/pull-content.js",
     "content:publish": "node scripts/publish-content.js",
     "build": "npm run content:manifest && vite build && node scripts/check-bundle-size.js",
