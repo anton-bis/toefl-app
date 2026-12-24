@@ -644,6 +644,13 @@
 - **发布**：`content:publish` → 变更 **5 包**（catalog + 10-14/17/25 + 09-23 修正）→ manifest **`0b5262075f65…`（61 包，约 1152.4MB）**；自动派发 `content-oss-mirror` run `43615050645` **success**；**61/61 `ossUrl` 匿名 200 且 size 一致**；OSS 指针已更新。
 - **客户端**：线上已是最新；客户端下次启动/内容检查即可获取，本次未启动测试窗口。
 
+### 3.39 2026-12-24 — 口语 L&R 转写校正 + 听力媒体校验脚本收尾
+
+- **提交（develop）**：`fix(speaking)` 同步 12 套真题口语 L&R 转写（与 `D:\托福题库\口语` 源文本一致）并恢复 2 段独立音频引用（07-19 q3 `digital-textbooks.mp3`、07-29 q7 `q7-pretty-ribbon.mp3`）；`feat(scripts)` 将根目录临时脚本收编为 `scripts/verify-listening.js`（`npm run content:verify-listening`）；文档提交本条记录。
+- **范围**：07-05、07-08、07-13、07-16、07-18、07-19、07-29、08-22、09-05、10-14、10-17、10-25 的 `speaking-*.md`，共 23 行转写修正，全部与源盘口语文本逐句比对一致；新增引用的 2 个 mp3 在对应目录已存在。
+- **校验**：`content:manifest` **232 documents**、`warnings` 空；`node --test tests/content/content.test.js` **260 pass**；`npm run lint` 干净；`verify-listening` 抽查目标日期均 `errors 0 / missing 0`。
+- **状态/待办**：未 `content:publish`（本次只收尾源码与脚本，线上内容包待发布窗口执行）。
+
 ---
 
 ## 4. 附：分支 / 版本 / 内容 速查
