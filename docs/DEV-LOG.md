@@ -26,7 +26,7 @@
 - **当前 checkout 分支**：`develop`（= 完整发布线，含 license；package.json version = **1.10.2**）；`release/v1.7.5`（无 license 历史线）已同步内容/文档，version 仍 1.7.8（不打 tag）
 - **GitHub 远端对齐**：`develop`、`release/v1.7.5`、`master`、`content` 均已 push（HEAD==远端）
 - **最新正式版**：**v1.10.2**（2026-10-17，从 develop 发布，含 license）：Official Tests 支持「最新在前/最早在前」切换（偏好跨重启保存，默认最新在前）；后台题库更新完成后顶部提示（6s 自动消失、可关闭、考试中不显示），并在降序时把 Official 分页重置到第 1 页。三平台打包 + OSS 自动镜像成功（OSS feed = 1.10.2）
-- **内容 OSS 镜像已上线（方案 B 落地）**：最新 manifest `0b5262075f65…`（**61 packs，约 1152.4MB**，含 2026-05-24/29、2026-06、2026-07 十套、2026-08（08/12/19/22/26/30）、2026-09（02/05/13/19/23/30）、2026-10（14/17/25）四科；含逐题音频、时间戳与阅读完形修正；`minAppVersion=1.10.0`）全部 pack 带 `ossUrl` 且匿名 `curl -I` 200、size 一致；OSS `releases/content/manifest.json` 指针与 `releases/content/<前12>/` 目录均匿名可读。上传由 `content-oss-mirror.yml`（workflow_dispatch，repo secrets）执行；**2026-09-12 起发布脚本在本地镜像不可用时自动派发该 workflow**（详见 §3.12）。**S1/S2/S3 真实客户端 E2E 全部 PASS**（详见 §3.10）
+- **内容 OSS 镜像已上线（方案 B 落地）**：最新 manifest `809b3003cbf7…`（**61 packs，约 1152.4MB**，含 2026-05-24/29、2026-06、2026-07 十套、2026-08（08/12/19/22/26/30）、2026-09（02/05/13/19/23/30）、2026-10（14/17/25）四科；含逐题音频、时间戳、阅读完形修正与口语 L&R 转写校正；`minAppVersion=1.10.0`）全部 pack 带 `ossUrl` 且匿名 `curl -I` 200、size 一致；OSS `releases/content/manifest.json` 指针与 `releases/content/<前12>/` 目录均匿名可读。上传由 `content-oss-mirror.yml`（workflow_dispatch，repo secrets）执行；**2026-09-12 起发布脚本在本地镜像不可用时自动派发该 workflow**（详见 §3.12）。**S1/S2/S3 真实客户端 E2E 全部 PASS**（详见 §3.10）
 - **重要状态**：Web 已上线 + license 激活互通 v1.8.0+；**app 更新源与内容更新源均已 OSS 优先、GitHub 兜底**（国内直连）。重心转真实 E2E（见 §3.9）
 - **真题发布进度**：`2026-05-24/29`、`2026-06-07/08/22/24/29`、`2026-07-04…10 套`、`2026-08-08/12/19/22/26/30`、`2026-09-02/05/13/19/23/30`、`2026-10-14/17/25` 均已发布（见 §3.17/§3.21/§3.23/§3.25/§3.27/§3.30/§3.32/§3.36/§3.38）；部分 `<!-- 推测项 -->` 待人工核对。注：6.7 与 07-25、6.8 与 07-11 为整份重复内容（见 §3.31）。
 - **未完成事项 / 待办**：
@@ -651,6 +651,13 @@
 - **校验**：`content:manifest` **232 documents**、`warnings` 空；`node --test tests/content/content.test.js` **260 pass**；`npm run lint` 干净；`verify-listening` 抽查目标日期均 `errors 0 / missing 0`。
 - **状态/待办**：未 `content:publish`（本次只收尾源码与脚本，线上内容包待发布窗口执行）。
 
+### 3.40 2026-12-24 — 发布口语 L&R 转写校正（manifest 809b3003cbf7）
+
+- **背景**：§3.39 的口语转写校正（12 套、23 行）与 2 段独立音频引用已入库但未发布；本次打包上线。
+- **预检**：`content:manifest` **232 documents**；`content:verify-listening` 全部日期 `errors 0 / missing 0`；媒体 5983 引用、0 真实缺失（`reading/2026-08-30` 两处仍为答案行误报）；lint 干净；node 364 pass/1 skip + vitest 207 pass。
+- **发布**：`content:publish` → 变更 **13 包**（catalog + 07-05/07-08/07-13/07-16/07-18/07-19/07-29/08-22/09-05/10-14/10-17/10-25 口语包）→ manifest **`809b3003cbf7…`（61 包）**；自动派发 `content-oss-mirror` run `51532823171` **success**；**61/61 `ossUrl` 匿名 200 且 size 一致**；OSS 指针已更新。
+- **客户端**：线上已是最新；客户端下次启动/内容检查即可获取。
+
 ---
 
 ## 4. 附：分支 / 版本 / 内容 速查
@@ -660,7 +667,7 @@
 | `develop` | 完整开发线（含 license，正式发布线） | 1.10.2 | 8bc7fe1（+ 文档提交） |
 | `release/v1.7.5` | 可发布线（无 license，历史） | 1.7.8 | 内容/文档同步 |
 | `master` | 默认分支（含 OSS CI workflow） | 1.7.1 | 392d7d6 |
-| `content` | 内容 manifest（自动生成，勿手改；已带 ossUrl） | — | 0b5262075f65 manifestId（61 packs，minApp 1.10.0） |
+| `content` | 内容 manifest（自动生成，勿手改；已带 ossUrl） | — | 809b3003cbf7 manifestId（61 packs，minApp 1.10.0） |
 
 | tag | 日期 | 内容摘要 |
 |---|---|---|
