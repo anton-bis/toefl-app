@@ -1,16 +1,15 @@
 {
   "schemaVersion": 1,
-  "manifestId": "0b5262075f65c2311096596cfad1e1dff8552b48e7fd234ee6b7d30d776927cb",
-  "publishedAt": "2026-11-14T16:19:44.254Z",
+  "manifestId": "809b3003cbf74af3eb1bd99f4ba6d33be823c257175419c77f7b499f9e379a21",
+  "publishedAt": "2026-12-24T07:07:04.512Z",
   "minAppVersion": "1.10.0",
   "packs": [
     {
       "id": "catalog",
-      "contentHash": "28b850dbd3e91e2edca8fbfb541ba3ed79d9208408e1203729e8040a937175df",
-      "archiveHash": "9bd7ecb817a2a6137eae0aea0ef44d557d14e5079fb9452c487a2aeaa57a8ed8",
-      "size": 23592,
-      "url": "https://v6.gh-proxy.org/https://github.com/anton-bis/toefl-app/releases/download/content-0b5262075f65/catalog-28b850dbd3e9.zip",
-      "ossUrl": "https://justtofu-downloads.oss-cn-hangzhou.aliyuncs.com/releases/content/0b5262075f65/catalog-28b850dbd3e9.zip"
+      "contentHash": "b8729e21104bbfe08663222ddeeb5bda12ca179fa3ad1cbe1eabc17fbbc07c73",
+      "archiveHash": "0e13a0a2b2a5ea50f7eb14e98d172b58d6c4ffe8722d1e70618ca8dfd915b98c",
+      "size": 23603,
+      "url": "https://v6.gh-proxy.org/https://github.com/anton-bis/toefl-app/releases/download/content-809b3003cbf7/catalog-b8729e21104b.zip"
     },
     {
       "id": "tpo-01",
@@ -286,19 +285,17 @@
     },
     {
       "id": "tpo-2026-07-05",
-      "contentHash": "aa6370cc473264d6137372af69f6ed11186f868474c36ce4db46edd44b252dba",
-      "archiveHash": "95f3e7031eb5980ec84914b6ea340fddac5ca32ede1d52ffb667cebe134274df",
-      "size": 15049219,
-      "url": "https://v6.gh-proxy.org/https://github.com/anton-bis/toefl-app/releases/download/content-93fc3c9691d0/tpo-2026-07-05-aa6370cc4732.zip",
-      "ossUrl": "https://justtofu-downloads.oss-cn-hangzhou.aliyuncs.com/releases/content/93fc3c9691d0/tpo-2026-07-05-aa6370cc4732.zip"
+      "contentHash": "fa8777604c27c06283e68fd07424c5c4556b5dc8bd95faec4e411e48bfa72e36",
+      "archiveHash": "d7b4829470d585c970ef5d497ce9d007655f9e950492ff7933c17737fa2ce24f",
+      "size": 15220852,
+      "url": "https://v6.gh-proxy.org/https://github.com/anton-bis/toefl-app/releases/download/content-809b3003cbf7/tpo-2026-07-05-fa8777604c27.zip"
     },
     {
       "id": "tpo-2026-07-08",
-      "contentHash": "24f136ed756a5fd7cb874562f6b592bcda4dc0ddfcbead6343d60d2df26b8599",
-      "archiveHash": "bd3313601b796c77ba64d6e9867b0d4247494d6ce538504a103c5e0dd6c36442",
+      "contentHash": "87ed5f8e2a2755d34c12b5e019459c7e745cc4825f3c580768e5468d7116353d",
+      "archiveHash": "4538af5dffd1eaf74a416d5a3c535e51caa93aa1e6614c5412b8d68c24217424",
       "size": 31409628,
-      "url": "https://v6.gh-proxy.org/https://github.com/anton-bis/toefl-app/releases/download/content-93fc3c9691d0/tpo-2026-07-08-24f136ed756a.zip",
-      "ossUrl": "https://justtofu-downloads.oss-cn-hangzhou.aliyuncs.com/releases/content/93fc3c9691d0/tpo-2026-07-08-24f136ed756a.zip"
+      "url": "https://v6.gh-proxy.org/https://github.com/anton-bis/toefl-app/releases/download/content-809b3003cbf7/tpo-2026-07-08-87ed5f8e2a27.zip"
     },
     {
       "id": "tpo-2026-07-11",
@@ -310,35 +307,31 @@
     },
     {
       "id": "tpo-2026-07-13",
-      "contentHash": "49594f9df2d76d21c1957e27b023eb597edc49a7a4bb64f11659ec9b0baebf38",
-      "archiveHash": "16351e5653615db927a24443c1ed6826ca9af46b7a30ea5ecd5d716192d3ddf1",
-      "size": 18595747,
-      "url": "https://v6.gh-proxy.org/https://github.com/anton-bis/toefl-app/releases/download/content-f770b902e3f8/tpo-2026-07-13-49594f9df2d7.zip",
-      "ossUrl": "https://justtofu-downloads.oss-cn-hangzhou.aliyuncs.com/releases/content/f770b902e3f8/tpo-2026-07-13-49594f9df2d7.zip"
+      "contentHash": "1f5f04012f4d2b884e7779cfe06fa41cd98548d376e9e9301f268611f74eefde",
+      "archiveHash": "2dea5e92ebcd5dd19cac3dca1ca324bb69fff4381847cc4d4aa73e08ec579fe3",
+      "size": 18614873,
+      "url": "https://v6.gh-proxy.org/https://github.com/anton-bis/toefl-app/releases/download/content-809b3003cbf7/tpo-2026-07-13-1f5f04012f4d.zip"
     },
     {
       "id": "tpo-2026-07-16",
-      "contentHash": "cd4fa4cad73c9b96e7df005d76b1520d5a0a1ef97f44c7e7d70425754ee13edb",
-      "archiveHash": "f5bbe55af1d70bd0bc569abc1d623fab089fe8bc8800fe60002c553e71192c4a",
-      "size": 19656077,
-      "url": "https://v6.gh-proxy.org/https://github.com/anton-bis/toefl-app/releases/download/content-93fc3c9691d0/tpo-2026-07-16-cd4fa4cad73c.zip",
-      "ossUrl": "https://justtofu-downloads.oss-cn-hangzhou.aliyuncs.com/releases/content/93fc3c9691d0/tpo-2026-07-16-cd4fa4cad73c.zip"
+      "contentHash": "04861473902dfd20e07cce8d4e5d738219f46a085093104445cddb352886204f",
+      "archiveHash": "e9e4183fafea82b2c842567ec591bc0cf8a7688d6cc4302c6df28248886473f4",
+      "size": 19720460,
+      "url": "https://v6.gh-proxy.org/https://github.com/anton-bis/toefl-app/releases/download/content-809b3003cbf7/tpo-2026-07-16-04861473902d.zip"
     },
     {
       "id": "tpo-2026-07-18",
-      "contentHash": "ecfbff6462ffaa625d170c3d9a8ec25bb336ddd84434340a4f9ac14372b24f74",
-      "archiveHash": "246cdcc97ef63c07b7548b0a9b6308f630aab0b3261e9f663ae9afe5b29c75ec",
-      "size": 23622060,
-      "url": "https://v6.gh-proxy.org/https://github.com/anton-bis/toefl-app/releases/download/content-93fc3c9691d0/tpo-2026-07-18-ecfbff6462ff.zip",
-      "ossUrl": "https://justtofu-downloads.oss-cn-hangzhou.aliyuncs.com/releases/content/93fc3c9691d0/tpo-2026-07-18-ecfbff6462ff.zip"
+      "contentHash": "25ac16a4c9269e14cf7922e391768060bd482f3d2e923aa3a75fd4b7a2befa90",
+      "archiveHash": "8d182031d168c094390669bcd6abaa9f0aa25e79abd8b40f8326e334fa657fa1",
+      "size": 23622063,
+      "url": "https://v6.gh-proxy.org/https://github.com/anton-bis/toefl-app/releases/download/content-809b3003cbf7/tpo-2026-07-18-25ac16a4c926.zip"
     },
     {
       "id": "tpo-2026-07-19",
-      "contentHash": "0154af9321fef699b716ad49e8238c2f45939e2a361864e6f775435eedfb91e8",
-      "archiveHash": "8e0bbb15cc2c4c0086e1d0f74a71f9371957830d87bde4d7df1af1a27486784f",
-      "size": 26997157,
-      "url": "https://v6.gh-proxy.org/https://github.com/anton-bis/toefl-app/releases/download/content-db05fe24269a/tpo-2026-07-19-0154af9321fe.zip",
-      "ossUrl": "https://justtofu-downloads.oss-cn-hangzhou.aliyuncs.com/releases/content/db05fe24269a/tpo-2026-07-19-0154af9321fe.zip"
+      "contentHash": "9933c7acbe4c7baf8ebda4ee77751bf96d776b218492fe58698c29935eb34f71",
+      "archiveHash": "51243fa29afc922dc2372c9fcfee4666ca2e1caefe870dd9d1a3907661630ceb",
+      "size": 27042253,
+      "url": "https://v6.gh-proxy.org/https://github.com/anton-bis/toefl-app/releases/download/content-809b3003cbf7/tpo-2026-07-19-9933c7acbe4c.zip"
     },
     {
       "id": "tpo-2026-07-25",
@@ -350,11 +343,10 @@
     },
     {
       "id": "tpo-2026-07-29",
-      "contentHash": "d8b64967730eaeac0fdfbdffa6415ef878f21a1df60c185ec48c7d25f1c92a85",
-      "archiveHash": "67633dc38e8427445d56b4bf589d9f574f2ddb3f7daa4c6f1b5a8c2d4192e3b3",
-      "size": 27122554,
-      "url": "https://v6.gh-proxy.org/https://github.com/anton-bis/toefl-app/releases/download/content-93fc3c9691d0/tpo-2026-07-29-d8b64967730e.zip",
-      "ossUrl": "https://justtofu-downloads.oss-cn-hangzhou.aliyuncs.com/releases/content/93fc3c9691d0/tpo-2026-07-29-d8b64967730e.zip"
+      "contentHash": "867903be47f1821144876cbe7c6841c013c8b82fbb1b0c7a3730fa0cf7f80b9c",
+      "archiveHash": "2f7cdda51283e4505186cecaea00ba69566daaaf540c7c6a2fe5cd81285e0e19",
+      "size": 27189334,
+      "url": "https://v6.gh-proxy.org/https://github.com/anton-bis/toefl-app/releases/download/content-809b3003cbf7/tpo-2026-07-29-867903be47f1.zip"
     },
     {
       "id": "tpo-2026-08-08",
@@ -382,11 +374,10 @@
     },
     {
       "id": "tpo-2026-08-22",
-      "contentHash": "f29277dfcd8e90f6858a18894e6cbb09f93922141fa3e2dcb6dd5f3a1a617bb8",
-      "archiveHash": "3a7b020d0aa89a4060be9db475d9c7ff506b6743d87febe9c935f4e8d032a04c",
-      "size": 14367762,
-      "url": "https://v6.gh-proxy.org/https://github.com/anton-bis/toefl-app/releases/download/content-e8643249afbb/tpo-2026-08-22-f29277dfcd8e.zip",
-      "ossUrl": "https://justtofu-downloads.oss-cn-hangzhou.aliyuncs.com/releases/content/e8643249afbb/tpo-2026-08-22-f29277dfcd8e.zip"
+      "contentHash": "b5113c41185633b9e69caadbc13bac5af935cd7d256fa0c45b1971a4ddf07675",
+      "archiveHash": "08f643f1e73e49ba26f1a637f1718d30d7f7052f84135ff44914974efebcd2d7",
+      "size": 14352779,
+      "url": "https://v6.gh-proxy.org/https://github.com/anton-bis/toefl-app/releases/download/content-809b3003cbf7/tpo-2026-08-22-b5113c411856.zip"
     },
     {
       "id": "tpo-2026-08-26",
@@ -414,11 +405,10 @@
     },
     {
       "id": "tpo-2026-09-05",
-      "contentHash": "f5e7aa4bd8c4a87db4c38a326a2e63385325411ae26b18fb5ca40cdbebbd17eb",
-      "archiveHash": "c9e38eaf740afaf835dbb654809daaea0e64081444a7950ea00a55ae4065ea90",
+      "contentHash": "8c7e981cc1ab59255d3ccde2e48c585af2a0d8e0a65afc40d548b8fa712255d7",
+      "archiveHash": "67a6381acc62eef2e245f490bc0204b16fa6db4f6c8373525ffef64e45e366f9",
       "size": 41306219,
-      "url": "https://v6.gh-proxy.org/https://github.com/anton-bis/toefl-app/releases/download/content-93fc3c9691d0/tpo-2026-09-05-f5e7aa4bd8c4.zip",
-      "ossUrl": "https://justtofu-downloads.oss-cn-hangzhou.aliyuncs.com/releases/content/93fc3c9691d0/tpo-2026-09-05-f5e7aa4bd8c4.zip"
+      "url": "https://v6.gh-proxy.org/https://github.com/anton-bis/toefl-app/releases/download/content-809b3003cbf7/tpo-2026-09-05-8c7e981cc1ab.zip"
     },
     {
       "id": "tpo-2026-09-13",
@@ -454,27 +444,24 @@
     },
     {
       "id": "tpo-2026-10-14",
-      "contentHash": "0f0fab7f99c79ef335ded1ad02eb74a0dd3084d53b5c86e42bf1cc897826c041",
-      "archiveHash": "90d9a15a07096acaa86d8678fbef780a13dd529ceba10ddf883b2831857083d2",
-      "size": 15561813,
-      "url": "https://v6.gh-proxy.org/https://github.com/anton-bis/toefl-app/releases/download/content-0b5262075f65/tpo-2026-10-14-0f0fab7f99c7.zip",
-      "ossUrl": "https://justtofu-downloads.oss-cn-hangzhou.aliyuncs.com/releases/content/0b5262075f65/tpo-2026-10-14-0f0fab7f99c7.zip"
+      "contentHash": "c69574ff6a6d79992d33c4f0ba87069f73a88c801ff7f4ee9f01e9490fe90bf5",
+      "archiveHash": "68c7bca7072cdd8d88851df9d578821e19a3fca62e17226c9181521ea664c3ed",
+      "size": 15561810,
+      "url": "https://v6.gh-proxy.org/https://github.com/anton-bis/toefl-app/releases/download/content-809b3003cbf7/tpo-2026-10-14-c69574ff6a6d.zip"
     },
     {
       "id": "tpo-2026-10-17",
-      "contentHash": "de17f2380903619f05191000c062660ce730ccdef2043967f4ecfbfac32ad61e",
-      "archiveHash": "d97e20fd240408afd3ab9d4be5097ca98aa43da52210fd1ff8f6944d21f27e38",
-      "size": 17524693,
-      "url": "https://v6.gh-proxy.org/https://github.com/anton-bis/toefl-app/releases/download/content-0b5262075f65/tpo-2026-10-17-de17f2380903.zip",
-      "ossUrl": "https://justtofu-downloads.oss-cn-hangzhou.aliyuncs.com/releases/content/0b5262075f65/tpo-2026-10-17-de17f2380903.zip"
+      "contentHash": "4fa46339a4000e9f5cd80f1c76947f45d453a350ec8f6cbda4b553b074338943",
+      "archiveHash": "c3bff0d6be3942c2bcebb80b682ef5e25c20d3845f04b9c7200902a4175b9898",
+      "size": 17547115,
+      "url": "https://v6.gh-proxy.org/https://github.com/anton-bis/toefl-app/releases/download/content-809b3003cbf7/tpo-2026-10-17-4fa46339a400.zip"
     },
     {
       "id": "tpo-2026-10-25",
-      "contentHash": "c89788142674e32e4edef782a41a966b138aca2bb3e8ae6b2721a7934172bdb8",
-      "archiveHash": "ee9eba8be4f7fceb8c03e96a4c43d9c58449ba5b4c90667bb620b5eaee2ff383",
-      "size": 23041169,
-      "url": "https://v6.gh-proxy.org/https://github.com/anton-bis/toefl-app/releases/download/content-0b5262075f65/tpo-2026-10-25-c89788142674.zip",
-      "ossUrl": "https://justtofu-downloads.oss-cn-hangzhou.aliyuncs.com/releases/content/0b5262075f65/tpo-2026-10-25-c89788142674.zip"
+      "contentHash": "4cdc2d1bf5e8686482d2f00aa31fdfe294aec59ccff4e4a4b181dfefb7d0373b",
+      "archiveHash": "efc8fa984e4c72658600a9b81d7ba33165f340c40584c3031a1798f3c8ef73bf",
+      "size": 23041168,
+      "url": "https://v6.gh-proxy.org/https://github.com/anton-bis/toefl-app/releases/download/content-809b3003cbf7/tpo-2026-10-25-4cdc2d1bf5e8.zip"
     },
     {
       "id": "vocabulary",
