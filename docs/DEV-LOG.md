@@ -675,6 +675,15 @@
 - **验证**：`npm run lint` 通过；`npm test` node **366 pass / 1 skip** + vitest **207 pass**；`npm run build` 通过（bundle check passed）。
 - **提交**：`fb5ca23` `fix(license): keep background renewal checks scheduled`（develop，未 push）。
 
+### 3.43 2026-12-25 — 桌面端交卷快照落盘与失败重试修复
+
+- **问题**：桌面端交卷只创建一次性的 `attempt:finalize` 异步写入，完成草稿仍留在 renderer 的 300ms 防抖缓存中；若 finalize 失败会提示「落盘失败」但已完成的缓存被清掉、也没有重试，下一次保存草稿可能覆盖恢复数据。主进程 finalize 先写不可变 pending 再删 active 草稿，两步不在同一个事务中，删除失败会留下已完成但恢复时仍显示进行中的草稿。
+- **契约（文档先行）**：在 `docs/database-design-v2.md` §20.2.1 明确：交卷先立即保存含最新答案的完整完成快照；`attempt:finalize` 在一个 SQLite 事务中幂等写 pending 并只删除同 `session_key` + `client_attempt_id` 的草稿（保留较新重做草稿）；renderer 冻结待落盘 attempt 快照，失败退避重试，成功后仅在当前仍是同 attempt 时清缓存；`flushLocalWrites` 必须立即重试未成功的 finalize，失败不得向下报告成功。强制终止仍可恢复全部答案，但不保证回到 completed；云端上传不在该本地事务范围内。
+- **修复**：`src/vue/platform/localPersistence.js` 新增按 `client_attempt_id` 的待 finalize 队列（1/3/10/30s 退避、同 attempt 复用 in-flight Promise、停止定时器但重试 flush 时立即尝试）；`src/vue/stores/exam.js` 的 `complete()` 先保存完成快照再入队，重复 complete 不重写完成时间，成功后按 attempt 校验清缓存；`electron/services/database-worker.js` 将 pending INSERT 和条件 DELETE 包进同一事务。无新表、无迁移。
+- **测试**：`tests/vue/exam-core.test.js` 新增四个用例（首次失败后的 completed 快照保留与定时重试、显式 flush 失败不报成功且可恢复、重复 complete 幂等、旧 attempt 重试不误删新尝试）；`tests/electron/database.test.js` 新增 completed 草稿恢复后应成为 pending、旧 finalize 不得删除同会话较新草稿两用例。针对修复前代码先确认 RED，再实现转绿。
+- **验证**：`pnpm lint` 通过；`pnpm test` node **368 pass / 1 skip / 0 fail**、vitest **211 pass**（20 个测试文件）；`pnpm build` 通过（manifest 232 documents，Vite 136 modules，bundle check passed）。
+- **提交**：`54bec1f` `fix(persistence): make desktop attempt finalization durable`（develop，未 push）。
+
 ---
 
 ## 4. 附：分支 / 版本 / 内容 速查
