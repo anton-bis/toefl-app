@@ -348,6 +348,78 @@ test('finalizing an attempt writes an immutable pending snapshot', async () => {
   });
 });
 
+test('finalizing an attempt atomically removes its matching draft without hiding the pending snapshot', async () => {
+  await withStorage(async storage => {
+    const attemptId = '01ABCDEFGHJKLMNPQRSTVWXYZ';
+    const session = {
+      tpoId: '01',
+      section: 'reading',
+      clientAttemptId: attemptId,
+      documentKey: 'tpo-01-reading',
+      documentHash: 'a'.repeat(64),
+      contentManifestId: 'b'.repeat(64),
+      contentSchemaVersion: 1,
+      status: 'completed',
+      answers: { q1: 'A', q2: 'C' },
+      completedAt: 400,
+      updatedAt: 400
+    };
+    await storage.dispatch('exam:save', { ...session, id: 'tpo-01-reading' });
+    await storage.dispatch('attempt:finalize', { session });
+
+    const boot = await storage.dispatch('bootstrap', {});
+    const sessionAtKey = boot.examSessions.find(
+      value => value.tpoId === '01' && value.section === 'reading'
+    );
+    assert.equal(sessionAtKey.status, 'completed');
+    assert.equal(sessionAtKey.clientAttemptId, attemptId);
+    assert.deepEqual(sessionAtKey.answers, { q1: 'A', q2: 'C' });
+    assert.equal(
+      boot.examSessions.filter(value => value.tpoId === '01' && value.section === 'reading').length,
+      1
+    );
+    assert.equal((await storage.request('attempt:list', {})).length, 1);
+  });
+});
+
+test('a late finalize for an old attempt never deletes a newer draft in the same section', async () => {
+  await withStorage(async storage => {
+    const oldSession = {
+      tpoId: '01',
+      section: 'reading',
+      clientAttemptId: '01ABCDEFGHJKLMNPQRSTVWXYZ',
+      status: 'completed',
+      answers: { q1: 'A' },
+      completedAt: 400,
+      updatedAt: 400
+    };
+    const newSession = {
+      ...oldSession,
+      clientAttemptId: '02ABCDEFGHJKLMNPQRSTVWXYZ',
+      status: 'in-progress',
+      answers: { q1: 'D' },
+      completedAt: null,
+      startedAt: 500,
+      updatedAt: 500
+    };
+    await storage.dispatch('exam:save', { ...oldSession, id: 'tpo-01-reading' });
+    await storage.dispatch('exam:save', { ...newSession, id: 'tpo-01-reading' });
+    await storage.dispatch('attempt:finalize', { session: oldSession });
+
+    const boot = await storage.dispatch('bootstrap', {});
+    const draft = boot.examSessions.find(
+      value => value.tpoId === '01' && value.section === 'reading'
+    );
+    assert.equal(draft.status, 'in-progress');
+    assert.equal(draft.clientAttemptId, newSession.clientAttemptId);
+    assert.deepEqual(draft.answers, { q1: 'D' });
+
+    const attempts = await storage.request('attempt:list', {});
+    assert.equal(attempts.length, 1);
+    assert.equal(attempts[0].clientAttemptId, oldSession.clientAttemptId);
+  });
+});
+
 test('a legacy v1 database is upgraded in place without losing data', async () => {
   const directory = await fs.mkdtemp(path.join(os.tmpdir(), 'toefl-data-test-'));
   const databasePath = path.join(directory, 'toefl-data.sqlite');

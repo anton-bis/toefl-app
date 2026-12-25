@@ -1,12 +1,17 @@
 import { defineComponent, ref } from 'vue';
 import { mount } from '@vue/test-utils';
 import { createPinia, setActivePinia } from 'pinia';
-import { beforeEach, describe, expect, it, vi } from 'vitest';
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import {
   examStorageKey,
   pruneCompletedExamHistory,
+  readExamSession,
   useExamStore
 } from '../../src/vue/stores/exam.js';
+import {
+  configureDesktopPersistence,
+  flushLocalWrites
+} from '../../src/vue/platform/localPersistence.js';
 import { SETTINGS_STORAGE_KEY, useSettingsStore } from '../../src/vue/stores/settings.js';
 import {
   formatExamTime,
@@ -327,6 +332,177 @@ describe('generic answer comparison', () => {
       'complete-words',
       'complete-words'
     ]);
+  });
+});
+
+describe('desktop attempt finalization', () => {
+  beforeEach(() => {
+    vi.useFakeTimers();
+    vi.spyOn(console, 'warn').mockImplementation(() => {});
+  });
+
+  afterEach(() => {
+    vi.restoreAllMocks();
+  });
+
+  function desktopStorage(finalize) {
+    const save = vi.fn().mockResolvedValue(true);
+    const remove = vi.fn().mockResolvedValue(true);
+    window.electronAPI = {
+      data: {
+        attempt: { finalize },
+        exam: { save, delete: remove },
+        settings: { set: vi.fn().mockResolvedValue(true) }
+      }
+    };
+    configureDesktopPersistence();
+    return { save, remove };
+  }
+
+  it('persists final answers before finalizing and retries a failed finalize to completion', async () => {
+    const finalize = vi
+      .fn()
+      .mockRejectedValueOnce(new Error('database is busy'))
+      .mockResolvedValue(true);
+    const { save, remove } = desktopStorage(finalize);
+    const store = useExamStore();
+    store.openSession({ tpoId: '01', section: 'writing', pageId: 'start' });
+    store.start({ pageId: 'email', now: 900 });
+    store.saveAnswer('email', 'Final essay answer');
+    const attemptId = store.activeSession.clientAttemptId;
+
+    await store.complete(1_000);
+
+    expect(save).toHaveBeenCalledTimes(2);
+    expect(save.mock.calls[1][0]).toMatchObject({
+      id: 'tpo-01-writing',
+      tpoId: '01',
+      section: 'writing',
+      clientAttemptId: attemptId,
+      status: 'completed',
+      completedAt: 1_000,
+      answers: { email: 'Final essay answer' }
+    });
+    expect(save.mock.invocationCallOrder[1]).toBeLessThan(finalize.mock.invocationCallOrder[0]);
+    expect(remove).not.toHaveBeenCalled();
+    expect(store.activeSession.status).toBe('completed');
+    expect(readExamSession('01', 'writing')).toMatchObject({
+      clientAttemptId: attemptId,
+      status: 'completed',
+      answers: { email: 'Final essay answer' }
+    });
+
+    await vi.advanceTimersByTimeAsync(1_000);
+
+    expect(finalize).toHaveBeenCalledTimes(2);
+    expect(finalize.mock.calls[1][0]).toMatchObject({
+      clientAttemptId: attemptId,
+      status: 'completed',
+      answers: { email: 'Final essay answer' }
+    });
+    expect(remove).toHaveBeenCalledWith('tpo-01-writing');
+    expect(readExamSession('01', 'writing')).toBeNull();
+
+    await vi.advanceTimersByTimeAsync(60_000);
+    expect(finalize).toHaveBeenCalledTimes(2);
+  });
+
+  it('keeps failed finalization visible to flush and succeeds on the forced retry', async () => {
+    let busy = true;
+    const finalize = vi.fn(async () => {
+      if (busy) throw new Error('database is busy');
+      return true;
+    });
+    const { save, remove } = desktopStorage(finalize);
+    const store = useExamStore();
+    store.openSession({ tpoId: '01', section: 'writing', pageId: 'start' });
+    store.start({ pageId: 'email', now: 900 });
+    store.saveAnswer('email', 'Unsaved final answer');
+    const attemptId = store.activeSession.clientAttemptId;
+
+    await store.complete(1_000);
+    expect(save).toHaveBeenCalledTimes(2);
+    expect(save.mock.calls[1][0]).toMatchObject({
+      clientAttemptId: attemptId,
+      status: 'completed',
+      answers: { email: 'Unsaved final answer' }
+    });
+    expect(finalize).toHaveBeenCalledTimes(1);
+
+    await expect(flushLocalWrites()).rejects.toThrow('database is busy');
+    expect(finalize).toHaveBeenCalledTimes(2);
+    expect(remove).not.toHaveBeenCalled();
+    expect(readExamSession('01', 'writing')).toMatchObject({
+      clientAttemptId: attemptId,
+      status: 'completed',
+      answers: { email: 'Unsaved final answer' }
+    });
+
+    busy = false;
+    await flushLocalWrites();
+
+    expect(finalize).toHaveBeenCalledTimes(3);
+    expect(remove).toHaveBeenCalledWith('tpo-01-writing');
+    expect(readExamSession('01', 'writing')).toBeNull();
+  });
+
+  it('keeps the original completion time when finishing an already completed attempt again', async () => {
+    const finalize = vi.fn().mockResolvedValue(true);
+    const { save } = desktopStorage(finalize);
+    const store = useExamStore();
+    store.openSession({ tpoId: '01', section: 'writing', pageId: 'start' });
+    store.start({ pageId: 'email', now: 900 });
+    store.saveAnswer('email', 'Final essay answer');
+    await store.complete(1_000);
+    const completedSaveCount = save.mock.calls.length;
+
+    await store.complete(2_000);
+
+    expect(store.activeSession.status).toBe('completed');
+    expect(store.activeSession.completedAt).toBe(1_000);
+    expect(save).toHaveBeenCalledTimes(completedSaveCount);
+    expect(finalize).toHaveBeenCalledTimes(2);
+    expect(finalize.mock.calls[1][0]).toMatchObject({
+      status: 'completed',
+      completedAt: 1_000,
+      answers: { email: 'Final essay answer' }
+    });
+  });
+
+  it('does not let an old retry clear a newer draft for the same section', async () => {
+    const finalize = vi
+      .fn()
+      .mockRejectedValueOnce(new Error('database is busy'))
+      .mockResolvedValue(true);
+    const { save } = desktopStorage(finalize);
+    const store = useExamStore();
+    store.openSession({ tpoId: '01', section: 'writing', pageId: 'start' });
+    store.start({ pageId: 'email', now: 900 });
+    store.saveAnswer('email', 'First attempt');
+    const firstAttemptId = store.activeSession.clientAttemptId;
+    await store.complete(1_000);
+
+    store.reset('01', 'writing', { pageId: 'start', now: 1_100 });
+    store.start({ pageId: 'email', now: 1_150 });
+    store.saveAnswer('email', 'New draft answer');
+    const secondAttemptId = store.activeSession.clientAttemptId;
+    expect(secondAttemptId).not.toBe(firstAttemptId);
+
+    await vi.advanceTimersByTimeAsync(1_000);
+
+    expect(finalize).toHaveBeenCalledTimes(2);
+    expect(save).toHaveBeenCalledWith(
+      expect.objectContaining({
+        clientAttemptId: secondAttemptId,
+        status: 'in-progress',
+        answers: { email: 'New draft answer' }
+      })
+    );
+    expect(readExamSession('01', 'writing')).toMatchObject({
+      clientAttemptId: secondAttemptId,
+      status: 'in-progress',
+      answers: { email: 'New draft answer' }
+    });
   });
 });
 

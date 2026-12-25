@@ -1,6 +1,8 @@
 const pendingWrites = new Map();
 const lastValues = new Map();
 const desktopWrites = new Set();
+const pendingFinalizations = new Map();
+const FINALIZE_RETRY_DELAYS = [1000, 3000, 10000, 30000];
 let suspended = false;
 let desktopValues;
 
@@ -39,6 +41,81 @@ function persistDesktop(key, value) {
   }
   const promise = api.exam.save({ ...value, id });
   trackDesktopWrite(promise);
+}
+
+function scheduleFinalizationRetry(entry) {
+  if (entry.timer) clearTimeout(entry.timer);
+  const delays = FINALIZE_RETRY_DELAYS;
+  const delay = delays[Math.min(Math.max(entry.attempts - 1, 0), delays.length - 1)];
+  entry.timer = setTimeout(() => {
+    entry.timer = null;
+    attemptFinalization(entry).catch(() => {});
+  }, delay);
+}
+
+function attemptFinalization(entry) {
+  if (entry.inFlight) return entry.inFlight;
+  if (entry.timer) {
+    clearTimeout(entry.timer);
+    entry.timer = null;
+  }
+  const api = desktopData()?.attempt;
+  if (!api || typeof api.finalize !== 'function') {
+    return Promise.reject(new Error('Desktop attempt storage is unavailable'));
+  }
+  let raw;
+  try {
+    raw = api.finalize(entry.session);
+  } catch (error) {
+    raw = Promise.reject(error);
+  }
+  entry.attempts += 1;
+  const flight = Promise.resolve(raw).then(
+    () => {
+      if (pendingFinalizations.get(entry.key) === entry) pendingFinalizations.delete(entry.key);
+      try {
+        entry.onFinalized?.(entry.session);
+      } catch (error) {
+        console.warn('Could not clear the finalized attempt cache:', error?.message);
+      }
+      return true;
+    },
+    error => {
+      if (entry.inFlight === flight) entry.inFlight = null;
+      if (pendingFinalizations.get(entry.key) === entry) scheduleFinalizationRetry(entry);
+      throw error;
+    }
+  );
+  entry.inFlight = flight;
+  return flight;
+}
+
+export function queueDesktopFinalization(session, onFinalized) {
+  const api = desktopData()?.attempt;
+  if (!api || typeof api.finalize !== 'function') return Promise.resolve(false);
+  const key = String(session?.clientAttemptId || '');
+  if (!key) return Promise.reject(new TypeError('Invalid client attempt id'));
+  let entry = pendingFinalizations.get(key);
+  if (entry) {
+    if (onFinalized) entry.onFinalized = onFinalized;
+    return attemptFinalization(entry);
+  }
+  let frozen;
+  try {
+    frozen = JSON.parse(JSON.stringify(session));
+  } catch (error) {
+    return Promise.reject(error);
+  }
+  entry = {
+    key,
+    session: frozen,
+    attempts: 0,
+    timer: null,
+    inFlight: null,
+    onFinalized
+  };
+  pendingFinalizations.set(key, entry);
+  return attemptFinalization(entry);
 }
 
 function removeDesktop(key) {
@@ -126,12 +203,19 @@ export async function flushLocalWrites() {
       commitJson(key, pending.value);
     });
     await Promise.all([...desktopWrites]);
-  } while (pendingWrites.size || desktopWrites.size);
+    if (pendingFinalizations.size) {
+      await Promise.all([...pendingFinalizations.values()].map(attemptFinalization));
+    }
+  } while (pendingWrites.size || desktopWrites.size || pendingFinalizations.size);
 }
 
 export function suspendLocalWrites() {
   pendingWrites.forEach(pending => clearTimeout(pending.timer));
   pendingWrites.clear();
+  pendingFinalizations.forEach(entry => {
+    if (entry.timer) clearTimeout(entry.timer);
+    entry.timer = null;
+  });
   suspended = true;
 }
 
@@ -141,4 +225,5 @@ export function resetLocalPersistenceForTests() {
   lastValues.clear();
   desktopValues = undefined;
   desktopWrites.clear();
+  pendingFinalizations.clear();
 }

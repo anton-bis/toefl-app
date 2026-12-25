@@ -6,8 +6,8 @@ import {
   isPlainObject,
   readLocalJson,
   removeLocalValue,
+  queueDesktopFinalization,
   scheduleLocalJson,
-  trackDesktopWrite,
   writeLocalJson
 } from '../platform/localPersistence.js';
 
@@ -180,12 +180,11 @@ function persistSession(session, delayed = false) {
   else writeLocalJson(key, snapshot);
 }
 
-async function finalizeAttempt(session) {
-  const api = window.electronAPI?.data?.attempt;
-  if (!api) return;
-  const promise = api.finalize(session);
-  trackDesktopWrite(promise);
-  await promise;
+function clearFinalizedSessionCache(snapshot) {
+  const current = readExamSession(snapshot.tpoId, snapshot.section);
+  if (current?.clientAttemptId === snapshot.clientAttemptId) {
+    removeExamSession(snapshot.tpoId, snapshot.section);
+  }
 }
 
 function pruneStaleBrowserKeys(storage) {
@@ -227,7 +226,7 @@ export const useExamStore = defineStore('exam', {
   },
   actions: {
     openSession(options) {
-      flushLocalWrites();
+      flushLocalWrites().catch(() => {});
       const id = examSessionId(options.tpoId, options.section);
       let session = options.restart
         ? null
@@ -312,6 +311,17 @@ export const useExamStore = defineStore('exam', {
     },
     async complete(now = Date.now()) {
       const session = this.requireActive();
+      const desktop = Boolean(globalThis.window?.electronAPI?.data);
+      if (session.status === 'completed') {
+        if (desktop) {
+          try {
+            await queueDesktopFinalization(session, clearFinalizedSessionCache);
+          } catch (error) {
+            console.warn('Could not finalize the completed attempt:', error?.message);
+          }
+        }
+        return;
+      }
       session.status = 'completed';
       session.completedAt = now;
       session.timer.mode = 'unlimited';
@@ -319,20 +329,20 @@ export const useExamStore = defineStore('exam', {
       session.timer.expiredAt = null;
       session.timer.scopeType = null;
       session.timer.scopeId = null;
-      const desktop = Boolean(globalThis.window?.electronAPI?.data);
       if (desktop) {
         session.updatedAt = now;
+        // Keep the final answers on disk before asking the worker to turn them
+        // into an immutable pending attempt. The worker still stores this as
+        // a draft until attempt:finalize commits.
+        persistSession(session);
+        try {
+          await queueDesktopFinalization(session, clearFinalizedSessionCache);
+        } catch (error) {
+          console.warn('Could not finalize the completed attempt:', error?.message);
+        }
       } else {
         // The browser path keeps the completed session in local storage.
         this.touch(now);
-      }
-      try {
-        await finalizeAttempt(session);
-        if (desktop) {
-          removeExamSession(session.tpoId, session.section);
-        }
-      } catch (error) {
-        console.warn('Could not finalize the completed attempt:', error?.message);
       }
       pruneCompletedExamHistory(globalThis.localStorage).catch(() => {});
     },

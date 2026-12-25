@@ -849,26 +849,31 @@ const OPERATION_HANDLERS = {
       : Number.isFinite(session.updatedAt)
         ? session.updatedAt
         : Date.now();
-    db.prepare(
-      `INSERT INTO pending_attempts(
-        client_attempt_id,tpo_id,section,document_key,document_hash,
-        content_manifest_id,content_schema_version,content_version_inferred,
-        status,snapshot,retry_count,created_at,updated_at)
-        VALUES (?,?,?,?,?,?,?,?, 'pending-upload', ?, 0, ?, ?)
-        ON CONFLICT(client_attempt_id) DO NOTHING`
-    ).run(
-      attemptId,
-      tpoId,
-      section,
-      String(session.documentKey || `tpo-${tpoId}-${section}`),
-      String(session.documentHash || ''),
-      String(session.contentManifestId || ''),
-      Number.isInteger(session.contentSchemaVersion) ? session.contentSchemaVersion : null,
-      session.contentVersionInferred ? 1 : 0,
-      stringify(session),
-      now,
-      now
-    );
+    transaction(() => {
+      db.prepare(
+        `INSERT INTO pending_attempts(
+          client_attempt_id,tpo_id,section,document_key,document_hash,
+          content_manifest_id,content_schema_version,content_version_inferred,
+          status,snapshot,retry_count,created_at,updated_at)
+          VALUES (?,?,?,?,?,?,?,?, 'pending-upload', ?, 0, ?, ?)
+          ON CONFLICT(client_attempt_id) DO NOTHING`
+      ).run(
+        attemptId,
+        tpoId,
+        section,
+        String(session.documentKey || `tpo-${tpoId}-${section}`),
+        String(session.documentHash || ''),
+        String(session.contentManifestId || ''),
+        Number.isInteger(session.contentSchemaVersion) ? session.contentSchemaVersion : null,
+        session.contentVersionInferred ? 1 : 0,
+        stringify(session),
+        now,
+        now
+      );
+      db.prepare(
+        'DELETE FROM active_exam_sessions WHERE session_key = ? AND client_attempt_id = ?'
+      ).run(sessionKeyFor(tpoId, section), attemptId);
+    });
     return true;
   },
   'attempt:list'() {

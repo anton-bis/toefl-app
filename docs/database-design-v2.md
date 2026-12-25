@@ -1443,6 +1443,14 @@ typing_history
 content_installations
 ```
 
+### 20.2.1 桌面端交卷落盘契约
+
+- `exam:save` 仍然只维护 `active_exam_sessions` 草稿，不会创建 `pending_attempts`，也不会把草稿行标为已完成。桌面端交卷时先把包含最新答案的完整快照立即写为恢复草稿，避免最后 300ms 防抖尚未落盘。
+- `attempt:finalize` 在一个 SQLite 事务中完成两件事：按 `client_attempt_id` 幂等写入不可变 `pending_attempts`（已存在时不改写），并仅删除 `session_key` 与 `client_attempt_id` 都匹配的 `active_exam_sessions` 行。因此提交成功后即使渲染进程没来得及再调用 `exam:delete`，也不会留下旧草稿遮蔽已完成记录；较新的重做草稿也不会被旧请求误删。
+- 渲染进程按 `client_attempt_id` 保存一份已冻结的待 finalize 快照。首次提交失败后按退避间隔继续重试，成功后先确认当前草稿仍是同一 attempt，再清理渲染进程缓存。
+- `flushLocalWrites`（关闭窗口前的统一落盘检查）必须立即重试尚未成功的 finalize；只要它仍失败，就不能报告落盘成功，以便主进程保留窗口并提示重试。若应用在 finalize 成功前被强制终止，恢复草稿仍保留全部答案，重启后进入可继续的草稿（可能回到进行中），不会丢作答数据。
+- 面试交卷的 HTTP / 云端上传不在本地 finalize 事务内；本契约只保证本地不可变快照与恢复边界。
+
 ## 20.3 严禁删库重建
 
 替换当前 `hasCurrentStructure -> rm sqlite + recordings` 逻辑。
