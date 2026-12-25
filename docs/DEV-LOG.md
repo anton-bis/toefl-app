@@ -667,6 +667,14 @@
 - **验证**：`npm run lint` 通过；`npm test` node **364 pass / 1 skip** + vitest **207 pass**；`npm run build` 通过（Vite 136 modules，bundle check 确认运行时素材完整）。
 - **提交**：`6e6c4f7` `fix(content): restore TPO-04 speaking avatar`（develop，未 push）。
 
+### 3.42 2026-12-25 — 许可证后台续期持续调度修复
+
+- **问题**：`electron/services/license.js` 的 `start()` 只在启动后安排一次 6 小时定时检查，回调执行后不再安排下一次；长期不重启的客户端无法按协议 §4 的执行时 + 每 ~6h 节律续期（重启、唤醒或手动刷新仍可恢复，非数据损坏）。
+- **修复**：将定时检查改为每次回调后重新安排下一次 6 小时检查；用独立 `started` 标记保证 `start()` 幂等、`stop()` 后停止续排，保留定时器 `unref`。不改 7 天续期门槛、30 天离线宽限或收费/激活规则。
+- **测试**：补充 `tests/electron/license.test.js` 两个用例：连续触发检查后仍有下一次定时且距上次成功满 7 天会续期；重复 start 只保留一个定时器、stop 可取消。`node --test tests/electron/license.test.js tests/electron/license-integration.test.js` 37 pass。
+- **验证**：`npm run lint` 通过；`npm test` node **366 pass / 1 skip** + vitest **207 pass**；`npm run build` 通过（bundle check passed）。
+- **提交**：`fb5ca23` `fix(license): keep background renewal checks scheduled`（develop，未 push）。
+
 ---
 
 ## 4. 附：分支 / 版本 / 内容 速查
