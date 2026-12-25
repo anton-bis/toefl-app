@@ -282,8 +282,8 @@ function createService(t, options = {}) {
     emitState: state => states.push(state),
     now: clock.now,
     fingerprintFactory: () => 'fingerprint-hex',
-    setTimer: () => {},
-    clearTimer: () => {},
+    setTimer: options.setTimer || (() => {}),
+    clearTimer: options.clearTimer || (() => {}),
     baseUrl: 'https://api.example.com'
   });
 
@@ -429,6 +429,78 @@ test('background constants follow the contract cadence', () => {
   assert.equal(REFRESH_INTERVAL_MS, 7 * DAY);
   assert.equal(OFFLINE_GRACE_MS, 30 * DAY);
   assert.equal(BACKGROUND_CHECK_MS, 6 * 60 * 60 * 1000);
+});
+
+function createTimerHarness() {
+  let nextId = 0;
+  const timers = new Map();
+  return {
+    timers,
+    setTimer(callback, delay) {
+      const id = ++nextId;
+      timers.set(id, { callback, delay });
+      return id;
+    },
+    clearTimer(id) {
+      timers.delete(id);
+    },
+    runNext() {
+      const next = timers.entries().next();
+      assert.equal(next.done, false, 'expected a pending timer');
+      const [id, timer] = next.value;
+      timers.delete(id);
+      timer.callback();
+      return timer.delay;
+    }
+  };
+}
+
+test('background renewal keeps rescheduling after the first check', async t => {
+  const clock = makeClock();
+  const timer = createTimerHarness();
+  const { service, fetchCalls } = createService(t, {
+    clock,
+    setTimer: timer.setTimer,
+    clearTimer: timer.clearTimer
+  });
+  const refreshCount = () => fetchCalls.filter(call => call.url.endsWith('/devices/refresh')).length;
+  await service.activate({ code: 'AB12-CD34-EF56-GH78' });
+
+  service.start();
+  assert.equal(timer.timers.size, 1);
+  assert.equal([...timer.timers.values()][0].delay, BACKGROUND_CHECK_MS);
+
+  clock.advance(BACKGROUND_CHECK_MS);
+  assert.equal(timer.runNext(), BACKGROUND_CHECK_MS);
+  await new Promise(resolve => setImmediate(resolve));
+  assert.equal(refreshCount(), 0);
+  assert.equal(timer.timers.size, 1, 'the first check must schedule the next check');
+
+  clock.advance(REFRESH_INTERVAL_MS);
+  assert.equal(timer.runNext(), BACKGROUND_CHECK_MS);
+  await new Promise(resolve => setImmediate(resolve));
+  assert.equal(refreshCount(), 1);
+  assert.equal(timer.timers.size, 1, 'renewal must leave the next check scheduled');
+});
+
+test('background renewal start is idempotent and stop cancels the timer', async t => {
+  const timer = createTimerHarness();
+  const { service } = createService(t, {
+    setTimer: timer.setTimer,
+    clearTimer: timer.clearTimer
+  });
+  await service.activate({ code: 'AB12-CD34-EF56-GH78' });
+
+  service.start();
+  service.start();
+  assert.equal(timer.timers.size, 1);
+
+  service.stop();
+  assert.equal(timer.timers.size, 0);
+
+  service.start();
+  assert.equal(timer.timers.size, 1);
+  service.stop();
 });
 
 // ---------------------------------------------------------------- IPC layer

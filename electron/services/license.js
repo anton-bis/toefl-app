@@ -83,6 +83,7 @@ export function createLicenseService({
     ? { ...EMPTY_STATE, ...loaded, status: 'active', error: null }
     : { ...EMPTY_STATE };
   let checkTimer;
+  let started = false;
   let fingerprintCache;
   let refreshing = false;
 
@@ -220,16 +221,24 @@ export function createLicenseService({
     return publicState();
   }
 
-  function start() {
-    if (checkTimer) return;
-    renewCheck().catch(() => {});
+  function scheduleCheck() {
     checkTimer = setTimer(() => {
+      checkTimer = undefined;
       renewCheck().catch(() => {});
+      if (started) scheduleCheck();
     }, BACKGROUND_CHECK_MS);
     checkTimer.unref?.();
   }
 
+  function start() {
+    if (started) return;
+    started = true;
+    renewCheck().catch(() => {});
+    scheduleCheck();
+  }
+
   function stop() {
+    started = false;
     if (checkTimer) {
       clearTimer(checkTimer);
       checkTimer = undefined;
