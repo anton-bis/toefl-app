@@ -66,6 +66,34 @@ test('release notes become bounded plain text without artifact hashes', () => {
   assert.ok(notes.length <= 420);
 });
 
+test('release notes replace invalid numeric character references without throwing', () => {
+  const notes = normalizeReleaseNotes(
+    'Security &amp; stability &#99999999; &#x110000; &#xD800; &#0; &#xZZ; ready'
+  );
+  assert.equal(notes, 'Security & stability &#xZZ; ready');
+});
+
+test('release notes decode valid decimal and hexadecimal Unicode characters', () => {
+  const notes = normalizeReleaseNotes(
+    'Typing &#x2328; &#128512; &#x1F680; &quot;ready&quot; &apos;now&apos;'
+  );
+  assert.equal(notes, 'Typing ⌨ 😀 🚀 "ready" \'now\'');
+});
+
+test('update available keeps its notice when release notes contain invalid entities', async () => {
+  const { updater, controller } = controllerFixture();
+  updater.checkAction = async () =>
+    updater.emit('update-available', {
+      version: '2.0.0',
+      releaseNotes: '<p>Fixed &#99999999; and &#x110000; safely.</p>'
+    });
+
+  const available = await controller.check();
+  assert.equal(available.status, 'available');
+  assert.equal(available.description, 'Fixed and safely.');
+  assert.equal(available.notice, true);
+});
+
 test('controller keeps one authoritative state and does not recheck an active update', async () => {
   const { updater, controller } = controllerFixture();
   updater.checkAction = async () =>

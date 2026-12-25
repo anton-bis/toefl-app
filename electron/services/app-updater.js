@@ -16,6 +16,20 @@ const HTML_ENTITIES = {
   quot: '"'
 };
 
+function decodeCharacterReference(entity) {
+  if (entity[0] === '#') {
+    const hexadecimal = entity[1]?.toLowerCase() === 'x';
+    const codePoint = Number.parseInt(entity.slice(hexadecimal ? 2 : 1), hexadecimal ? 16 : 10);
+    const isUnicodeScalar =
+      Number.isSafeInteger(codePoint) &&
+      codePoint > 0 &&
+      codePoint <= 0x10ffff &&
+      (codePoint < 0xd800 || codePoint > 0xdfff);
+    return isUnicodeScalar ? String.fromCodePoint(codePoint) : ' ';
+  }
+  return HTML_ENTITIES[entity.toLowerCase()] || ' ';
+}
+
 export function normalizeReleaseNotes(value) {
   const notes = Array.isArray(value)
     ? value
@@ -27,14 +41,7 @@ export function normalizeReleaseNotes(value) {
     .replace(/<\s*br\s*\/?>/gi, '\n')
     .replace(/<\/(?:h[1-6]|li|p|ul|ol)>/gi, '\n')
     .replace(/<[^>]+>/g, ' ')
-    .replace(/&(#x?[\da-f]+|[a-z]+);/gi, (_match, entity) => {
-      if (entity[0] === '#') {
-        const hexadecimal = entity[1]?.toLowerCase() === 'x';
-        const codePoint = Number.parseInt(entity.slice(hexadecimal ? 2 : 1), hexadecimal ? 16 : 10);
-        return Number.isSafeInteger(codePoint) ? String.fromCodePoint(codePoint) : ' ';
-      }
-      return HTML_ENTITIES[entity.toLowerCase()] || ' ';
-    })
+    .replace(/&(#x?[\da-f]+|[a-z]+);/gi, (_match, entity) => decodeCharacterReference(entity))
     .replace(/\r/g, '');
   const withoutBuildDetails = withBreaks.split(/SHA-?256 Hashes|Full Changelog/i)[0];
   const plainText = withoutBuildDetails
