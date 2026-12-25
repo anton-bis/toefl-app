@@ -658,6 +658,15 @@
 - **发布**：`content:publish` → 变更 **13 包**（catalog + 07-05/07-08/07-13/07-16/07-18/07-19/07-29/08-22/09-05/10-14/10-17/10-25 口语包）→ manifest **`809b3003cbf7…`（61 包）**；自动派发 `content-oss-mirror` run `51532823171` **success**；**61/61 `ossUrl` 匿名 200 且 size 一致**；OSS 指针已更新。
 - **客户端**：线上已是最新；客户端下次启动/内容检查即可获取。
 
+### 3.41 2026-12-25 — TPO-04 四科内容核对与运行素材修复
+
+- **背景**：用户反馈 TPO-04 未出现在题库，怀疑整理外围题库时丢失；要求先从 `D:\托福题库` 核对整理并重建，再进行 license/保存/发布记录三项修复。
+- **内容核对**：托福题库中有 **47 条 TPO-04 关联条目**（阅读 6、写作 12、听力 27、口语 2），逐条对应桌面端四科 25 个任务组、**103 道题**（阅读 35、听力 45、口语 11、写作 12）；题目/选项/答案/口语转写 102 题逐字一致，剩余 1 题（`dl-090` 第 2 题 A 选项）题库为 "Learn new languages"，桌面端现有源为更通顺的 "Learning new languages"；题库条目还存在末选项带 Markdown 分隔符等格式问题。结论：**桌面端现有 TPO-04 源内容完整且不劣于题库，不能用题库文本覆盖降级**，本次保留源文本与既有 compiled，不新增导入工具。
+- **根因**：`assets/questions/speaking/TPO-04/avatar.svg` 在 2026-09-12 重排 TPO 时被重命名移走，当前只剩 TPO-07…13 有各自头像；`scripts/check-bundle-size.js` 必需的 TPO-04 运行时头像缺失，导致 `npm run build` 在 bundle check 失败（源题并非丢失）。
+- **修复**：从 Git 历史 `c4c7074^` 按原 blob 恢复 `assets/questions/speaking/TPO-04/avatar.svg`（266 bytes，与 TPO-09 现有头像同 blob）；`npm run content:manifest` 重新生成 **232 documents**，四份 TPO-04 compiled 哈希无变化。
+- **验证**：`npm run lint` 通过；`npm test` node **364 pass / 1 skip** + vitest **207 pass**；`npm run build` 通过（Vite 136 modules，bundle check 确认运行时素材完整）。
+- **提交**：`6e6c4f7` `fix(content): restore TPO-04 speaking avatar`（develop，未 push）。
+
 ---
 
 ## 4. 附：分支 / 版本 / 内容 速查
