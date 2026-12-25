@@ -684,6 +684,14 @@
 - **验证**：`pnpm lint` 通过；`pnpm test` node **368 pass / 1 skip / 0 fail**、vitest **211 pass**（20 个测试文件）；`pnpm build` 通过（manifest 232 documents，Vite 136 modules，bundle check passed）。
 - **提交**：`54bec1f` `fix(persistence): make desktop attempt finalization durable`（develop，未 push）。
 
+### 3.44 2026-12-25 — 更新说明异常数字实体的容错修复
+
+- **问题**：`electron/services/app-updater.js` 的 `normalizeReleaseNotes()` 只要数字字符引用是安全整数就调用 `String.fromCodePoint()`；`&#99999999;` 这类超出 Unicode 范围的输入会抛 `RangeError: Invalid code point 99999999`。该异常发生在 `update-available` 处理中，更新状态会被置为错误而不是显示可用更新。
+- **修复**：抽出字符引用解码函数，只对 `0 < codePoint <= 0x10FFFF` 且不属于 UTF-16 代理区的 Unicode 标量调用 `String.fromCodePoint()`；无效数字引用按现有未知实体的做法替换为空格。有效的十进制/十六进制字符及既有命名实体保持原样，语法不完整的引用继续保留为字面文本。
+- **测试**：`tests/electron/app-updater.test.js` 新增三例：超范围、代理区、零值引用不抛异常并正常拼成文字；有效十进制/十六进制字符及 `&quot;`/`&apos;` 正常解码；带异常数字引用的更新说明仍进入 `available` 且 `notice` 为真。修复前定向测试为 2 failed（`RangeError`、控制器状态为 `error`），修复后 17 pass。
+- **验证**：`pnpm lint` 通过；`pnpm test` node **371 pass / 1 skip / 0 fail**、vitest **211 pass**（20 个测试文件）；`pnpm build` 通过（manifest 232 documents，Vite 136 modules，bundle check passed）。
+- **提交**：`40619ab` `fix(updater): tolerate invalid release note entities`（develop，未 push）。
+
 ---
 
 ## 4. 附：分支 / 版本 / 内容 速查
