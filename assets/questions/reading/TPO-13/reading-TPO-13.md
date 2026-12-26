@@ -1,22 +1,22 @@
 # reading-TPO-13
 
-## Module 1: Reading
+## Module 1
 
 ### Task 1 Fill in the missing letters (Questions 1–10)
 
 Early films were quite different from what we are used to today—they were silent and black-and-white. Technological develop\_\_\_\_ introduced so\_\_\_, color, a\_\_ special eff\_\_\_\_. Filmmaking requ\_\_\_\_ the collab\_\_\_\_\_\_\_ of ma\_\_ different peo\_\_\_: actors, dire\_\_\_\_\_, writers. Films ha\_\_ the power to entertain, educate, and inspire audiences, shaping popular culture and influencing social trends. The film industry has grown from its early beginnings to become a major cultural and economic force worldwide.
 
 [ANSWER]
-development:development
-sound:sound
-and:and
-effects:effects
-requires:requires
-collaboration:collaboration
-many:many
-people:people
-directors:directors
-have:have
+1:development
+2:sound
+3:and
+4:effects
+5:requires
+6:collaboration
+7:many
+8:people
+9:directors
+10:have
 [/ANSWER]
 
 ---
@@ -33,7 +33,6 @@ A. A foreign language book drive
 B. A community organization meeting
 C. A language exchange event
 D. A student exchange program
-
 [ANSWER]
 C
 [/ANSWER]
@@ -42,8 +41,7 @@ C
 A. Learn new languages
 B. Practice relaxation techniques
 C. Pair up with speakers of different languages
-D. Meet people from different cultures
-
+D. Meet people from different cultures ---
 [ANSWER]
 B
 [/ANSWER]
@@ -70,7 +68,6 @@ A. IT support team members
 B. university students, faculty, and staff
 C. the external provider of the university server
 D. people who have encountered issues with the university server
-
 [ANSWER]
 B
 [/ANSWER]
@@ -80,7 +77,6 @@ A. Logging onto university network drives
 B. Saving documents onto the university cloud storage service
 C. Sending and receiving emails using university email accounts
 D. Searching for an article in the university library
-
 [ANSWER]
 D
 [/ANSWER]
@@ -89,8 +85,7 @@ D
 A. It is currently offline.
 B. It is managed only by the university IT team.
 C. It sometimes requires emergency maintenance.
-D. It is the subject of many complaints from the university community.
-
+D. It is the subject of many complaints from the university community. ---
 [ANSWER]
 C
 [/ANSWER]
@@ -110,7 +105,6 @@ A. inaccurately
 B. precisely
 C. vaguely
 D. carelessly
-
 [ANSWER]
 B
 [/ANSWER]
@@ -120,7 +114,6 @@ A. They were not very skilled.
 B. They faced significant physical challenges.
 C. They primarily worked on bridges.
 D. They were not aware of the aqueducts' importance.
-
 [ANSWER]
 B
 [/ANSWER]
@@ -130,7 +123,6 @@ A. To illustrate how aqueducts were constructed
 B. To give an example of a well-preserved aqueduct
 C. To explain the importance of aqueducts in France
 D. To describe the engineering techniques used by the Romans
-
 [ANSWER]
 B
 [/ANSWER]
@@ -140,7 +132,6 @@ A. They facilitated the transportation of goods.
 B. They provided water for drinking and sanitation.
 C. They helped in building bridges over valleys.
 D. They enabled the construction of public baths.
-
 [ANSWER]
 B
 [/ANSWER]
@@ -149,31 +140,30 @@ B
 A. They no longer use principles from Roman engineering.
 B. They are less efficient than Roman aqueducts.
 C. They are influenced by Roman engineering practices.
-D. They are not as labor-intensive as Roman aqueducts.
-
+D. They are not as labor-intensive as Roman aqueducts. ---
 [ANSWER]
 C
 [/ANSWER]
 
 ---
 
-## Module 2: Reading
+## Module 2
 
 ### Task 1 Fill in the missing letters (Questions 1–10)
 
 Water is essential for life as we know it, so finding water on other planets and moons is a crucial part of the quest to find life beyond Earth. Mars' riverbeds sh\_\_ evidence o\_ water i\_ ancient ti\_\_\_. The moons Europa a\_\_ Enceladus ha\_\_ ice-covered surf\_\_\_\_ that m\_\_ hide oce\_\_\_ beneath. Discov\_\_\_\_\_ new extraterrestrial water, whether past or present, liquid or solid, could significantly impact our understanding of life in the universe. Such findings could guide future missions in the search for habitable environments outside of Earth.
 
 [ANSWER]
-show:show
-of:of
-in:in
-times:times
-and:and
-have:have
-surfaces:surfaces
-may:may
-oceans:oceans
-discovering:Discovering
+1:show
+2:of
+3:in
+4:times
+5:and
+6:have
+7:surfaces
+8:may
+9:oceans
+10:Discovering
 [/ANSWER]
 
 ---
@@ -199,7 +189,6 @@ A. 5 minutes early
 B. 10 minutes early
 C. 15 minutes early
 D. 20 minutes early
-
 [ANSWER]
 B
 [/ANSWER]
@@ -208,8 +197,7 @@ B
 A. A private dining room
 B. Seating near a window
 C. Personalized service
-D. A customized menu
-
+D. A customized menu ---
 [ANSWER]
 B
 [/ANSWER]
@@ -244,7 +232,6 @@ A. A client was especially pleased with a marketing campaign.
 B. Some errors were made regarding a previous product launch.
 C. A brochure was never sent out.
 D. A marketing team did not complete a project in time.
-
 [ANSWER]
 B
 [/ANSWER]
@@ -254,7 +241,6 @@ A. A type of water bottle
 B. A line of sportswear
 C. A type of smartphone
 D. A type of software
-
 [ANSWER]
 A
 [/ANSWER]
@@ -263,8 +249,7 @@ A
 A. He will double-check the content of a brochure.
 B. He is the main point of contact for a client.
 C. He helped design a new product.
-D. He will complete some postings by the end of the day.
-
+D. He will complete some postings by the end of the day. ---
 [ANSWER]
 D
 [/ANSWER]
@@ -284,7 +269,6 @@ A. actively
 B. significantly
 C. predictably
 D. consistently
-
 [ANSWER]
 B
 [/ANSWER]
@@ -294,7 +278,6 @@ A. By flying in short bursts
 B. By practicing unihemispheric sleep
 C. By stopping regularly during flights
 D. By sleeping deeply for long periods
-
 [ANSWER]
 B
 [/ANSWER]
@@ -304,7 +287,6 @@ A. To conserve energy
 B. To maintain continuous flight
 C. To stay alert against predators
 D. To surface for air
-
 [ANSWER]
 C
 [/ANSWER]
@@ -314,18 +296,15 @@ A. To illustrate how predators can afford longer sleep due to fewer threats
 B. To highlight the sleep patterns of grazing animals
 C. To emphasize the time it takes for certain animals to adapt their sleep patterns
 D. To show that sleep patterns of predators can vary over time
-
 [ANSWER]
 A
 [/ANSWER]
 
-20. Insert the sentence into the passage.
-Insert this sentence: "But what affects birds' sleep norms?"
+20. Insert the sentence into the passage. Insert this sentence: "But what affects birds' sleep norms?"
 A. Option A
 B. Option B
 C. Option C
 D. Option D
-
 [ANSWER]
 C
 [/ANSWER]

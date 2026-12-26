@@ -1,31 +1,32 @@
 # reading-TPO-04
 
-## Module 1: Reading
+## Module 1
 
 ### Task 1 Fill in the missing letters (Questions 1–10)
 
 Photoperiodism is how living things react to changes in daylight, shaping their seasonal activities and growth patterns, which are vital for survival and adaptation in nature. In pla\_\_\_, this pro\_\_\_\_ controls bloo\_\_\_\_, seed gro\_\_\_ and hiber\_\_\_\_\_\_. Some spe\_\_\_\_ only flo\_\_\_ when th\_\_ receive a spec\_\_\_\_ amount of li\_\_\_. For animals, it influences migration, hibernation, and breeding cycles. Their internal clocks help them adjust to shifting daylight, ensuring they stay in sync with their environment.
 
 [ANSWER]
-plants:plants
-process:process
-blooming:blooming
-growth:growth
-hibernation:hibernation
-species:species
-flower:flower
-they:they
-specific:specific
-light:light
+1:plants
+2:process
+3:blooming
+4:growth
+5:hibernation
+6:species
+7:flower
+8:they
+9:specific
+10:light
 [/ANSWER]
 
 ---
 
 ### Task 2 Read in Daily Life – Social Media Post (Questions 11–12)
 
-Title：Language Exchange Event
+Title: Language Exchange Event
+Subtitle: Free community event
 
-The Community Center will host a free language exchange event on Saturday at 3:00 pm. Learn a new language, meet people from different cultural backgrounds, and swap languages in a fun, flexible, and relaxed way. We will pair you with a fluent speaker of a language of your choice.
+The Community Center will host a free language exchange event on Saturday at 3:00 PM. Learn a new language, meet people from different cultural backgrounds, and swap languages in a fun, flexible, and relaxed way. We will pair you with a fluent speaker of a language of your choice.
 
 11. What is the notice about?
 A. A foreign language book drive
@@ -37,10 +38,10 @@ C
 [/ANSWER]
 
 12. What will participants NOT experience?
-A. Learning new languages
-B. Practicing relaxation techniques
-C. Meeting people from different cultures
-D. Pairing up with speakers of different languages
+A. Learn new languages
+B. Practice relaxation techniques
+C. Pair up with speakers of different languages
+D. Meet people from different cultures ---
 [ANSWER]
 B
 [/ANSWER]
@@ -87,7 +88,7 @@ C
 A. Reschedule the meeting
 B. Set department goals that differ from the overall goals of the company
 C. Explain his function in the company
-D. Suggest additional subjects for discussion
+D. Suggest additional subjects for discussion ---
 [ANSWER]
 D
 [/ANSWER]
@@ -142,30 +143,30 @@ A
 A. To indicate that bioluminescence evolved primarily for scientific use
 B. To highlight one of the potential applications of bioluminescence
 C. To show the complexity of luciferin and luciferase reactions
-D. To suggest ongoing research in environmental monitoring
+D. To suggest ongoing research in environmental monitoring ---
 [ANSWER]
 B
 [/ANSWER]
 
 ---
 
-## Module 2: Reading
+## Module 2
 
 ### Task 1 Fill in the missing letters (Questions 1–10)
 
 Public health is a multidisciplinary field concerned with preventing disease, prolonging life, and promoting health through organized efforts and informed choices. It in\_\_\_\_\_\_ strategies such a\_ health edu\_\_\_\_\_\_, vaccination pro\_\_\_\_\_, and poli\_\_\_\_ aimed a\_ ensuring sa\_\_ environ\_\_\_\_\_. Public health prof\_\_\_\_\_\_\_\_\_ work to iden\_\_\_\_ health disparities. They also manage outbreaks of infectious diseases, promote healthy lifestyles, and contribute to improved quality of life and reduce the burden on healthcare systems worldwide.
 
 [ANSWER]
-includes:includes
-as:as
-education:education
-programs:programs
-policies:policies
-at:at
-safe:safe
-environments:environments
-professionals:professionals
-identify:identify
+1:includes
+2:as
+3:education
+4:programs
+5:policies
+6:at
+7:safe
+8:environments
+9:professionals
+10:identify
 [/ANSWER]
 
 ---

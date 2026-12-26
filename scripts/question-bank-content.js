@@ -147,12 +147,14 @@ function parseDiscussion(sections, itemId, data) {
   const messages = [];
   for (const line of discussion.split('\n')) {
     const match = line.trim().match(/^\*\*(.+?)（(.+?)）\*\*[：:]\s*(.+)$/);
-    if (match) messages.push({ role: match[1].trim(), name: match[2].trim(), text: match[3].trim() });
+    if (match)
+      messages.push({ role: match[1].trim(), name: match[2].trim(), text: match[3].trim() });
   }
   const professor = messages.find(message => message.role.startsWith('Professor'));
   const studentA = messages.find(message => message.role === 'Student A');
   const studentB = messages.find(message => message.role === 'Student B');
-  if (!professor || !studentA || !studentB) throw new Error(`${itemId}: incomplete discussion messages`);
+  if (!professor || !studentA || !studentB)
+    throw new Error(`${itemId}: incomplete discussion messages`);
   const requirementsText = section(sections, ['Requirements'], itemId);
   const hint = requirementsText.match(/^\*\*Hint\*\*[：:]\s*(.+)$/m)?.[1]?.trim() || '';
   return {
@@ -191,9 +193,10 @@ function parseSpeaking(sections, itemId, data, bankDirectory, markdownPath) {
     if (!/^\d+$/.test(cells[0] || '')) continue;
     const audioRelative = linkTarget(cells[2] || '');
     if (!audioRelative) throw new Error(`${itemId}: speaking row ${cells[0]} has no audio`);
+    const imageRelative = linkTarget(cells[1] || '');
     rows.push({
       number: Number(cells[0]),
-      image: linkTarget(cells[1] || ''),
+      image: imageRelative ? path.resolve(path.dirname(markdownPath), imageRelative) : null,
       audio: path.resolve(path.dirname(markdownPath), audioRelative),
       transcript: (cells[3] || '').replace(/<br\s*\/?>/gi, ' ').trim()
     });
@@ -208,7 +211,9 @@ function parseSpeaking(sections, itemId, data, bankDirectory, markdownPath) {
         ? path.resolve(path.dirname(markdownPath), rows.find(row => row.image).image)
         : null,
     rows,
-    audioDirectory: data.audio_dir ? path.resolve(path.dirname(markdownPath), data.audio_dir) : null,
+    audioDirectory: data.audio_dir
+      ? path.resolve(path.dirname(markdownPath), data.audio_dir)
+      : null,
     bankDirectory
   };
 }

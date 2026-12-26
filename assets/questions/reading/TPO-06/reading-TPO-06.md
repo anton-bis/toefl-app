@@ -1,22 +1,22 @@
 # reading-TPO-06
 
-## Module 1: Reading
+## Module 1
 
 ### Task 1 Fill in the missing letters (Questions 1–10)
 
 Rain is a crucial part of Earth's ecosystem, supporting both plant growth and animal survival. As precip\_\_\_\_\_\_\_ falls fr\_\_ the s\_\_, it reple\_\_\_\_\_\_ water sou\_\_\_\_, nourishes veget\_\_\_\_\_, and sust\_\_\_\_ wildlife. Some reg\_\_\_\_ receive abun\_\_\_\_ rainfall, wh\_\_\_ others experience prolonged dry periods, affecting local environments. Excessive rain can lead to floods, creating hazards for communities and natural habitats. Despite occasional dangers, rainfall is essential for maintaining ecological balance, ensuring that plants and animals thrive in diverse climates around the world.
 
 [ANSWER]
-precipitation:precipitation
-from:from
-sky:sky
-replenishes:replenishes
-sources:sources
-vegetation:vegetation
-sustains:sustains
-regions:regions
-abundant:abundant
-while:while
+1:precipitation
+2:from
+3:sky
+4:replenishes
+5:sources
+6:vegetation
+7:sustains
+8:regions
+9:abundant
+10:while
 [/ANSWER]
 
 ---
@@ -46,7 +46,7 @@ D
 A. Help recovering her lost computer files
 B. Additional time to complete an assignment
 C. Permission to submit a shorter research paper
-D. Technical support for her laptop problems
+D. Technical support for her laptop problems ---
 [ANSWER]
 B
 [/ANSWER]
@@ -55,8 +55,12 @@ B
 
 ### Task 3 Read in Daily Life – Email 2 (Questions 13–15)
 
-From: Robert Thompson
-Subject: Upcoming Heating System Maintenance — Tuesday, May 27
+Read the email and answer the questions.
+
+To: gardnerjardinero@gmail.com
+From: thompson.building.co@gmail.com
+Date: 05/22/2025
+Subject: Upcoming Heating System Maintenance – Tuesday, May 27
 
 Dear Ms. Gardner,
 
@@ -83,7 +87,7 @@ B
 14. What can be inferred about the weather on May 27?
 A. It will be cooler than the temperature at which the office is normally kept.
 B. It will be unusual for the season.
-C. It will require office workers to stay home rather than going to the office.
+C. It will require office workers to stay home.
 D. It will change throughout the day.
 [ANSWER]
 A
@@ -93,7 +97,7 @@ A
 A. Ms. Gardner
 B. Ms. Gardner's team members
 C. Professionals from another company
-D. Robert Thompson
+D. Robert Thompson ---
 [ANSWER]
 C
 [/ANSWER]
@@ -148,30 +152,30 @@ B
 A. They compete with plants for carbohydrates.
 B. They help plants absorb nutrients.
 C. They decompose dead plants and animals.
-D. They can cause diseases in plants.
+D. They can cause diseases in plants. ---
 [ANSWER]
 B
 [/ANSWER]
 
 ---
 
-## Module 2: Reading
+## Module 2
 
 ### Task 1 Fill in the missing letters (Questions 1–10)
 
 Volcanoes are openings in Earth's crust through which molten rock, ash, and gases are ejected. Volcanic erup\_\_\_\_\_ can cre\_\_\_ islands, moun\_\_\_\_\_, and ot\_\_\_ landforms, but th\_\_ can al\_\_ be destr\_\_\_\_\_\_, causing dam\_\_\_ to near\_\_ areas. Stud\_\_\_\_ volcanoes helps scientists understand Earth's internal processes: for example, how volcanoes form at tectonic plate boundaries or over hotspots in the mantle and how magma rises up from the mantle and erupts as lava on the surface.
 
 [ANSWER]
-eruptions:eruptions
-create:create
-mountains:mountains
-other:other
-they:they
-also:also
-destructive:destructive
-damage:damage
-nearby:nearby
-studying:studying
+1:eruptions
+2:create
+3:mountains
+4:other
+5:they
+6:also
+7:destructive
+8:damage
+9:nearby
+10:studying
 [/ANSWER]
 
 ---

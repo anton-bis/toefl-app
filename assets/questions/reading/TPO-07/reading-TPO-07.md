@@ -1,22 +1,22 @@
 # reading-TPO-07
 
-## Module 1: Reading
+## Module 1
 
 ### Task 1 Fill in the missing letters (Questions 1–10)
 
 We know from drawings that have been preserved in caves for over 10,000 years that early humans performed dances as a group activity. We mi\_\_\_ think th\_\__ prehistoric peo\_\_\_ concentrated on\_\_ on ba\_\_\_ survival. How\_\_\_\_ it i\_ clear fr\_\_ the rec\_\_\_ that dan\_\_\_\_ was important to them. They recorded more drawings of dances than of any other group activity. Dances served various purposes, including ritualistic communication with the divine, storytelling, and social cohesion.
 
 [ANSWER]
-might:might
-that:that
-people:people
-only:only
-basic:basic
-However:However
-is:is
-from:from
-record:record
-dancing:dancing
+1:might
+2:that
+3:people
+4:only
+5:basic
+6:However
+7:is
+8:from
+9:record
+10:dancing
 [/ANSWER]
 
 ---
@@ -41,7 +41,7 @@ D
 A. By visiting a Municipal Charter office
 B. By accessing the Municipal Charter website
 C. By using the Municipal Charter app
-D. By calling a Municipal Charter customer service representative
+D. By calling a Municipal Charter customer service representative ---
 [ANSWER]
 C
 [/ANSWER]
@@ -80,7 +80,7 @@ C
 A. To get the free samples given in mornings
 B. To get freshly baked bread and pastries before they are gone
 C. To meet the famous baker
-D. To take advantage of early morning discounts
+D. To take advantage of early morning discounts ---
 [ANSWER]
 B
 [/ANSWER]
@@ -135,30 +135,30 @@ D
 A. To suggest that a wide range of animals may possess self-awareness
 B. To imply that ocean animals are highly intelligent
 C. To demonstrate a flaw in a recent experiment
-D. To provide an example of an animal that does not recognize itself
+D. To provide an example of an animal that does not recognize itself ---
 [ANSWER]
 A
 [/ANSWER]
 
 ---
 
-## Module 2: Reading
+## Module 2
 
 ### Task 1 Fill in the missing letters (Questions 1–10)
 
 The human brain is a complex organ responsible for controlling all bodily functions and enabling thought, emotion, and memory. It i\_ divided   in\_\_ several reg\_\_\_\_, each wi\_\_ specific ro\_\_\_. The cerebrum, i\_\_ largest pa\_\_, is invo\_\_\_\_ in cogn\_\_\_\_\_ functions su\_\_ as reasoning, planning, and language. The cerebellum coordinates movement and balance, while the brainstem controls vital bodily functions like breathing and heart rate. Together, they enable the brain to perform its various tasks.
 
 [ANSWER]
-is:is
-into:into
-regions:regions
-with:with
-roles:roles
-its:its
-part:part
-involved:involved
-cognitive:cognitive
-such:such
+1:is
+2:into
+3:regions
+4:with
+5:roles
+6:its
+7:part
+8:involved
+9:cognitive
+10:such
 [/ANSWER]
 
 ---
@@ -192,7 +192,7 @@ C
 A. A payment method
 B. Extra paint
 C. A protective garment
-D. Proof of reservation
+D. Proof of reservation ---
 [ANSWER]
 C
 [/ANSWER]
@@ -242,7 +242,7 @@ C
 A. Expert personal trainers
 B. Top-tier athletes
 C. Existing fitness-center members
-D. Community members of all fitness levels
+D. Community members of all fitness levels ---
 [ANSWER]
 D
 [/ANSWER]

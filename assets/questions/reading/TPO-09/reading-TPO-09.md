@@ -1,22 +1,22 @@
 # reading-TPO-09
 
-## Module 1: Reading
+## Module 1
 
 ### Task 1 Fill in the missing letters (Questions 1–10)
 
 Conservation is the effort to protect plants and animals that are endangered because of human activities. Conservationists sa\_\_ endangered spe\_\_\_\_ by crea\_\_\_\_ areas wh\_\_\_ they c\_\_ live saf\_\_\_. Conservationists al\_\_ educate t\_\_ public ab\_\_\_ the impor\_\_\_\_\_ of preserving the natural world. Conservation is based on research about wildlife and ecosystems that aims to understand their needs and the threats they face. By taking care of the environment, conservationists help ensure a healthy planet for future generations.
 
 [ANSWER]
-save:save
-species:species
-creating:creating
-where:where
-can:can
-safely:safely
-also:also
-the:the
-about:about
-importance:importance
+1:save
+2:species
+3:creating
+4:where
+5:can
+6:safely
+7:also
+8:the
+9:about
+10:importance
 [/ANSWER]
 
 ---
@@ -40,7 +40,6 @@ A. The kitchen
 B. The dining room
 C. The living room
 D. The bedroom
-
 [ANSWER]
 C
 [/ANSWER]
@@ -49,8 +48,7 @@ C
 A. At 9:00 AM
 B. At 11:00 AM
 C. At 12:00 PM
-D. At 1:00 PM
-
+D. At 1:00 PM ---
 [ANSWER]
 D
 [/ANSWER]
@@ -78,7 +76,6 @@ A. It has areas that are not specifically designated as quiet zones.
 B. It has received numerous complaints about noise levels.
 C. It is located on the campus of a university.
 D. It holds a large collection of film and music recordings.
-
 [ANSWER]
 A
 [/ANSWER]
@@ -88,7 +85,6 @@ A. notice
 B. read
 C. follow
 D. admire
-
 [ANSWER]
 C
 [/ANSWER]
@@ -97,8 +93,7 @@ C
 A. They are not permitted in the library's quiet zone.
 B. They are only allowed for use with smartphones and laptop computers.
 C. They may not be shared between two users.
-D. They should be kept at a low volume.
-
+D. They should be kept at a low volume. ---
 [ANSWER]
 D
 [/ANSWER]
@@ -118,7 +113,6 @@ A. The behavior of cyclones
 B. The uneven heating of the Earth's surface
 C. The difference in temperature between air masses
 D. The temperature changes that occur seasonally
-
 [ANSWER]
 C
 [/ANSWER]
@@ -128,7 +122,6 @@ A. It brings warmer air to lower latitudes.
 B. It leads to more stable conditions.
 C. It brings storms to places further south.
 D. It brings cyclones to higher latitudes.
-
 [ANSWER]
 C
 [/ANSWER]
@@ -138,7 +131,6 @@ A. The Earth's rotation
 B. The presence of cyclones
 C. The amount of precipitation
 D. The direction of wind patterns
-
 [ANSWER]
 A
 [/ANSWER]
@@ -148,7 +140,6 @@ A. It will have no significant effect on the jet stream.
 B. It is reducing the temperature difference between polar and tropical air masses.
 C. It is causing the jet stream to move faster.
 D. It is increasing the temperature contrast between the poles and the equator.
-
 [ANSWER]
 B
 [/ANSWER]
@@ -157,31 +148,30 @@ B
 A. extended
 B. seasonal
 C. rapid
-D. short-term
-
+D. short-term ---
 [ANSWER]
 A
 [/ANSWER]
 
 ---
 
-## Module 2: Reading
+## Module 2
 
 ### Task 1 Fill in the missing letters (Questions 1–10)
 
 Economics is the study of how societies allocate resources and make decisions about production, distribution, and consumption. It exam\_\_\_\_ the behavior o\_ governments, busin\_\_\_, and indiv\_\_\_\_\_\_ in t\_\_ marketplace. Stud\_\_\_\_ economics is not just for th\_\_\_ who asp\_\_\_ to become economi\_\_\_ or bankers. Gaining a basic understanding of economic concept\_ benefits everyone. It enables us to make informed decisions and understand the broader economic forces that shape our daily lives.
 
 [ANSWER]
-examines:examines
-of:of
-business:business
-individuals:individuals
-the:the
-Studying:Studying
-those:those
-aspire:aspire
-economists:economists
-concepts:concepts
+1:examines
+2:of
+3:business
+4:individuals
+5:the
+6:Studying
+7:those
+8:aspire
+9:economists
+10:concepts
 [/ANSWER]
 
 ---
@@ -205,7 +195,6 @@ A. 10:00 AM
 B. 2:45 PM
 C. 3:00 PM
 D. 3:15 PM
-
 [ANSWER]
 B
 [/ANSWER]
@@ -214,8 +203,7 @@ B
 A. By replying to the e-mail
 B. By clicking a link
 C. By calling a phone number
-D. By sending a text message
-
+D. By sending a text message ---
 [ANSWER]
 C
 [/ANSWER]
@@ -241,7 +229,6 @@ A. Career opportunities at the Riverdale Parks Department
 B. Educational programs for children
 C. Volunteer opportunities for community members
 D. Training courses for nature guides
-
 [ANSWER]
 C
 [/ANSWER]
@@ -251,7 +238,6 @@ A. Submit references from previous employers
 B. Complete training and pass a background check
 C. Demonstrate experience working with children
 D. Commit to working both Saturday and Sunday
-
 [ANSWER]
 B
 [/ANSWER]
@@ -260,8 +246,7 @@ B
 A. March 15th
 B. April 15th
 C. May 1st
-D. May 9th
-
+D. May 9th ---
 [ANSWER]
 A
 [/ANSWER]
@@ -281,7 +266,6 @@ A. relevant
 B. favorite
 C. leading
 D. entertaining
-
 [ANSWER]
 C
 [/ANSWER]
@@ -291,7 +275,6 @@ A. To illustrate the popularity of science fiction during the Golden Age
 B. To highlight the innovative nature of anthology series
 C. To discuss the impact of horror on television
 D. To compare different types of TV formats
-
 [ANSWER]
 B
 [/ANSWER]
@@ -301,7 +284,6 @@ A. They made TV less popular during the Golden Age
 B. They focused on people's daily lives.
 C. They reduced the influence of advertisers
 D. They were more popular than anthology series
-
 [ANSWER]
 B
 [/ANSWER]
@@ -311,7 +293,6 @@ A. Paragraph 3 expands on the challenges mentioned in paragraph 2.
 B. Paragraph 3 provides examples of the formats discussed in paragraph 2.
 C. Paragraph 3 introduces a new issue that was not covered in paragraph 2.
 D. Paragraph 3 contradicts the success of TV shows mentioned in paragraph 2.
-
 [ANSWER]
 C
 [/ANSWER]
@@ -321,7 +302,6 @@ A. To explain a challenge faced by TV networks
 B. To point out how TV shows were funded at the time
 C. To illustrate the role of commercials during live broadcasts
 D. To criticize the quality of programming during the Golden Age
-
 [ANSWER]
 A
 [/ANSWER]

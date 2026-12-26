@@ -1,22 +1,22 @@
 # reading-TPO-08
 
-## Module 1: Reading
+## Module 1
 
 ### Task 1 Fill in the missing letters (Questions 1–10)
 
 Maps are tools that help us understand the world around us. They sh\_\_ the loca\_\_\_\_ of pla\_\_\_ like cit\_\_\_, rivers, a\_\_ mountains. Th\_\_\_ visual gu\_\_\_\_ can al\_\_ display different ty\_\_\_ of infor\_\_\_\_\_\_ such as climate or population. There are many kinds, including physical, political, and thematic versions. The study of maps and cartography, the process by which they are made, can teach us about the geography of our planet and how people live in different regions.
 
 [ANSWER]
-show:show
-location:location
-places:places
-cities:cities
-and:and
-These:These
-guides:guides
-also:also
-types:types
-information:information
+1:show
+2:location
+3:places
+4:cities
+5:and
+6:These
+7:guides
+8:also
+9:types
+10:information
 [/ANSWER]
 
 ---
@@ -42,7 +42,6 @@ A. 10:00 AM
 B. 11:00 AM
 C. 1:00 PM
 D. 3:00 PM
-
 [ANSWER]
 C
 [/ANSWER]
@@ -51,8 +50,7 @@ C
 A. To sign off on completed work
 B. To provide details about the problem
 C. To let the technician in
-D. To complete a survey
-
+D. To complete a survey ---
 [ANSWER]
 C
 [/ANSWER]
@@ -80,7 +78,6 @@ A. To assist him with an audit process
 B. To remind him to update inventory logs every day
 C. To inform him of an upcoming event
 D. To request his input on how to revise a process
-
 [ANSWER]
 C
 [/ANSWER]
@@ -90,7 +87,6 @@ A. To provide her with his meal preference
 B. To obtain some information from the HR department
 C. To share a list of employees who have experience with audits
 D. To send her an updated inventory log
-
 [ANSWER]
 A
 [/ANSWER]
@@ -99,8 +95,7 @@ A
 A. The audit might continue then.
 B. Mr. Suzuki might have several meetings then.
 C. A menu might be updated then.
-D. Employees might have free time then.
-
+D. Employees might have free time then. ---
 [ANSWER]
 A
 [/ANSWER]
@@ -122,7 +117,6 @@ A. diversity
 B. awareness
 C. unity
 D. celebration
-
 [ANSWER]
 C
 [/ANSWER]
@@ -132,7 +126,6 @@ A. When people from different ethnicities are brought together
 B. When participants are unreasonably strict about the rules of competition
 C. When the social environment is not favorable to competition
 D. When social tensions are heightened by favoring or excluding certain participants
-
 [ANSWER]
 D
 [/ANSWER]
@@ -142,7 +135,6 @@ A. Paragraph 3 discusses ways of addressing a problem mentioned in paragraph 2.
 B. Paragraph 3 contradicts a theory proposed in paragraph 2.
 C. Paragraph 3 provides evidence for an idea presented in paragraph 2.
 D. Paragraph 3 introduces a new challenge related to paragraph 2.
-
 [ANSWER]
 A
 [/ANSWER]
@@ -152,7 +144,6 @@ A. Its main goal is to eliminate favoritism in sports.
 B. It primarily targets professional athletes.
 C. It uses team-building exercises to address conflicts.
 D. It is only effective in local communities.
-
 [ANSWER]
 C
 [/ANSWER]
@@ -161,31 +152,30 @@ C
 A. To argue that these events have little impact on social integration
 B. To illustrate how sports can unite people globally
 C. To suggest that these events mainly benefit athletes
-D. To highlight the competitive nature of these events
-
+D. To highlight the competitive nature of these events ---
 [ANSWER]
 B
 [/ANSWER]
 
 ---
 
-## Module 2: Reading
+## Module 2
 
 ### Task 1 Fill in the missing letters (Questions 1–10)
 
 Elephants are social animals that live in groups called herds. They commu\_\_\_\_\_\_ using sou\_\_\_, gestures, a\_\_ touch. These ani\_\_\_\_ are kn\_\_\_ for th\_\_\_ strong fam\_\_\_ bonds and of\_\_\_ help ea\_\_ other i\_ times of need. They can remember the locations of water sources and food, which helps them survive in their natural environment. These highly intelligent creatures play an important role in their ecosystems, shaping the landscape, creating access to moisture, and spreading seeds.
 
 [ANSWER]
-communicate:communicate
-sounds:sounds
-and:and
-animals:animals
-known:known
-their:their
-family:family
-often:often
-each:each
-in:in
+1:communicate
+2:sounds
+3:and
+4:animals
+5:known
+6:their
+7:family
+8:often
+9:each
+10:in
 [/ANSWER]
 
 ---
@@ -211,7 +201,6 @@ A. To cancel registration for a course
 B. To confirm registration for a course
 C. To provide information about a course
 D. To request payment for a course
-
 [ANSWER]
 B
 [/ANSWER]
@@ -220,8 +209,7 @@ B
 A. October 2nd
 B. October 3rd
 C. October 4th
-D. October 5th
-
+D. October 5th ---
 [ANSWER]
 C
 [/ANSWER]
@@ -255,7 +243,6 @@ A. It failed an inspection.
 B. It will not be functioning during maintenance.
 C. It is not working properly.
 D. It performs optimally.
-
 [ANSWER]
 B
 [/ANSWER]
@@ -265,7 +252,6 @@ A. It will be cooler than the temperature at which the office is normally kept.
 B. It will be unusual for the season.
 C. It will require office workers to stay home.
 D. It will change throughout the day.
-
 [ANSWER]
 A
 [/ANSWER]
@@ -274,8 +260,7 @@ A
 A. Ms. Gardner
 B. Ms. Gardner's team members
 C. Professionals from another company
-D. Robert Thompson
-
+D. Robert Thompson ---
 [ANSWER]
 C
 [/ANSWER]
@@ -295,7 +280,6 @@ A. very important
 B. possible
 C. combined
 D. unwelcome
-
 [ANSWER]
 A
 [/ANSWER]
@@ -305,7 +289,6 @@ A. They enhance the production of neurotransmitters.
 B. They can weaken immunity by harming beneficial microbes.
 C. They can help relieve digestive problems.
 D. They make it easier to produce essential vitamins.
-
 [ANSWER]
 B
 [/ANSWER]
@@ -315,7 +298,6 @@ A. The link between gut bacteria and immunity
 B. The role of fungi in mood regulation
 C. The role of viruses in digestion
 D. The link between gut bacteria and mental health
-
 [ANSWER]
 D
 [/ANSWER]
@@ -325,7 +307,6 @@ A. eating a varied diet rich in fiber
 B. lowering stress levels
 C. avoiding sources of bacteria
 D. reducing the use of antibiotics
-
 [ANSWER]
 C
 [/ANSWER]
@@ -335,7 +316,6 @@ A. Paragraph 3 challenges the ideas proposed in paragraph 2.
 B. Paragraph 3 provides examples of the disruptions mentioned in paragraph 2.
 C. Paragraph 3 specifies how to achieve a healthy microbiome based on the factors mentioned in paragraph 2.
 D. Paragraph 3 elaborates on the benefits of antibiotics mentioned in paragraph 2.
-
 [ANSWER]
 C
 [/ANSWER]

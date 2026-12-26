@@ -25,6 +25,37 @@ The default repository is `anton-bis/toefl-app`. A fork can override it:
 TOEFL_CONTENT_REPOSITORY=owner/repository npm run content:pull
 ```
 
+## Updating from the local canonical bank
+
+The desktop checkout can be regenerated from the owner's read-only canonical bank
+(`D:\托福题库` by default; set `TOEFL_BANK_DIR` to use another directory):
+
+```bash
+npm run content:sync-bank
+npm run content:verify-bank
+```
+
+`content:sync-bank` rebuilds the 58 mapped sets and four sections from the bank, writes the tracked
+Markdown sources, and copies the referenced media into the matching `assets/questions/` folders.
+The generated media keeps its existing ignored `canon-*.{png,jpg,mp3,...}` names; it is uploaded by
+`content:publish`, not committed to Git. Neither command starts a publish or changes the canonical
+bank. Both commands read and verify all 232 documents, so they take several minutes on Windows.
+
+`scripts/question-bank-mapping.json` is the reviewed relationship between desktop set/task slots and
+canonical bank items. `scripts/question-bank-sync-baseline.json` records the pre-sync desktop
+structure (modules, tasks, question ids, ranges, and counts). The verifier is deliberately strict:
+an unmapped new bank item, a missing task, a changed answer, or an unapproved numbering change fails
+instead of silently adding or removing a set. The only approved count changes are listed in
+`QUESTION_COUNT_CORRECTIONS`: 2026-05-24 reading Module 1 Task 4 (Supply and Demand, 9→10 blanks)
+and Task 6 (Lonesome George, 8→10 blanks). Later reading tasks in that module shift question numbers.
+Do not rewrite the baseline or add an exception just to make the check pass; review the product
+change first, then update the mapping and verifier together.
+
+The two-step workflow replaces `assets/questions/**` source text, but keeps existing UI, set ids, and
+study progress. After verification, run the normal lint/test/build checks, commit only the tracked
+Markdown and sync code, then publish through the existing `content:publish` path when the owner asks
+for an online release.
+
 ## Publishing content
 
 Commit the tracked Markdown and JSON changes normally, then run:

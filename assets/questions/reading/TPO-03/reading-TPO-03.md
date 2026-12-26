@@ -1,22 +1,22 @@
 # reading-TPO-03
 
-## Module 1: Reading
+## Module 1
 
 ### Task 1 Fill in the missing letters (Questions 1–10)
 
 Fossils provide valuable information about the history of life on Earth. Th\_\_\_ preserved remains o\_ ancient orga\_\_\_\_ are typi\_\_\_\_\_ found i\_ sedimentary ro\_\_\_. By stud\_\_\_\_ them, scien\_\_\_\_\_ can lea\_\_ about t\_\_ physical characteristics, behavior, and environments of extinct species. Fossil evidence has been crucial in understanding the process of evolution, showing how species have changed and adapted over millions of years. The discovery of transitional fossils helps to fill gaps in the evolutionary record.
 
 [ANSWER]
-their:their
-of:of
-organism:organism
-typically:typically
-in:in
-rocks:rocks
-studying:studying
-scientists:scientists
-learn:learn
-the:the
+1:their
+2:of
+3:organism
+4:typically
+5:in
+6:rocks
+7:studying
+8:scientists
+9:learn
+10:the
 [/ANSWER]
 
 ---
@@ -46,7 +46,7 @@ A
 A. It requires a code to access.
 B. It is free of charge.
 C. It is available for a limited time.
-D. It excludes advertisements.
+D. It excludes advertisements. ---
 [ANSWER]
 B
 [/ANSWER]
@@ -55,11 +55,14 @@ B
 
 ### Task 3 Read in Daily Life – Email 2 (Questions 13–15)
 
-Subject: University Server Maintenance
+To: university-community@dmail.com
+From: it.support@dmail.com
+Date: 05/15/2026
+Subject: Server Maintenance
 
-Dear Members of the University Community,
+The next university server maintenance is scheduled on May 22 from 2 AM to 6 AM. This is part of a scheduled maintenance that we conduct with our external provider.
 
-The next university server maintenance is scheduled on May 22 from 2 A.M. to 6 A.M. This is part of a scheduled maintenance that we conduct with our external provider. During this window, access to network drives and cloud storage services will be temporarily unavailable. Please save any important documents and plan your work accordingly. You may also experience disruptions accessing your university email accounts. Online library databases will not be affected.
+During this window, access to network drives and cloud storage services will be temporarily unavailable. Please save any important documents and plan your work accordingly. You may also experience disruptions accessing your university email accounts. Online library databases will not be affected.
 
 A reminder: Routine maintenance windows take place on a semi-monthly basis. In the event that maintenance needs arise outside of the scheduled maintenance windows, we will do our best to give the university community advanced notice.
 
@@ -74,22 +77,22 @@ D. people who have encountered issues with the university server
 B
 [/ANSWER]
 
-14. What can be inferred about the university's server?
+14. From 2 AM to 6 AM on May 22, what activity can be done without interruption?
+A. Logging onto university network drives
+B. Saving documents onto the university cloud storage service
+C. Sending and receiving emails using university email accounts
+D. Searching for an article in the university library
+[ANSWER]
+D
+[/ANSWER]
+
+15. What can be inferred about the university's server?
 A. It is currently offline.
 B. It is managed only by the university IT team.
 C. It sometimes requires emergency maintenance.
-D. It is the subject of many complaints from the university community.
+D. It is the subject of many complaints from the university community. ---
 [ANSWER]
 C
-[/ANSWER]
-
-15. The receiver of the email will be notified of
-A. issues that arise from the May 22 maintenance
-B. the completion of the May 22 maintenance
-C. the level of security and reliability of the university's IT structure
-D. ways to contact the IT team
-[ANSWER]
-B
 [/ANSWER]
 
 ---
@@ -142,30 +145,30 @@ C
 A. To suggest that the cave art was created by highly skilled individuals
 B. To indicate that cave art was an intentional and meaningful act
 C. To propose that the artwork represented deities
-D. To explain the difficulty in finding these artworks
+D. To explain the difficulty in finding these artworks ---
 [ANSWER]
 B
 [/ANSWER]
 
 ---
 
-## Module 2: Reading
+## Module 2
 
 ### Task 1 Fill in the missing letters (Questions 1–10)
 
 The Industrial Revolution was a defining era in human history, sparking lasting changes in economies and daily life. It resh\_\_\_\_ economies world\_\_\_\_, shifting produ\_\_\_\_\_ from man\_\_\_ labor to mecha\_\_\_\_\_ systems, which boo\_\_\_\_ efficiency a\_\_ output. Cit\_\_\_ expanded rap\_\_\_\_ as rur\_\_ populations moved to industrial centers seeking work. Advancements in transportation and communication accelerated progress, laying the foundation for modern society. These innovations improved access to goods, increased productivity, and connected people across long distances, driving global development in ways that shaped the future.
 
 [ANSWER]
-reshapes:reshapes
-worldwide:worldwide
-production:production
-manual:manual
-mechanical:mechanical
-boosted:boosted
-and:and
-cities:cities
-rapidly:rapidly
-rural:rural
+1:reshapes
+2:worldwide
+3:production
+4:manual
+5:mechanical
+6:boosted
+7:and
+8:cities
+9:rapidly
+10:rural
 [/ANSWER]
 
 ---

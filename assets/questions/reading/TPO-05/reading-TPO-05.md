@@ -1,22 +1,22 @@
 # reading-TPO-05
 
-## Module 1: Reading
+## Module 1
 
 ### Task 1 Fill in the missing letters (Questions 1–10)
 
 Climate varies significantly across different regions of the world because it is affected by many factors. These inc\_\_\_\_ the amo\_\_\_ of sun\_\_\_\_\_ and dist\_\_\_\_ from t\_\_ ocean. Some pla\_\_\_ are ve\_\_ warm wi\_\_ very lit\_\_\_ rain, li\_\_ deserts. Others may have a cold climate with lots of snow, like the Arctic. Yet others experience mild climates and four distinct seasons. Understanding climate can help us prepare for different weather conditions.
 
 [ANSWER]
-include:include
-amount:amount
-sunlight:sunlight
-distance:distance
-the:the
-places:places
-very:very
-with:with
-little:little
-like:like
+1:include
+2:amount
+3:sunlight
+4:distance
+5:the
+6:places
+7:very
+8:with
+9:little
+10:like
 [/ANSWER]
 
 ---
@@ -46,7 +46,7 @@ B
 A. The team was going to use the room's projector for presentations
 B. Conference Room A is larger than Conference Room B
 C. The meeting was originally scheduled for a different time
-D. Laptops were not originally required for the meeting.
+D. Laptops were not originally required for the meeting. ---
 [ANSWER]
 A
 [/ANSWER]
@@ -94,7 +94,7 @@ D
 A. the status of maintenance work
 B. the enhanced safety features of the elevator
 C. the building's evacuation procedures
-D. emergency exits and emergency lighting
+D. emergency exits and emergency lighting ---
 [ANSWER]
 A
 [/ANSWER]
@@ -151,30 +151,30 @@ B
 A. To emphasize the importance of reducing CO2 emissions
 B. To suggest that current mitigation efforts are ineffective
 C. To argue that protecting marine areas is unnecessary
-D. To highlight potential solutions to help marine organisms cope with ocean acidification
+D. To highlight potential solutions to help marine organisms cope with ocean acidification ---
 [ANSWER]
 D
 [/ANSWER]
 
 ---
 
-## Module 2: Reading
+## Module 2
 
 ### Task 1 Fill in the missing letters (Questions 1–10)
 
 European medieval history encompasses the period from the fall of the Roman Empire in the fifth century C.E. to the beginning of the Renaissance in the fifteenth century. This e\_\_ saw signi\_\_\_\_\_\_ developments, incl\_\_\_\_\_ the ri\_\_ of feudalism a\_ a soc\_\_\_ system, the establ\_\_\_\_\_\_\_ of powe\_\_\_\_ kingdoms, a\_\_ the spread o\_ Christianity throughout Europe. The medieval period also witnessed numerous conflicts, such as the Crusades and the Hundred Years' War, which profoundly influenced the political boundaries, religious dynamics, and power structures of Europe.
 
 [ANSWER]
-era:era
-significant:significant
-including:including
-rise:rise
-as:as
-social:social
-establishment:establishment
-powerful:powerful
-and:and
-of:of
+1:era
+2:significant
+3:including
+4:rise
+5:as
+6:social
+7:establishment
+8:powerful
+9:and
+10:of
 [/ANSWER]
 
 ---

@@ -1,22 +1,22 @@
 # reading-TPO-10
 
-## Module 1: Reading
+## Module 1
 
 ### Task 1 Fill in the missing letters (Questions 1–10)
 
 Modern biochemistry focuses on the chemical processes within and related to living organisms. It i\_ a laboratory-based sci\_\_\_\_ that comb\_\_\_\_ biology a\_\_ chemistry. Biochemists inves\_\_\_\_\_\_ how cells func\_\_\_\_ and commu\_\_\_\_\_\_, exploring t\_\_ fundamental mecha\_\_\_\_\_ that sus\_\_\_\_ life. The field has advanced our understanding of how diseases occur and how they can be treated or prevented. Techniques such as molecular cloning and protein analysis are central to biochemistry, leading to innovations in medicine and biotechnology.
 
 [ANSWER]
-is:is
-science:science
-combines:combines
-and:and
-investigate:investigate
-function:function
-communicate:communicate
-the:the
-mechanisms:mechanisms
-sustain:sustain
+1:is
+2:science
+3:combines
+4:and
+5:investigate
+6:function
+7:communicate
+8:the
+9:mechanisms
+10:sustain
 [/ANSWER]
 
 ---
@@ -40,15 +40,16 @@ A. 2
 B. 3
 C. 4
 D. 5
+[ANSWER]
+B
+[/ANSWER]
 
 12. What will Ms. Green not be charged for?
 A. Canceling the reservation
 B. Rescheduling the reservation
 C. Listening to live music
-D. Inviting additional guests
-
+D. Inviting additional guests ---
 [ANSWER]
-B
 C
 [/ANSWER]
 
@@ -77,22 +78,25 @@ A. Applying for a new library card
 B. Reporting problems with library computers
 C. Booking time to use library computers
 D. Requesting software installation on computers
+[ANSWER]
+C
+[/ANSWER]
 
 14. How far in advance can someone reserve a Premium station?
 A. The same day only
 B. Up to one week ahead
 C. Up to one month ahead
 D. Up to two weeks in advance
+[ANSWER]
+B
+[/ANSWER]
 
 15. What happens if someone arrives 20 minutes late for their reservation?
 A. They can still use the computer for the remaining time.
 B. They must pay an additional fee.
 C. Their reservation is automatically canceled.
-D. They are moved to a Basic station instead.
-
+D. They are moved to a Basic station instead. ---
 [ANSWER]
-C
-B
 C
 [/ANSWER]
 
@@ -113,58 +117,65 @@ A. the importance of the Nile River for Egyptian culture
 B. the ancient Egyptians' idea of why humans became sick
 C. the wide variety of illnesses common in ancient Egypt
 D. the connection between agriculture and medicine
+[ANSWER]
+B
+[/ANSWER]
 
 17. The passage suggests that which of the following was a surprising achievement of ancient Egyptian medicine?
 A. Its procedures improved greatly over time.
 B. It understood the importance of cleanliness in preventing infections.
 C. Its use of Nile River water was often successful.
 D. Its understanding of the cause of illnesses was largely accurate.
+[ANSWER]
+B
+[/ANSWER]
 
 18. Why does the author discuss the use of willow bark?
 A. To suggest that some ancient remedies could be harmful
 B. To explain the invention of aspirin
 C. To highlight the variety of natural remedies available in Egypt
 D. To show that some ancient Egyptian remedies were effective
+[ANSWER]
+D
+[/ANSWER]
 
 19. The word "invoke" in the passage is closest in meaning to
 A. request
 B. understand
 C. increase
 D. express
+[ANSWER]
+A
+[/ANSWER]
 
 20. What role did religion play in ancient Egyptian medicine?
 A. Doctors were trained by religious authorities.
 B. Religious beliefs limited the kinds of medicine that could be used.
 C. Prayers and rituals were often a part of medical treatment.
-D. Doctors were thought to have special connections to the gods.
-
+D. Doctors were thought to have special connections to the gods. ---
 [ANSWER]
-B
-B
-D
-A
 C
 [/ANSWER]
 
 ---
 
-## Module 2: Reading
+## Module 2
 
 ### Task 1 Fill in the missing letters (Questions 1–10)
 
 Cognitive science and the study of consciousness delve into how humans and animals perceive the world, process information, and experience awareness. Cognition encom\_\_\_\_\_\_ mental activ\_\_\_\_\_ like mem\_\_\_, learning, a\_\_ decision-making, whe\_\_\_\_ consciousness invo\_\_\_\_ the subje\_\_\_\_\_ experience o\_ being aw\_\_\_. Researchers u\_\_ tools such as brain imaging to explore these complex processes. Findings in this field have far-reaching implications, from improving mental health care to advancing artificial intelligence and educational practices.
 
 [ANSWER]
-encompasses:encompasses
-activities:activities
-memory:memory
-and:and
-whereas:whereas
-involves:involves
-subjective:subjective
-of:of
-aware:aware
-use:use
+1:encompasses
+2:activities
+3:memory
+4:and
+5:whereas
+6:involves
+7:subjective
+8:of
+9:aware
+10:use
 [/ANSWER]
 
 ---
@@ -188,15 +199,16 @@ A. On October 20
 B. On October 25
 C. On October 26
 D. On October 29
+[ANSWER]
+A
+[/ANSWER]
 
 12. Why may Mr. Clark receive a refund?
 A. If he registered for the wrong class
 B. If he could not attend the class
 C. If he was dissatisfied with the class
-D. If he rescheduled the class
-
+D. If he rescheduled the class ---
 [ANSWER]
-A
 B
 [/ANSWER]
 
@@ -219,22 +231,25 @@ A. A job training program for new employees
 B. A professional workshop on workplace communication
 C. A management certification course
 D. A conflict-resolution consulting service
+[ANSWER]
+B
+[/ANSWER]
 
 14. What does someone gain by registering early?
 A. A reduction in cost
 B. A special certificate
 C. Guaranteed seating in the front row
 D. A one-on-one session with a facilitator
+[ANSWER]
+A
+[/ANSWER]
 
 15. Why is participation limited to 25 people?
 A. To keep costs affordable for participants
 B. To meet continuing education requirements
 C. To provide personalized attention to participants
-D. To ensure everyone receives a workbook
-
+D. To ensure everyone receives a workbook ---
 [ANSWER]
-B
-A
 C
 [/ANSWER]
 
@@ -253,38 +268,42 @@ A. tell stories about the ancient societies that Greece evolved from
 B. honor important people in the community
 C. bring people from different groups together
 D. provide guidance on good and bad behavior
+[ANSWER]
+D
+[/ANSWER]
 
 17. How did the plays of Aristophanes compare to those of Aeschylus?
 A. They were in a different genre.
 B. They were more focused on fate, justice, and suffering.
 C. They were more popular among politicians and other important members of society.
 D. They had a greater impact on later cultures.
+[ANSWER]
+A
+[/ANSWER]
 
 18. What was one effect of the elaborate stage designs of Roman theater?
 A. They added Greek elements to plays.
 B. They directed attention to the plays' creators.
 C. They increased the popularity of plays among members of the imperial family.
 D. They improved the communication of the plays' themes and narratives to viewers.
+[ANSWER]
+D
+[/ANSWER]
 
 19. The word "resurgence" in the passage is closest in meaning to
 A. change
 B. debate
 C. history
 D. comeback
+[ANSWER]
+D
+[/ANSWER]
 
-20. There are four locations in the passage that indicate where the following sentence could be added: Few performances occurred around this time.
-Where would the sentence best fit?
+20. There are four locations in the passage that indicate where the following sentence could be added: Few performances occurred around this time. Where would the sentence best fit?
 A. Option A
 B. Option B
 C. Option C
-D. Option D
-
+D. Option D ---
 [ANSWER]
-D
-A
-D
-D
 C
 [/ANSWER]
-
----

@@ -1,22 +1,22 @@
 # reading-TPO-12
 
-## Module 1: Reading
+## Module 1
 
 ### Task 1 Fill in the missing letters (Questions 1–10)
 
 Early civilizations, including those in Mesopotamia, Egypt, the Indus Valley, and China, emerged around river valleys, where fertile land and water resources supported agriculture. Th\_\_ developed sophis\_\_\_\_\_\_\_ social struc\_\_\_\_\_, written lang\_\_\_\_\_, and adva\_\_\_\_ technologies, wh\_\_\_ allowed th\_\_ to thr\_\_\_ and esta\_\_\_\_\_ cities, tr\_\_\_ networks, and even empires. Just as important were their significant contributions to fields like art, science, and law. These developments were crucial in shaping the course of human history.
 
 [ANSWER]
-They:They
-sophisticated:sophisticated
-structures:structures
-languages:languages
-advanced:advanced
-which:which
-them:them
-thrive:thrive
-establish:establish
-trade:trade
+1:They
+2:sophisticated
+3:structures
+4:languages
+5:advanced
+6:which
+7:them
+8:thrive
+9:establish
+10:trade
 [/ANSWER]
 
 ---
@@ -33,7 +33,6 @@ A. To introduce new employees to staff
 B. To announce a change in a meeting schedule
 C. To apologize for a scheduling conflict
 D. To inform employees of a conference opportunity
-
 [ANSWER]
 B
 [/ANSWER]
@@ -42,8 +41,7 @@ B
 A. Wednesday, August 10th at 2:00 PM
 B. Wednesday, August 10th at 3:00 PM
 C. Friday, August 12th at 2:00 PM
-D. Friday, August 12th at 3:00 PM
-
+D. Friday, August 12th at 3:00 PM ---
 [ANSWER]
 D
 [/ANSWER]
@@ -77,7 +75,6 @@ A. He is about to celebrate his birthday.
 B. He has used Rebecca Yang's facility in the past.
 C. He is a professional event organizer.
 D. He has requested information about Rebecca Yang's facility.
-
 [ANSWER]
 D
 [/ANSWER]
@@ -87,7 +84,6 @@ A. Cooks
 B. Professional photographers
 C. People who can facilitate children's games
 D. People who can set up picnic tables
-
 [ANSWER]
 B
 [/ANSWER]
@@ -96,8 +92,7 @@ B
 A. Food choices
 B. Types of arts and crafts activities
 C. Dates available for booking
-D. Contact information of photographers
-
+D. Contact information of photographers ---
 [ANSWER]
 A
 [/ANSWER]
@@ -117,7 +112,6 @@ A. understand
 B. analyze
 C. communicate
 D. reduce
-
 [ANSWER]
 D
 [/ANSWER]
@@ -127,7 +121,6 @@ A. Reduced availability of nesting sites
 B. Changes in bird song
 C. Increased food sources
 D. Disrupted circadian rhythms
-
 [ANSWER]
 C
 [/ANSWER]
@@ -137,7 +130,6 @@ A. To identify birds that struggle to survive in urban settings
 B. To give examples of birds that have adjusted to living in urban settings
 C. To highlight the diversity of bird species in urban areas
 D. To suggest that all birds can adapt to urban environments
-
 [ANSWER]
 B
 [/ANSWER]
@@ -147,7 +139,6 @@ A. Introducing new bird species to cities
 B. Providing human-made food sources for birds
 C. Creating urban green spaces
 D. Decreasing the amount of noise in cities
-
 [ANSWER]
 C
 [/ANSWER]
@@ -156,31 +147,30 @@ C
 A. It disrupts the natural behaviors of birds.
 B. It allows birds to find food at night.
 C. It helps birds to adapt to city life.
-D. It increases the population of birds.
-
+D. It increases the population of birds. ---
 [ANSWER]
 A
 [/ANSWER]
 
 ---
 
-## Module 2: Reading
+## Module 2
 
 ### Task 1 Fill in the missing letters (Questions 1–10)
 
 Consciousness is the state of being aware of and able to think about one's own existence, thoughts, and surroundings. Wh\_\_ you lo\_\_ in a mir\_\_\_ and recognize your\_\_\_\_, you exh\_\_\_\_ self-awareness, wh\_\_\_ is n\_\_ unique t\_ humans b\_\_ is al\_\_ found in dolphins and great apes. Consciousness is not to be confused with cognition. The latter refers to mental processes involved in gaining knowledge and solving problems, like thinking, judging, and remembering.
 
 [ANSWER]
-When:When
-look:look
-mirror:mirror
-yourself:yourself
-exhibit:exhibit
-which:which
-not:not
-to:to
-but:but
-also:also
+1:When
+2:look
+3:mirror
+4:yourself
+5:exhibit
+6:which
+7:not
+8:to
+9:but
+10:also
 [/ANSWER]
 
 ---
@@ -206,7 +196,6 @@ A. To request attendance at a class
 B. To confirm a reservation for a class
 C. To update travel plans
 D. To provide registration instructions
-
 [ANSWER]
 B
 [/ANSWER]
@@ -215,8 +204,7 @@ B
 A. An apron
 B. A cutting board
 C. A chef's knife
-D. A notebook
-
+D. A notebook ---
 [ANSWER]
 B
 [/ANSWER]
@@ -250,7 +238,6 @@ A. To request information about Ms. Adams' research
 B. To invite Ms. Adams to speak at a conference
 C. To provide details about an event
 D. To announce participants of the poster sessions
-
 [ANSWER]
 C
 [/ANSWER]
@@ -260,7 +247,6 @@ A. lead panel discussions
 B. organize interactive workshops
 C. talk about research about emotions
 D. present her research in the poster session
-
 [ANSWER]
 C
 [/ANSWER]
@@ -269,8 +255,7 @@ C
 A. It has been part of the conference in the past.
 B. It is for leading scholars of the field.
 C. It is open to the public.
-D. It will be held on August 31.
-
+D. It will be held on August 31. ---
 [ANSWER]
 A
 [/ANSWER]
@@ -290,7 +275,6 @@ A. success
 B. advancement
 C. activity
 D. expression
-
 [ANSWER]
 B
 [/ANSWER]
@@ -300,7 +284,6 @@ A. They were introduced by Joseph-Nicéphore Niépce.
 B. They allowed for multiple copies of an image.
 C. They required shorter exposure times than heliographs did.
 D. They made it unnecessary to use silver-plated copper.
-
 [ANSWER]
 C
 [/ANSWER]
@@ -310,7 +293,6 @@ A. By enabling instant image capture
 B. By reducing the need for delicate handling
 C. By providing detailed images on silver-plated copper
 D. By allowing multiple copies from a single negative
-
 [ANSWER]
 D
 [/ANSWER]
@@ -320,18 +302,15 @@ A. To highlight the role of Kodak in making photography accessible to the public
 B. To criticize the challenges of early photographic methods
 C. To explain how film was invented
 D. To suggest that Kodak introduced digital photography
-
 [ANSWER]
 A
 [/ANSWER]
 
-20. Insert the sentence into the passage.
-Insert this sentence: "These developments have rendered the use of film and many types of cameras obsolete."
+20. Insert the sentence into the passage. Insert this sentence: "These developments have rendered the use of film and many types of cameras obsolete."
 A. Option A
 B. Option B
 C. Option C
 D. Option D
-
 [ANSWER]
 C
 [/ANSWER]
