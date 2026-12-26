@@ -1,0 +1,5970 @@
+{
+  "schemaVersion": 1,
+  "bank": {
+    "updatedAt": "2026-12-24",
+    "total": 2038,
+    "mappingNotes": "Canonical IDs resolved from bank _build orig/final metadata plus old task audio/slot and transcript checks; committed to make sync/check independent of mutable _build files."
+  },
+  "sets": {
+    "2026-01-27": {
+      "reading": {
+        "1|1": "cw-052",
+        "1|2": "cw-053",
+        "1|3": "dl-031",
+        "1|4": "dl-008",
+        "1|5": "ac-011",
+        "1|6": "ac-035",
+        "2|1": "cw-054",
+        "2|2": "ac-005"
+      },
+      "writing": {
+        "Build a Sentence – 10": "bs-001",
+        "Build a Sentence – 3": "bs-009",
+        "Build a Sentence – 5": "bs-010",
+        "Build a Sentence – 8": "bs-011",
+        "Build a Sentence – 9": "bs-012",
+        "Build a Sentence – 4": "bs-013",
+        "Build a Sentence – 1": "bs-084",
+        "Build a Sentence – 2": "bs-085",
+        "Build a Sentence – 6": "bs-086",
+        "Build a Sentence – 7": "bs-087",
+        "Write an Email – 1": "em-019",
+        "Write for an Academic Discussion – 1": "ad-026"
+      },
+      "speaking": {
+        "Listen and Repeat": "lr-012",
+        "Take an Interview": "ti-001"
+      },
+      "listening": {
+        "1|1": [
+          "cr-033",
+          "cr-100",
+          "cr-103",
+          "cr-101",
+          "cr-106",
+          "cr-102",
+          "cr-105",
+          "cr-104",
+          "cr-107",
+          "cr-099",
+          "cr-096",
+          "cr-097"
+        ],
+        "1|2": [
+          "cn-035",
+          "cn-035"
+        ],
+        "1|3": [
+          "cn-034",
+          "cn-034"
+        ],
+        "1|4": [
+          "cn-038",
+          "cn-038"
+        ],
+        "1|5": [
+          "an-025",
+          "an-025"
+        ],
+        "1|6": [
+          "an-026",
+          "an-026"
+        ],
+        "1|7": [
+          "an-024",
+          "an-024"
+        ],
+        "1|8": [
+          "tk-010",
+          "tk-010",
+          "tk-010",
+          "tk-010"
+        ],
+        "1|9": [
+          "tk-063",
+          "tk-063",
+          "tk-063",
+          "tk-063"
+        ],
+        "2|1": [
+          "cr-095",
+          "cr-108",
+          "cr-098"
+        ],
+        "2|2": [
+          "cn-036",
+          "cn-036"
+        ],
+        "2|3": [
+          "cn-037",
+          "cn-037"
+        ],
+        "2|4": [
+          "tk-051",
+          "tk-051",
+          "tk-051",
+          "tk-051"
+        ],
+        "2|5": [
+          "tk-052",
+          "tk-052",
+          "tk-052",
+          "tk-052"
+        ]
+      }
+    },
+    "2026-01-28": {
+      "reading": {
+        "1|1": "cw-020",
+        "1|2": "cw-001",
+        "1|3": "dl-032",
+        "1|4": "dl-033",
+        "1|5": "dl-034",
+        "1|6": "dl-009",
+        "1|7": "ac-036",
+        "2|1": "cw-055",
+        "2|2": "ac-021"
+      },
+      "writing": {
+        "Build a Sentence – 8": "bs-014",
+        "Build a Sentence – 1": "bs-088",
+        "Build a Sentence – 10": "bs-089",
+        "Build a Sentence – 2": "bs-090",
+        "Build a Sentence – 3": "bs-091",
+        "Build a Sentence – 4": "bs-092",
+        "Build a Sentence – 5": "bs-093",
+        "Build a Sentence – 6": "bs-094",
+        "Build a Sentence – 7": "bs-095",
+        "Build a Sentence – 9": "bs-096",
+        "Write an Email – 1": "em-002",
+        "Write for an Academic Discussion – 1": "ad-001"
+      },
+      "speaking": {
+        "Listen and Repeat": "lr-026",
+        "Take an Interview": "ti-002"
+      },
+      "listening": {
+        "1|1": [
+          "cr-034",
+          "cr-114",
+          "cr-119",
+          "cr-112",
+          "cr-118",
+          "cr-109",
+          "cr-117",
+          "cr-035",
+          "cr-111",
+          "cr-002",
+          "cr-113",
+          "cr-110"
+        ],
+        "1|2": [
+          "cn-041",
+          "cn-041"
+        ],
+        "1|3": [
+          "cn-040",
+          "cn-040"
+        ],
+        "1|4": [
+          "cn-039",
+          "cn-039"
+        ],
+        "1|5": [
+          "an-028",
+          "an-028"
+        ],
+        "1|6": [
+          "an-029",
+          "an-029"
+        ],
+        "1|7": [
+          "an-027",
+          "an-027"
+        ],
+        "1|8": [
+          "tk-053",
+          "tk-053",
+          "tk-053",
+          "tk-053"
+        ],
+        "1|9": [
+          "tk-054",
+          "tk-054",
+          "tk-054",
+          "tk-054"
+        ],
+        "2|1": [
+          "cr-115",
+          "cr-006",
+          "cr-116"
+        ],
+        "2|2": [
+          "cn-042",
+          "cn-042"
+        ],
+        "2|3": [
+          "cn-043",
+          "cn-043"
+        ],
+        "2|4": [
+          "tk-055",
+          "tk-055",
+          "tk-055",
+          "tk-055"
+        ],
+        "2|5": [
+          "tk-011",
+          "tk-011",
+          "tk-011",
+          "tk-011"
+        ]
+      }
+    },
+    "2026-02-01": {
+      "reading": {
+        "1|1": "cw-021",
+        "1|2": "cw-056",
+        "1|3": "dl-036",
+        "1|4": "dl-010",
+        "1|5": "dl-035",
+        "1|6": "dl-001",
+        "1|7": "ac-037",
+        "2|1": "cw-057",
+        "2|2": "ac-022"
+      },
+      "writing": {
+        "Build a Sentence – 1": "bs-015",
+        "Build a Sentence – 10": "bs-016",
+        "Build a Sentence – 2": "bs-017",
+        "Build a Sentence – 3": "bs-018",
+        "Build a Sentence – 4": "bs-019",
+        "Build a Sentence – 5": "bs-020",
+        "Build a Sentence – 6": "bs-021",
+        "Build a Sentence – 7": "bs-022",
+        "Build a Sentence – 8": "bs-023",
+        "Build a Sentence – 9": "bs-024",
+        "Write an Email – 1": "em-004",
+        "Write for an Academic Discussion – 1": "ad-006"
+      },
+      "speaking": {
+        "Listen and Repeat": "lr-013",
+        "Take an Interview": "ti-013"
+      },
+      "listening": {
+        "1|1": [
+          "cr-124",
+          "cr-036",
+          "cr-132",
+          "cr-122",
+          "cr-125",
+          "cr-133",
+          "cr-131",
+          "cr-121",
+          "cr-129",
+          "cr-127",
+          "cr-126",
+          "cr-128"
+        ],
+        "1|2": [
+          "cn-048",
+          "cn-048"
+        ],
+        "1|3": [
+          "cn-047",
+          "cn-047"
+        ],
+        "1|4": [
+          "cn-045",
+          "cn-045"
+        ],
+        "1|5": [
+          "an-030",
+          "an-030"
+        ],
+        "1|6": [
+          "an-032",
+          "an-032"
+        ],
+        "1|7": [
+          "an-031",
+          "an-031"
+        ],
+        "1|8": [
+          "tk-057",
+          "tk-057",
+          "tk-057",
+          "tk-057"
+        ],
+        "1|9": [
+          "tk-059",
+          "tk-059",
+          "tk-059",
+          "tk-059"
+        ],
+        "2|1": [
+          "cr-120",
+          "cr-130",
+          "cr-123"
+        ],
+        "2|2": [
+          "cn-046",
+          "cn-046"
+        ],
+        "2|3": [
+          "cn-044",
+          "cn-044"
+        ],
+        "2|4": [
+          "tk-058",
+          "tk-058",
+          "tk-058",
+          "tk-058"
+        ],
+        "2|5": [
+          "tk-056",
+          "tk-056",
+          "tk-056",
+          "tk-056"
+        ]
+      }
+    },
+    "2026-02-01 (2)": {
+      "reading": {
+        "1|1": "cw-021",
+        "1|2": "cw-022",
+        "1|3": "dl-011",
+        "1|4": "dl-010",
+        "1|5": "dl-037",
+        "1|6": "dl-038",
+        "1|7": "ac-038",
+        "2|1": "cw-058",
+        "2|2": "ac-006"
+      },
+      "writing": {
+        "Build a Sentence – 1": "bs-015",
+        "Build a Sentence – 10": "bs-016",
+        "Build a Sentence – 2": "bs-017",
+        "Build a Sentence – 3": "bs-018",
+        "Build a Sentence – 4": "bs-019",
+        "Build a Sentence – 5": "bs-020",
+        "Build a Sentence – 6": "bs-021",
+        "Build a Sentence – 7": "bs-022",
+        "Build a Sentence – 8": "bs-023",
+        "Build a Sentence – 9": "bs-024",
+        "Write an Email – 1": "em-004",
+        "Write for an Academic Discussion – 1": "ad-006"
+      },
+      "speaking": {
+        "Listen and Repeat": "lr-014",
+        "Take an Interview": "ti-023"
+      },
+      "listening": {
+        "1|1": [
+          "cr-147",
+          "cr-036",
+          "cr-144",
+          "cr-137",
+          "cr-135",
+          "cr-143",
+          "cr-139",
+          "cr-140",
+          "cr-138",
+          "cr-142",
+          "cr-145",
+          "cr-141"
+        ],
+        "1|2": [
+          "cn-052",
+          "cn-052"
+        ],
+        "1|3": [
+          "cn-050",
+          "cn-050"
+        ],
+        "1|4": [
+          "cn-049",
+          "cn-049"
+        ],
+        "1|5": [
+          "an-033",
+          "an-033"
+        ],
+        "1|6": [
+          "an-002",
+          "an-002"
+        ],
+        "1|7": [
+          "an-001",
+          "an-001"
+        ],
+        "1|8": [
+          "tk-063",
+          "tk-063",
+          "tk-063",
+          "tk-063"
+        ],
+        "1|9": [
+          "tk-061",
+          "tk-061",
+          "tk-061",
+          "tk-061"
+        ],
+        "2|1": [
+          "cr-136",
+          "cr-146",
+          "cr-134"
+        ],
+        "2|2": [
+          "cn-005",
+          "cn-005"
+        ],
+        "2|3": [
+          "cn-051",
+          "cn-051"
+        ],
+        "2|4": [
+          "tk-062",
+          "tk-062",
+          "tk-062",
+          "tk-062"
+        ],
+        "2|5": [
+          "tk-060",
+          "tk-060",
+          "tk-060",
+          "tk-060"
+        ]
+      }
+    },
+    "2026-02-02": {
+      "reading": {
+        "1|1": "cw-009",
+        "1|2": "cw-002",
+        "1|3": "dl-013",
+        "1|4": "dl-012",
+        "1|5": "ac-012",
+        "1|6": "ac-007",
+        "2|1": "cw-023",
+        "2|2": "ac-001"
+      },
+      "writing": {
+        "Build a Sentence – 1": "bs-004",
+        "Build a Sentence – 10": "bs-097",
+        "Build a Sentence – 2": "bs-098",
+        "Build a Sentence – 3": "bs-099",
+        "Build a Sentence – 4": "bs-100",
+        "Build a Sentence – 5": "bs-101",
+        "Build a Sentence – 6": "bs-102",
+        "Build a Sentence – 7": "bs-103",
+        "Build a Sentence – 8": "bs-104",
+        "Build a Sentence – 9": "bs-105",
+        "Write an Email – 1": "em-005",
+        "Write for an Academic Discussion – 1": "ad-027"
+      },
+      "speaking": {
+        "Listen and Repeat": "lr-015",
+        "Take an Interview": "ti-014"
+      },
+      "listening": {
+        "1|1": [
+          "cr-003",
+          "cr-038",
+          "cr-046",
+          "cr-041",
+          "cr-047",
+          "cr-048",
+          "cr-039",
+          "cr-040",
+          "cr-043",
+          "cr-045",
+          "cr-008",
+          "cr-044"
+        ],
+        "1|2": [
+          "cn-010",
+          "cn-010"
+        ],
+        "1|3": [
+          "cn-008",
+          "cn-008"
+        ],
+        "1|4": [
+          "cn-009",
+          "cn-009"
+        ],
+        "1|5": [
+          "an-008",
+          "an-008"
+        ],
+        "1|6": [
+          "an-009",
+          "an-009"
+        ],
+        "1|7": [
+          "an-007",
+          "an-007"
+        ],
+        "1|8": [
+          "tk-012",
+          "tk-012",
+          "tk-012",
+          "tk-012"
+        ],
+        "1|9": [
+          "tk-015",
+          "tk-015",
+          "tk-015",
+          "tk-015"
+        ],
+        "2|1": [
+          "cr-037",
+          "cr-042",
+          "cr-007"
+        ],
+        "2|2": [
+          "cn-006",
+          "cn-006"
+        ],
+        "2|3": [
+          "cn-007",
+          "cn-007"
+        ],
+        "2|4": [
+          "tk-013",
+          "tk-013",
+          "tk-013",
+          "tk-013"
+        ],
+        "2|5": [
+          "tk-014",
+          "tk-014",
+          "tk-014",
+          "tk-014"
+        ]
+      }
+    },
+    "2026-02-02 (2)": {
+      "reading": {
+        "1|1": "cw-009",
+        "1|2": "cw-002",
+        "1|3": "dl-013",
+        "1|4": "dl-012",
+        "1|5": "ac-012",
+        "1|6": "ac-007",
+        "2|1": "cw-023",
+        "2|2": "ac-001"
+      },
+      "writing": {
+        "Build a Sentence – 5": "bs-001",
+        "Build a Sentence – 4": "bs-011",
+        "Build a Sentence – 9": "bs-025",
+        "Build a Sentence – 1": "bs-106",
+        "Build a Sentence – 10": "bs-107",
+        "Build a Sentence – 2": "bs-108",
+        "Build a Sentence – 3": "bs-109",
+        "Build a Sentence – 6": "bs-110",
+        "Build a Sentence – 7": "bs-111",
+        "Build a Sentence – 8": "bs-112",
+        "Write an Email – 1": "em-006",
+        "Write for an Academic Discussion – 1": "ad-007"
+      },
+      "speaking": {
+        "Listen and Repeat": "lr-015",
+        "Take an Interview": "ti-014"
+      },
+      "listening": {
+        "1|1": [
+          "cr-003",
+          "cr-038",
+          "cr-046",
+          "cr-041",
+          "cr-047",
+          "cr-048",
+          "cr-039",
+          "cr-040",
+          "cr-043",
+          "cr-045",
+          "cr-008",
+          "cr-044"
+        ],
+        "1|2": [
+          "cn-010",
+          "cn-010"
+        ],
+        "1|3": [
+          "cn-008",
+          "cn-008"
+        ],
+        "1|4": [
+          "cn-009",
+          "cn-009"
+        ],
+        "1|5": [
+          "an-008",
+          "an-008"
+        ],
+        "1|6": [
+          "an-009",
+          "an-009"
+        ],
+        "1|7": [
+          "an-007",
+          "an-007"
+        ],
+        "1|8": [
+          "tk-012",
+          "tk-012",
+          "tk-012",
+          "tk-012"
+        ],
+        "1|9": [
+          "tk-015",
+          "tk-015",
+          "tk-015",
+          "tk-015"
+        ],
+        "2|1": [
+          "cr-037",
+          "cr-042",
+          "cr-007"
+        ],
+        "2|2": [
+          "cn-006",
+          "cn-006"
+        ],
+        "2|3": [
+          "cn-007",
+          "cn-007"
+        ],
+        "2|4": [
+          "tk-013",
+          "tk-013",
+          "tk-013",
+          "tk-013"
+        ],
+        "2|5": [
+          "tk-014",
+          "tk-014",
+          "tk-014",
+          "tk-014"
+        ]
+      }
+    },
+    "2026-02-04": {
+      "reading": {
+        "1|1": "cw-024",
+        "1|2": "cw-004",
+        "1|3": "dl-002",
+        "1|4": "dl-014",
+        "1|5": "dl-015",
+        "1|6": "dl-016",
+        "1|7": "ac-011",
+        "2|1": "cw-025",
+        "2|2": "ac-013"
+      },
+      "writing": {
+        "Build a Sentence – 1": "bs-113",
+        "Build a Sentence – 10": "bs-114",
+        "Build a Sentence – 2": "bs-115",
+        "Build a Sentence – 3": "bs-116",
+        "Build a Sentence – 4": "bs-117",
+        "Build a Sentence – 5": "bs-118",
+        "Build a Sentence – 6": "bs-119",
+        "Build a Sentence – 7": "bs-120",
+        "Build a Sentence – 8": "bs-121",
+        "Build a Sentence – 9": "bs-122",
+        "Write an Email – 1": "em-012",
+        "Write for an Academic Discussion – 1": "ad-013"
+      },
+      "speaking": {
+        "Listen and Repeat": "lr-016",
+        "Take an Interview": "ti-006"
+      },
+      "listening": {
+        "1|1": [
+          "cr-015",
+          "cr-011",
+          "cr-016",
+          "cr-017",
+          "cr-001",
+          "cr-004",
+          "cr-002",
+          "cr-012",
+          "cr-014",
+          "cr-010",
+          "cr-013",
+          "cr-009"
+        ],
+        "1|2": [
+          "cn-001",
+          "cn-001"
+        ],
+        "1|3": [
+          "cn-003",
+          "cn-003"
+        ],
+        "1|4": [
+          "cn-002",
+          "cn-002"
+        ],
+        "1|5": [
+          "an-003",
+          "an-003"
+        ],
+        "1|6": [
+          "an-004",
+          "an-004"
+        ],
+        "1|7": [
+          "an-005",
+          "an-005"
+        ],
+        "1|8": [
+          "tk-001",
+          "tk-001",
+          "tk-001",
+          "tk-001"
+        ],
+        "1|9": [
+          "tk-005",
+          "tk-005",
+          "tk-005",
+          "tk-005"
+        ],
+        "2|1": [
+          "cr-149",
+          "cr-150",
+          "cr-148"
+        ],
+        "2|2": [
+          "cn-053",
+          "cn-053"
+        ],
+        "2|3": [
+          "cn-054",
+          "cn-054"
+        ],
+        "2|4": [
+          "tk-065",
+          "tk-065",
+          "tk-065",
+          "tk-065"
+        ],
+        "2|5": [
+          "tk-064",
+          "tk-064",
+          "tk-064",
+          "tk-064"
+        ]
+      }
+    },
+    "2026-02-08": {
+      "reading": {
+        "1|1": "cw-026",
+        "1|2": "cw-027",
+        "1|3": "dl-040",
+        "1|4": "dl-039",
+        "1|5": "ac-039",
+        "1|6": "ac-012",
+        "2|1": "cw-025",
+        "2|2": "ac-013"
+      },
+      "writing": {
+        "Build a Sentence – 1": "bs-026",
+        "Build a Sentence – 10": "bs-027",
+        "Build a Sentence – 2": "bs-028",
+        "Build a Sentence – 3": "bs-029",
+        "Build a Sentence – 4": "bs-030",
+        "Build a Sentence – 5": "bs-031",
+        "Build a Sentence – 6": "bs-032",
+        "Build a Sentence – 7": "bs-033",
+        "Build a Sentence – 8": "bs-034",
+        "Build a Sentence – 9": "bs-035",
+        "Write an Email – 1": "em-007",
+        "Write for an Academic Discussion – 1": "ad-014"
+      },
+      "speaking": {
+        "Listen and Repeat": "lr-016",
+        "Take an Interview": "ti-006"
+      },
+      "listening": {
+        "1|1": [
+          "cr-015",
+          "cr-011",
+          "cr-016",
+          "cr-017",
+          "cr-001",
+          "cr-004",
+          "cr-002",
+          "cr-012",
+          "cr-014",
+          "cr-010",
+          "cr-013",
+          "cr-009"
+        ],
+        "1|2": [
+          "cn-001",
+          "cn-001"
+        ],
+        "1|3": [
+          "cn-003",
+          "cn-003"
+        ],
+        "1|4": [
+          "cn-002",
+          "cn-002"
+        ],
+        "1|5": [
+          "an-003",
+          "an-003"
+        ],
+        "1|6": [
+          "an-004",
+          "an-004"
+        ],
+        "1|7": [
+          "an-005",
+          "an-005"
+        ],
+        "1|8": [
+          "tk-001",
+          "tk-001",
+          "tk-001",
+          "tk-001"
+        ],
+        "1|9": [
+          "tk-005",
+          "tk-005",
+          "tk-005",
+          "tk-005"
+        ],
+        "2|1": [
+          "cr-151",
+          "cr-007",
+          "cr-049"
+        ],
+        "2|2": [
+          "cn-056",
+          "cn-056"
+        ],
+        "2|3": [
+          "cn-055",
+          "cn-055"
+        ],
+        "2|4": [
+          "tk-066",
+          "tk-066",
+          "tk-066",
+          "tk-066"
+        ],
+        "2|5": [
+          "tk-067",
+          "tk-067",
+          "tk-067",
+          "tk-067"
+        ]
+      }
+    },
+    "2026-02-08 (2)": {
+      "reading": {
+        "1|1": "cw-024",
+        "1|2": "cw-004",
+        "1|3": "dl-002",
+        "1|4": "dl-014",
+        "1|5": "dl-015",
+        "1|6": "dl-016",
+        "1|7": "ac-011",
+        "2|1": "cw-059",
+        "2|2": "ac-040"
+      },
+      "writing": {
+        "Build a Sentence – 1": "bs-026",
+        "Build a Sentence – 10": "bs-027",
+        "Build a Sentence – 2": "bs-028",
+        "Build a Sentence – 3": "bs-029",
+        "Build a Sentence – 4": "bs-030",
+        "Build a Sentence – 5": "bs-031",
+        "Build a Sentence – 6": "bs-032",
+        "Build a Sentence – 7": "bs-033",
+        "Build a Sentence – 8": "bs-034",
+        "Build a Sentence – 9": "bs-035",
+        "Write an Email – 1": "em-007",
+        "Write for an Academic Discussion – 1": "ad-014"
+      },
+      "speaking": {
+        "Listen and Repeat": "lr-027",
+        "Take an Interview": "ti-015"
+      },
+      "listening": {
+        "1|1": [
+          "cr-015",
+          "cr-011",
+          "cr-016",
+          "cr-017",
+          "cr-001",
+          "cr-004",
+          "cr-002",
+          "cr-012",
+          "cr-014",
+          "cr-010",
+          "cr-013",
+          "cr-009"
+        ],
+        "1|2": [
+          "cn-001",
+          "cn-001"
+        ],
+        "1|3": [
+          "cn-003",
+          "cn-003"
+        ],
+        "1|4": [
+          "cn-002",
+          "cn-002"
+        ],
+        "1|5": [
+          "an-003",
+          "an-003"
+        ],
+        "1|6": [
+          "an-004",
+          "an-004"
+        ],
+        "1|7": [
+          "an-005",
+          "an-005"
+        ],
+        "1|8": [
+          "tk-001",
+          "tk-001",
+          "tk-001",
+          "tk-001"
+        ],
+        "1|9": [
+          "tk-005",
+          "tk-005",
+          "tk-005",
+          "tk-005"
+        ],
+        "2|1": [
+          "cr-154",
+          "cr-153",
+          "cr-152"
+        ],
+        "2|2": [
+          "cn-057",
+          "cn-057"
+        ],
+        "2|3": [
+          "cn-058",
+          "cn-058"
+        ],
+        "2|4": [
+          "tk-069",
+          "tk-069",
+          "tk-069",
+          "tk-069"
+        ],
+        "2|5": [
+          "tk-068",
+          "tk-068",
+          "tk-068",
+          "tk-068"
+        ]
+      }
+    },
+    "2026-02-10": {
+      "reading": {
+        "1|1": "cw-005",
+        "1|2": "cw-028",
+        "1|3": "dl-041",
+        "1|4": "dl-003",
+        "1|5": "dl-017",
+        "1|6": "dl-042",
+        "1|7": "ac-014",
+        "2|1": "cw-060",
+        "2|2": "ac-013"
+      },
+      "writing": {
+        "Build a Sentence – 7": "bs-005",
+        "Build a Sentence – 5": "bs-036",
+        "Build a Sentence – 1": "bs-123",
+        "Build a Sentence – 10": "bs-124",
+        "Build a Sentence – 2": "bs-125",
+        "Build a Sentence – 3": "bs-126",
+        "Build a Sentence – 4": "bs-127",
+        "Build a Sentence – 6": "bs-128",
+        "Build a Sentence – 8": "bs-129",
+        "Build a Sentence – 9": "bs-130",
+        "Write an Email – 1": "em-020",
+        "Write for an Academic Discussion – 1": "ad-028"
+      },
+      "speaking": {
+        "Listen and Repeat": "lr-017",
+        "Take an Interview": "ti-003"
+      },
+      "listening": {
+        "1|1": [
+          "cr-164",
+          "cr-050",
+          "cr-161",
+          "cr-166",
+          "cr-158",
+          "cr-155",
+          "cr-160",
+          "cr-157",
+          "cr-156",
+          "cr-163",
+          "cr-162",
+          "cr-165"
+        ],
+        "1|2": [
+          "cn-004",
+          "cn-004"
+        ],
+        "1|3": [
+          "cn-060",
+          "cn-060"
+        ],
+        "1|4": [
+          "cn-059",
+          "cn-059"
+        ],
+        "1|5": [
+          "an-035",
+          "an-035"
+        ],
+        "1|6": [
+          "an-036",
+          "an-036"
+        ],
+        "1|7": [
+          "an-034",
+          "an-034"
+        ],
+        "1|8": [
+          "tk-071",
+          "tk-071",
+          "tk-071",
+          "tk-071"
+        ],
+        "1|9": [
+          "tk-070",
+          "tk-070",
+          "tk-070",
+          "tk-070"
+        ],
+        "2|1": [
+          "cr-167",
+          "cr-159",
+          "cr-049"
+        ],
+        "2|2": [
+          "cn-062",
+          "cn-062"
+        ],
+        "2|3": [
+          "cn-061",
+          "cn-061"
+        ],
+        "2|4": [
+          "tk-017",
+          "tk-017",
+          "tk-017",
+          "tk-017"
+        ],
+        "2|5": [
+          "tk-016",
+          "tk-016",
+          "tk-016",
+          "tk-016"
+        ]
+      }
+    },
+    "2026-02-23": {
+      "reading": {
+        "1|1": "cw-027",
+        "1|2": "cw-061",
+        "1|3": "dl-018",
+        "1|4": "dl-008",
+        "1|5": "ac-023",
+        "1|6": "ac-041",
+        "2|1": "cw-062",
+        "2|2": "ac-021"
+      },
+      "writing": {
+        "Build a Sentence – 6": "bs-006",
+        "Build a Sentence – 2": "bs-037",
+        "Build a Sentence – 5": "bs-038",
+        "Build a Sentence – 1": "bs-131",
+        "Build a Sentence – 10": "bs-132",
+        "Build a Sentence – 3": "bs-133",
+        "Build a Sentence – 4": "bs-134",
+        "Build a Sentence – 7": "bs-135",
+        "Build a Sentence – 8": "bs-136",
+        "Build a Sentence – 9": "bs-137",
+        "Write an Email – 1": "em-008",
+        "Write for an Academic Discussion – 1": "ad-015"
+      },
+      "speaking": {
+        "Listen and Repeat": "lr-012",
+        "Take an Interview": "ti-004"
+      },
+      "listening": {
+        "1|1": [
+          "cr-175",
+          "cr-177",
+          "cr-178",
+          "cr-180",
+          "cr-179",
+          "cr-169",
+          "cr-181",
+          "cr-176",
+          "cr-174",
+          "cr-004",
+          "cr-172",
+          "cr-168"
+        ],
+        "1|2": [
+          "cn-065",
+          "cn-065"
+        ],
+        "1|3": [
+          "cn-001",
+          "cn-001"
+        ],
+        "1|4": [
+          "cn-064",
+          "cn-064"
+        ],
+        "1|5": [
+          "an-037",
+          "an-037"
+        ],
+        "1|6": [
+          "an-038",
+          "an-038"
+        ],
+        "1|7": [
+          "an-039",
+          "an-039"
+        ],
+        "1|8": [
+          "tk-075",
+          "tk-075",
+          "tk-075",
+          "tk-075"
+        ],
+        "1|9": [
+          "tk-074",
+          "tk-074",
+          "tk-074",
+          "tk-074"
+        ],
+        "2|1": [
+          "cr-173",
+          "cr-171",
+          "cr-170"
+        ],
+        "2|2": [
+          "cn-063",
+          "cn-063"
+        ],
+        "2|3": [
+          "cn-066",
+          "cn-066"
+        ],
+        "2|4": [
+          "tk-073",
+          "tk-073",
+          "tk-073",
+          "tk-073"
+        ],
+        "2|5": [
+          "tk-072",
+          "tk-072",
+          "tk-072",
+          "tk-072"
+        ]
+      }
+    },
+    "2026-02-25": {
+      "reading": {
+        "1|1": "cw-029",
+        "1|2": "cw-063",
+        "1|3": "dl-002",
+        "1|4": "dl-044",
+        "1|5": "dl-043",
+        "1|6": "dl-009",
+        "1|7": "ac-043",
+        "2|1": "cw-064",
+        "2|2": "ac-042"
+      },
+      "writing": {
+        "Build a Sentence – 3": "bs-004",
+        "Build a Sentence – 10": "bs-010",
+        "Build a Sentence – 1": "bs-012",
+        "Build a Sentence – 2": "bs-037",
+        "Build a Sentence – 7": "bs-038",
+        "Build a Sentence – 4": "bs-039",
+        "Build a Sentence – 9": "bs-040",
+        "Build a Sentence – 8": "bs-041",
+        "Build a Sentence – 5": "bs-138",
+        "Build a Sentence – 6": "bs-139",
+        "Write an Email – 1": "em-006",
+        "Write for an Academic Discussion – 1": "ad-002"
+      },
+      "speaking": {
+        "Listen and Repeat": "lr-028",
+        "Take an Interview": "ti-024"
+      },
+      "listening": {
+        "1|1": [
+          "cr-052",
+          "cr-058",
+          "cr-056",
+          "cr-062",
+          "cr-055",
+          "cr-051",
+          "cr-060",
+          "cr-057",
+          "cr-061",
+          "cr-059",
+          "cr-053",
+          "cr-054"
+        ],
+        "1|2": [
+          "cn-013",
+          "cn-013"
+        ],
+        "1|3": [
+          "cn-011",
+          "cn-011"
+        ],
+        "1|4": [
+          "cn-012",
+          "cn-012"
+        ],
+        "1|5": [
+          "an-010",
+          "an-010"
+        ],
+        "1|6": [
+          "an-001",
+          "an-001"
+        ],
+        "1|7": [
+          "an-011",
+          "an-011"
+        ],
+        "1|8": [
+          "tk-018",
+          "tk-018",
+          "tk-018",
+          "tk-018"
+        ],
+        "1|9": [
+          "tk-001",
+          "tk-001",
+          "tk-001",
+          "tk-001"
+        ],
+        "2|1": [
+          "cr-182",
+          "cr-183",
+          "cr-184"
+        ],
+        "2|2": [
+          "cn-067",
+          "cn-067"
+        ],
+        "2|3": [
+          "cn-068",
+          "cn-068"
+        ],
+        "2|4": [
+          "tk-076",
+          "tk-076",
+          "tk-076",
+          "tk-076"
+        ],
+        "2|5": [
+          "tk-077",
+          "tk-077",
+          "tk-077",
+          "tk-077"
+        ]
+      }
+    },
+    "2026-02-28": {
+      "reading": {
+        "1|1": "cw-065",
+        "1|2": "cw-066",
+        "1|3": "dl-045",
+        "1|4": "dl-004",
+        "1|5": "ac-045",
+        "1|6": "ac-044",
+        "2|1": "cw-006",
+        "2|2": "ac-015"
+      },
+      "writing": {
+        "Build a Sentence – 2": "bs-001",
+        "Build a Sentence – 7": "bs-007",
+        "Build a Sentence – 4": "bs-009",
+        "Build a Sentence – 1": "bs-025",
+        "Build a Sentence – 3": "bs-042",
+        "Build a Sentence – 10": "bs-140",
+        "Build a Sentence – 5": "bs-141",
+        "Build a Sentence – 6": "bs-142",
+        "Build a Sentence – 8": "bs-143",
+        "Build a Sentence – 9": "bs-144",
+        "Write an Email – 1": "em-009",
+        "Write for an Academic Discussion – 1": "ad-029"
+      },
+      "speaking": {
+        "Listen and Repeat": "lr-001",
+        "Take an Interview": "ti-007"
+      },
+      "listening": {
+        "1|1": [
+          "cr-052",
+          "cr-058",
+          "cr-056",
+          "cr-062",
+          "cr-055",
+          "cr-051",
+          "cr-060",
+          "cr-057",
+          "cr-061",
+          "cr-059",
+          "cr-053",
+          "cr-054"
+        ],
+        "1|2": [
+          "cn-013",
+          "cn-013"
+        ],
+        "1|3": [
+          "cn-011",
+          "cn-011"
+        ],
+        "1|4": [
+          "cn-012",
+          "cn-012"
+        ],
+        "1|5": [
+          "an-010",
+          "an-010"
+        ],
+        "1|6": [
+          "an-001",
+          "an-001"
+        ],
+        "1|7": [
+          "an-011",
+          "an-011"
+        ],
+        "1|8": [
+          "tk-018",
+          "tk-018",
+          "tk-018",
+          "tk-018"
+        ],
+        "1|9": [
+          "tk-001",
+          "tk-001",
+          "tk-001",
+          "tk-001"
+        ],
+        "2|1": [
+          "cr-187",
+          "cr-185",
+          "cr-186"
+        ],
+        "2|2": [
+          "cn-070",
+          "cn-070"
+        ],
+        "2|3": [
+          "cn-069",
+          "cn-069"
+        ],
+        "2|4": [
+          "tk-078",
+          "tk-078",
+          "tk-078",
+          "tk-078"
+        ],
+        "2|5": [
+          "tk-079",
+          "tk-079",
+          "tk-079",
+          "tk-079"
+        ]
+      }
+    },
+    "2026-05-24": {
+      "reading": {
+        "1|1": "cw-067",
+        "1|2": "cw-068",
+        "1|3": "cw-010",
+        "1|4": "cw-030",
+        "1|5": "cw-069",
+        "1|6": "cw-007",
+        "1|7": "ac-024",
+        "1|8": "ac-046",
+        "1|9": "ac-023"
+      },
+      "writing": {
+        "Write an Email – 1": "em-021",
+        "Write an Email – 2": "em-022",
+        "Write an Email – 3": "em-023",
+        "Write an Email – 4": "em-024",
+        "Write an Email – 5": "em-025",
+        "Write an Email – 6": "em-026",
+        "Write an Email – 7": "em-027",
+        "Write for an Academic Discussion – 6": "ad-001",
+        "Write for an Academic Discussion – 2": "ad-016",
+        "Write for an Academic Discussion – 3": "ad-016",
+        "Write for an Academic Discussion – 1": "ad-030",
+        "Write for an Academic Discussion – 4": "ad-031",
+        "Write for an Academic Discussion – 5": "ad-032",
+        "Write for an Academic Discussion – 7": "ad-033"
+      },
+      "speaking": {
+        "Listen and Repeat – 1": "lr-002",
+        "Listen and Repeat – 4": "lr-018",
+        "Listen and Repeat – 2": "lr-029",
+        "Listen and Repeat – 3": "lr-030",
+        "Take an Interview – 1": "ti-025",
+        "Take an Interview – 2": "ti-026",
+        "Take an Interview – 3": "ti-027",
+        "Take an Interview – 4": "ti-028",
+        "Take an Interview – 5": "ti-029",
+        "Take an Interview – 6": "ti-030"
+      },
+      "listening": {
+        "1|1": [
+          "tk-019",
+          "tk-019",
+          "tk-019",
+          "tk-019"
+        ],
+        "1|2": [
+          "tk-020",
+          "tk-020",
+          "tk-020",
+          "tk-020"
+        ],
+        "1|3": [
+          "tk-080",
+          "tk-080",
+          "tk-080",
+          "tk-080"
+        ],
+        "1|4": [
+          "tk-006",
+          "tk-006",
+          "tk-006",
+          "tk-006"
+        ]
+      }
+    },
+    "2026-05-29": {
+      "reading": {
+        "1|1": "cw-031",
+        "1|2": "cw-002",
+        "1|3": "dl-019",
+        "1|4": "dl-004",
+        "1|5": "ac-002",
+        "1|6": "ac-003",
+        "2|1": "cw-011",
+        "2|2": "ac-001"
+      },
+      "writing": {
+        "Build a Sentence – 8": "bs-003",
+        "Build a Sentence – 1": "bs-043",
+        "Build a Sentence – 10": "bs-044",
+        "Build a Sentence – 2": "bs-045",
+        "Build a Sentence – 3": "bs-046",
+        "Build a Sentence – 4": "bs-047",
+        "Build a Sentence – 5": "bs-048",
+        "Build a Sentence – 6": "bs-049",
+        "Build a Sentence – 7": "bs-050",
+        "Build a Sentence – 9": "bs-051",
+        "Write an Email – 1": "em-010",
+        "Write for an Academic Discussion – 1": "ad-001"
+      },
+      "speaking": {
+        "Listen and Repeat": "lr-005",
+        "Take an Interview": "ti-008"
+      },
+      "listening": {
+        "1|1": [
+          "cr-067",
+          "cr-073",
+          "cr-070",
+          "cr-071",
+          "cr-003",
+          "cr-072",
+          "cr-066",
+          "cr-064",
+          "cr-068",
+          "cr-063",
+          "cr-001",
+          "cr-069"
+        ],
+        "1|2": [
+          "cn-015",
+          "cn-015"
+        ],
+        "1|3": [
+          "cn-018",
+          "cn-018"
+        ],
+        "1|4": [
+          "cn-014",
+          "cn-014"
+        ],
+        "1|5": [
+          "an-014",
+          "an-014"
+        ],
+        "1|6": [
+          "an-013",
+          "an-013"
+        ],
+        "1|7": [
+          "an-012",
+          "an-012"
+        ],
+        "1|8": [
+          "tk-022",
+          "tk-022",
+          "tk-022",
+          "tk-022"
+        ],
+        "1|9": [
+          "tk-021",
+          "tk-021",
+          "tk-021",
+          "tk-021"
+        ],
+        "2|1": [
+          "cr-074",
+          "cr-065",
+          "cr-006"
+        ],
+        "2|2": [
+          "cn-016",
+          "cn-016"
+        ],
+        "2|3": [
+          "cn-017",
+          "cn-017"
+        ],
+        "2|4": [
+          "tk-023",
+          "tk-023",
+          "tk-023",
+          "tk-023"
+        ],
+        "2|5": [
+          "tk-004",
+          "tk-004",
+          "tk-004",
+          "tk-004"
+        ]
+      }
+    },
+    "2026-06-07": {
+      "reading": {
+        "1|1": "cw-005",
+        "1|2": "cw-012",
+        "1|3": "dl-020",
+        "1|4": "dl-022",
+        "1|5": "dl-023",
+        "1|6": "dl-021",
+        "1|7": "ac-002",
+        "2|1": "cw-032",
+        "2|2": "ac-004"
+      },
+      "writing": {
+        "Build a Sentence – 1": "bs-052",
+        "Build a Sentence – 10": "bs-053",
+        "Build a Sentence – 2": "bs-054",
+        "Build a Sentence – 3": "bs-055",
+        "Build a Sentence – 4": "bs-056",
+        "Build a Sentence – 5": "bs-057",
+        "Build a Sentence – 6": "bs-058",
+        "Build a Sentence – 7": "bs-059",
+        "Build a Sentence – 8": "bs-060",
+        "Build a Sentence – 9": "bs-061",
+        "Write an Email – 1": "em-011",
+        "Write for an Academic Discussion – 1": "ad-008"
+      },
+      "speaking": {
+        "Listen and Repeat": "lr-003",
+        "Take an Interview": "ti-005"
+      },
+      "listening": {
+        "1|1": [
+          "cr-193",
+          "cr-075",
+          "cr-189",
+          "cr-192",
+          "cr-195",
+          "cr-191"
+        ],
+        "1|2": [
+          "cn-023",
+          "cn-023"
+        ],
+        "1|3": [
+          "cn-019",
+          "cn-019",
+          "cn-019",
+          "cn-019"
+        ],
+        "1|4": [
+          "cn-022",
+          "cn-022",
+          "cn-022",
+          "cn-022"
+        ],
+        "1|5": [
+          "an-017",
+          "an-017"
+        ],
+        "1|6": [
+          "an-016",
+          "an-016"
+        ],
+        "1|7": [
+          "an-015",
+          "an-015",
+          "an-015",
+          "an-015"
+        ],
+        "1|8": [
+          "tk-026",
+          "tk-026",
+          "tk-026",
+          "tk-026"
+        ],
+        "1|9": [
+          "tk-027",
+          "tk-027",
+          "tk-027",
+          "tk-027"
+        ],
+        "2|1": [
+          "cr-194",
+          "cr-190",
+          "cr-188"
+        ],
+        "2|2": [
+          "cn-020",
+          "cn-020"
+        ],
+        "2|3": [
+          "cn-021",
+          "cn-021"
+        ],
+        "2|4": [
+          "tk-025",
+          "tk-025",
+          "tk-025",
+          "tk-025"
+        ],
+        "2|5": [
+          "tk-024",
+          "tk-024",
+          "tk-024",
+          "tk-024"
+        ]
+      }
+    },
+    "2026-06-08": {
+      "reading": {
+        "1|1": "cw-033",
+        "1|2": "cw-034",
+        "1|3": "dl-024",
+        "1|4": "dl-025",
+        "1|5": "ac-006",
+        "1|6": "ac-001",
+        "2|1": "cw-035",
+        "2|2": "ac-008"
+      },
+      "writing": {
+        "Build a Sentence – 1": "bs-062",
+        "Build a Sentence – 10": "bs-063",
+        "Build a Sentence – 2": "bs-064",
+        "Build a Sentence – 3": "bs-065",
+        "Build a Sentence – 4": "bs-066",
+        "Build a Sentence – 5": "bs-067",
+        "Build a Sentence – 6": "bs-068",
+        "Build a Sentence – 7": "bs-069",
+        "Build a Sentence – 8": "bs-070",
+        "Build a Sentence – 9": "bs-071",
+        "Write an Email – 1": "em-003",
+        "Write for an Academic Discussion – 1": "ad-009"
+      },
+      "speaking": {
+        "Listen and Repeat": "lr-004",
+        "Take an Interview": "ti-016"
+      },
+      "listening": {
+        "1|1": [
+          "cr-005",
+          "cr-020",
+          "cr-027",
+          "cr-024",
+          "cr-023",
+          "cr-030",
+          "cr-028",
+          "cr-021",
+          "cr-031",
+          "cr-026",
+          "cr-029",
+          "cr-019"
+        ],
+        "1|2": [
+          "cn-027",
+          "cn-027"
+        ],
+        "1|3": [
+          "cn-032",
+          "cn-032"
+        ],
+        "1|4": [
+          "cn-026",
+          "cn-026"
+        ],
+        "1|5": [
+          "an-020",
+          "an-020"
+        ],
+        "1|6": [
+          "an-019",
+          "an-019"
+        ],
+        "1|7": [
+          "an-018",
+          "an-018"
+        ],
+        "1|8": [
+          "tk-030",
+          "tk-030",
+          "tk-030",
+          "tk-030"
+        ],
+        "1|9": [
+          "tk-029",
+          "tk-029",
+          "tk-029",
+          "tk-029"
+        ],
+        "2|1": [
+          "cr-025",
+          "cr-018",
+          "cr-022"
+        ],
+        "2|2": [
+          "cn-025",
+          "cn-025"
+        ],
+        "2|3": [
+          "cn-024",
+          "cn-024"
+        ],
+        "2|4": [
+          "tk-028",
+          "tk-028",
+          "tk-028",
+          "tk-028"
+        ],
+        "2|5": [
+          "tk-081",
+          "tk-081",
+          "tk-081",
+          "tk-081"
+        ]
+      }
+    },
+    "2026-06-22": {
+      "reading": {
+        "1|1": "cw-070",
+        "1|2": "cw-002",
+        "1|3": "dl-046",
+        "1|4": "dl-018",
+        "1|5": "dl-048",
+        "1|6": "dl-047",
+        "1|7": "ac-005",
+        "2|1": "cw-071",
+        "2|2": "ac-047"
+      },
+      "writing": {
+        "Build a Sentence – 2": "bs-002",
+        "Build a Sentence – 6": "bs-036",
+        "Build a Sentence – 7": "bs-072",
+        "Build a Sentence – 5": "bs-073",
+        "Build a Sentence – 9": "bs-074",
+        "Build a Sentence – 8": "bs-075",
+        "Build a Sentence – 1": "bs-145",
+        "Build a Sentence – 10": "bs-146",
+        "Build a Sentence – 3": "bs-147",
+        "Build a Sentence – 4": "bs-148",
+        "Write an Email – 1": "em-028",
+        "Write for an Academic Discussion – 1": "ad-034"
+      },
+      "speaking": {
+        "Listen and Repeat": "lr-013",
+        "Take an Interview": "ti-013"
+      },
+      "listening": {
+        "1|1": [
+          "cr-034",
+          "cr-203",
+          "cr-033",
+          "cr-200",
+          "cr-202",
+          "cr-076",
+          "cr-196",
+          "cr-199",
+          "cr-205",
+          "cr-201",
+          "cr-050",
+          "cr-204"
+        ],
+        "1|2": [
+          "cn-075",
+          "cn-075"
+        ],
+        "1|3": [
+          "cn-073",
+          "cn-073"
+        ],
+        "1|4": [
+          "cn-071",
+          "cn-071"
+        ],
+        "1|5": [
+          "an-040",
+          "an-040"
+        ],
+        "1|6": [
+          "an-041",
+          "an-041"
+        ],
+        "1|7": [
+          "an-021",
+          "an-021"
+        ],
+        "1|8": [
+          "tk-083",
+          "tk-083",
+          "tk-083",
+          "tk-083"
+        ],
+        "1|9": [
+          "tk-084",
+          "tk-084",
+          "tk-084",
+          "tk-084"
+        ],
+        "2|1": [
+          "cr-197",
+          "cr-206",
+          "cr-198"
+        ],
+        "2|2": [
+          "cn-072",
+          "cn-072"
+        ],
+        "2|3": [
+          "cn-074",
+          "cn-074"
+        ],
+        "2|4": [
+          "tk-085",
+          "tk-085",
+          "tk-085",
+          "tk-085"
+        ],
+        "2|5": [
+          "tk-082",
+          "tk-082",
+          "tk-082",
+          "tk-082"
+        ]
+      }
+    },
+    "2026-06-24": {
+      "reading": {
+        "1|1": "cw-008",
+        "1|2": "cw-007",
+        "1|3": "dl-003",
+        "1|4": "dl-006",
+        "1|5": "dl-001",
+        "1|6": "dl-005",
+        "1|7": "ac-002",
+        "2|1": "cw-003",
+        "2|2": "ac-016"
+      },
+      "writing": {
+        "Build a Sentence – 2": "bs-002",
+        "Build a Sentence – 7": "bs-005",
+        "Build a Sentence – 1": "bs-007",
+        "Build a Sentence – 4": "bs-008",
+        "Build a Sentence – 10": "bs-076",
+        "Build a Sentence – 3": "bs-077",
+        "Build a Sentence – 5": "bs-078",
+        "Build a Sentence – 6": "bs-079",
+        "Build a Sentence – 8": "bs-080",
+        "Build a Sentence – 9": "bs-081",
+        "Write an Email – 1": "em-005",
+        "Write for an Academic Discussion – 1": "ad-003"
+      },
+      "speaking": {
+        "Listen and Repeat": "lr-006",
+        "Take an Interview": "ti-017"
+      },
+      "listening": {
+        "1|1": [
+          "cr-080",
+          "cr-088",
+          "cr-081",
+          "cr-079",
+          "cr-083",
+          "cr-087",
+          "cr-077",
+          "cr-032",
+          "cr-085",
+          "cr-086",
+          "cr-090",
+          "cr-078"
+        ],
+        "1|2": [
+          "cn-029",
+          "cn-029"
+        ],
+        "1|3": [
+          "cn-028",
+          "cn-028"
+        ],
+        "1|4": [
+          "cn-031",
+          "cn-031"
+        ],
+        "1|5": [
+          "an-022",
+          "an-022"
+        ],
+        "1|6": [
+          "an-002",
+          "an-002"
+        ],
+        "1|7": [
+          "an-006",
+          "an-006"
+        ],
+        "1|8": [
+          "tk-031",
+          "tk-031",
+          "tk-031",
+          "tk-031"
+        ],
+        "1|9": [
+          "tk-032",
+          "tk-032",
+          "tk-032",
+          "tk-032"
+        ],
+        "2|1": [
+          "cr-084",
+          "cr-089",
+          "cr-082"
+        ],
+        "2|2": [
+          "cn-004",
+          "cn-004"
+        ],
+        "2|3": [
+          "cn-030",
+          "cn-030"
+        ],
+        "2|4": [
+          "tk-033",
+          "tk-033",
+          "tk-033",
+          "tk-033"
+        ],
+        "2|5": [
+          "tk-004",
+          "tk-004",
+          "tk-004",
+          "tk-004"
+        ]
+      }
+    },
+    "2026-06-29": {
+      "reading": {
+        "1|1": "cw-072",
+        "1|2": "dl-049",
+        "1|3": "dl-050",
+        "1|4": "ac-006",
+        "1|5": "ac-001",
+        "1|6": "ac-008"
+      },
+      "writing": {
+        "Build a Sentence – 1": "bs-149",
+        "Build a Sentence – 10": "bs-150",
+        "Build a Sentence – 2": "bs-151",
+        "Build a Sentence – 3": "bs-152",
+        "Build a Sentence – 4": "bs-153",
+        "Build a Sentence – 5": "bs-154",
+        "Build a Sentence – 6": "bs-155",
+        "Build a Sentence – 7": "bs-156",
+        "Build a Sentence – 8": "bs-157",
+        "Build a Sentence – 9": "bs-158",
+        "Write an Email – 1": "em-029",
+        "Write for an Academic Discussion – 1": "ad-035"
+      },
+      "speaking": {
+        "Listen and Repeat": "lr-004",
+        "Take an Interview": "ti-031"
+      },
+      "listening": {
+        "1|1": [
+          "cr-005",
+          "cr-020",
+          "cr-027",
+          "cr-024",
+          "cr-023",
+          "cr-030",
+          "cr-028",
+          "cr-021",
+          "cr-031",
+          "cr-026",
+          "cr-029",
+          "cr-019"
+        ],
+        "1|2": [
+          "cn-027",
+          "cn-027"
+        ],
+        "1|3": [
+          "cn-032",
+          "cn-032"
+        ],
+        "1|4": [
+          "cn-026",
+          "cn-026"
+        ],
+        "1|5": [
+          "an-020",
+          "an-020"
+        ],
+        "1|7": [
+          "an-018",
+          "an-018"
+        ],
+        "1|8": [
+          "tk-030",
+          "tk-030",
+          "tk-030",
+          "tk-030"
+        ],
+        "1|9": [
+          "tk-029",
+          "tk-029",
+          "tk-029",
+          "tk-029"
+        ],
+        "2|1": [
+          "cr-025",
+          "cr-018",
+          "cr-022"
+        ],
+        "2|2": [
+          "cn-025",
+          "cn-025"
+        ],
+        "2|3": [
+          "cn-024",
+          "cn-024"
+        ],
+        "2|4": [
+          "tk-028",
+          "tk-028",
+          "tk-028",
+          "tk-028"
+        ],
+        "2|5": [
+          "tk-081",
+          "tk-081",
+          "tk-081",
+          "tk-081"
+        ],
+        "1|6": [
+          "an-019",
+          "an-019"
+        ]
+      }
+    },
+    "2026-07-04": {
+      "reading": {
+        "1|1": "cw-008",
+        "1|2": "cw-007",
+        "1|3": "dl-003",
+        "1|4": "dl-006",
+        "1|5": "dl-001",
+        "1|6": "dl-005",
+        "1|7": "ac-002",
+        "2|1": "cw-003",
+        "2|2": "ac-016"
+      },
+      "writing": {
+        "Build a Sentence – 2": "bs-002",
+        "Build a Sentence – 7": "bs-005",
+        "Build a Sentence – 1": "bs-007",
+        "Build a Sentence – 4": "bs-008",
+        "Build a Sentence – 10": "bs-076",
+        "Build a Sentence – 3": "bs-077",
+        "Build a Sentence – 5": "bs-078",
+        "Build a Sentence – 6": "bs-079",
+        "Build a Sentence – 8": "bs-080",
+        "Build a Sentence – 9": "bs-081",
+        "Write an Email – 1": "em-005",
+        "Write for an Academic Discussion – 1": "ad-003"
+      },
+      "speaking": {
+        "Listen and Repeat": "lr-006",
+        "Take an Interview": "ti-017"
+      },
+      "listening": {
+        "1|1": [
+          "cr-080",
+          "cr-088",
+          "cr-081",
+          "cr-079",
+          "cr-083",
+          "cr-087",
+          "cr-077",
+          "cr-032",
+          "cr-085",
+          "cr-086",
+          "cr-090",
+          "cr-078"
+        ],
+        "1|2": [
+          "cn-029",
+          "cn-029"
+        ],
+        "1|3": [
+          "cn-028",
+          "cn-028"
+        ],
+        "1|4": [
+          "cn-031",
+          "cn-031"
+        ],
+        "1|5": [
+          "an-022",
+          "an-022"
+        ],
+        "1|6": [
+          "an-002",
+          "an-002"
+        ],
+        "1|7": [
+          "an-006",
+          "an-006"
+        ],
+        "1|8": [
+          "tk-031",
+          "tk-031",
+          "tk-031",
+          "tk-031"
+        ],
+        "1|9": [
+          "tk-032",
+          "tk-032",
+          "tk-032",
+          "tk-032"
+        ],
+        "2|1": [
+          "cr-084",
+          "cr-089",
+          "cr-082"
+        ],
+        "2|2": [
+          "cn-004",
+          "cn-004"
+        ],
+        "2|3": [
+          "cn-030",
+          "cn-030"
+        ],
+        "2|4": [
+          "tk-033",
+          "tk-033",
+          "tk-033",
+          "tk-033"
+        ],
+        "2|5": [
+          "tk-004",
+          "tk-004",
+          "tk-004",
+          "tk-004"
+        ]
+      }
+    },
+    "2026-07-05": {
+      "reading": {
+        "1|1": "cw-006",
+        "1|2": "cw-013",
+        "1|3": "cw-036",
+        "1|4": "ac-049",
+        "1|5": "ac-048",
+        "1|6": "ac-009",
+        "1|7": "ac-025"
+      },
+      "writing": {
+        "Write an Email – 2": "em-002",
+        "Write an Email – 3": "em-008",
+        "Write an Email – 1": "em-030",
+        "Write an Email – 4": "em-031",
+        "Write for an Academic Discussion – 1": "ad-002",
+        "Write for an Academic Discussion – 4": "ad-004",
+        "Write for an Academic Discussion – 2": "ad-036",
+        "Write for an Academic Discussion – 3": "ad-037"
+      },
+      "speaking": {
+        "Listen and Repeat – 4": "lr-008",
+        "Listen and Repeat – 3": "lr-019",
+        "Listen and Repeat – 1": "lr-031",
+        "Listen and Repeat – 2": "lr-032",
+        "Listen and Repeat – 5": "lr-033",
+        "Take an Interview – 1": "ti-032",
+        "Take an Interview – 2": "ti-033",
+        "Take an Interview – 3": "ti-034",
+        "Take an Interview – 4": "ti-035",
+        "Take an Interview – 5": "ti-036"
+      },
+      "listening": {
+        "1|1": [
+          "tk-034",
+          "tk-034",
+          "tk-034",
+          "tk-034"
+        ],
+        "1|2": [
+          "an-042",
+          "an-042"
+        ],
+        "1|3": [
+          "cn-076",
+          "cn-076"
+        ],
+        "1|4": [
+          "tk-086",
+          "tk-086",
+          "tk-086",
+          "tk-086"
+        ]
+      }
+    },
+    "2026-07-08": {
+      "reading": {
+        "1|1": "cw-031",
+        "1|2": "cw-002",
+        "1|3": "dl-019",
+        "1|4": "dl-004",
+        "1|5": "ac-002",
+        "1|6": "ac-003",
+        "2|1": "cw-011",
+        "2|2": "ac-001"
+      },
+      "writing": {
+        "Build a Sentence – 8": "bs-003",
+        "Build a Sentence – 1": "bs-043",
+        "Build a Sentence – 10": "bs-044",
+        "Build a Sentence – 2": "bs-045",
+        "Build a Sentence – 3": "bs-046",
+        "Build a Sentence – 4": "bs-047",
+        "Build a Sentence – 5": "bs-048",
+        "Build a Sentence – 6": "bs-049",
+        "Build a Sentence – 7": "bs-050",
+        "Build a Sentence – 9": "bs-051",
+        "Write an Email – 1": "em-010",
+        "Write for an Academic Discussion – 1": "ad-001"
+      },
+      "speaking": {
+        "Listen and Repeat": "lr-005",
+        "Take an Interview": "ti-008"
+      },
+      "listening": {
+        "1|1": [
+          "cr-067",
+          "cr-073",
+          "cr-070",
+          "cr-071",
+          "cr-003",
+          "cr-072",
+          "cr-066",
+          "cr-064",
+          "cr-068",
+          "cr-063",
+          "cr-001",
+          "cr-069"
+        ],
+        "1|2": [
+          "cn-015",
+          "cn-015"
+        ],
+        "1|3": [
+          "cn-018",
+          "cn-018"
+        ],
+        "1|4": [
+          "cn-014",
+          "cn-014"
+        ],
+        "1|5": [
+          "an-014",
+          "an-014"
+        ],
+        "1|6": [
+          "an-013",
+          "an-013"
+        ],
+        "1|7": [
+          "an-012",
+          "an-012"
+        ],
+        "1|8": [
+          "tk-022",
+          "tk-022",
+          "tk-022",
+          "tk-022"
+        ],
+        "1|9": [
+          "tk-021",
+          "tk-021",
+          "tk-021",
+          "tk-021"
+        ],
+        "2|1": [
+          "cr-074",
+          "cr-065",
+          "cr-006"
+        ],
+        "2|2": [
+          "cn-016",
+          "cn-016"
+        ],
+        "2|3": [
+          "cn-017",
+          "cn-017"
+        ],
+        "2|4": [
+          "tk-023",
+          "tk-023",
+          "tk-023",
+          "tk-023"
+        ],
+        "2|5": [
+          "tk-004",
+          "tk-004",
+          "tk-004",
+          "tk-004"
+        ]
+      }
+    },
+    "2026-07-11": {
+      "reading": {
+        "1|1": "cw-033",
+        "1|2": "cw-034",
+        "1|3": "dl-024",
+        "1|4": "dl-025",
+        "1|5": "ac-006",
+        "1|6": "ac-001",
+        "2|1": "cw-035",
+        "2|2": "ac-008"
+      },
+      "writing": {
+        "Build a Sentence – 1": "bs-062",
+        "Build a Sentence – 10": "bs-063",
+        "Build a Sentence – 2": "bs-064",
+        "Build a Sentence – 3": "bs-065",
+        "Build a Sentence – 4": "bs-066",
+        "Build a Sentence – 5": "bs-067",
+        "Build a Sentence – 6": "bs-068",
+        "Build a Sentence – 7": "bs-069",
+        "Build a Sentence – 8": "bs-070",
+        "Build a Sentence – 9": "bs-071",
+        "Write an Email – 1": "em-003",
+        "Write for an Academic Discussion – 1": "ad-009"
+      },
+      "speaking": {
+        "Listen and Repeat": "lr-004",
+        "Take an Interview": "ti-016"
+      },
+      "listening": {
+        "1|1": [
+          "cr-005",
+          "cr-020",
+          "cr-027",
+          "cr-024",
+          "cr-023",
+          "cr-030",
+          "cr-028",
+          "cr-021",
+          "cr-031",
+          "cr-026",
+          "cr-029",
+          "cr-019"
+        ],
+        "1|2": [
+          "cn-027",
+          "cn-027"
+        ],
+        "1|3": [
+          "cn-032",
+          "cn-032"
+        ],
+        "1|4": [
+          "cn-026",
+          "cn-026"
+        ],
+        "1|5": [
+          "an-020",
+          "an-020"
+        ],
+        "1|6": [
+          "an-019",
+          "an-019"
+        ],
+        "1|7": [
+          "an-018",
+          "an-018"
+        ],
+        "1|8": [
+          "tk-030",
+          "tk-030",
+          "tk-030",
+          "tk-030"
+        ],
+        "1|9": [
+          "tk-029",
+          "tk-029",
+          "tk-029",
+          "tk-029"
+        ],
+        "2|1": [
+          "cr-025",
+          "cr-018",
+          "cr-022"
+        ],
+        "2|2": [
+          "cn-025",
+          "cn-025"
+        ],
+        "2|3": [
+          "cn-024",
+          "cn-024"
+        ],
+        "2|4": [
+          "tk-028",
+          "tk-028",
+          "tk-028",
+          "tk-028"
+        ],
+        "2|5": [
+          "tk-081",
+          "tk-081",
+          "tk-081",
+          "tk-081"
+        ]
+      }
+    },
+    "2026-07-13": {
+      "reading": {
+        "1|1": "cw-073",
+        "1|2": "cw-074",
+        "1|3": "dl-026",
+        "1|4": "dl-027",
+        "1|5": "ac-027",
+        "1|6": "ac-050",
+        "2|1": "cw-037",
+        "2|2": "ac-026"
+      },
+      "writing": {
+        "Build a Sentence – 10": "bs-082",
+        "Build a Sentence – 1": "bs-159",
+        "Build a Sentence – 2": "bs-160",
+        "Build a Sentence – 3": "bs-161",
+        "Build a Sentence – 4": "bs-162",
+        "Build a Sentence – 5": "bs-163",
+        "Build a Sentence – 6": "bs-164",
+        "Build a Sentence – 7": "bs-165",
+        "Build a Sentence – 8": "bs-166",
+        "Build a Sentence – 9": "bs-167",
+        "Write an Email – 1": "em-001",
+        "Write for an Academic Discussion – 1": "ad-010"
+      },
+      "speaking": {
+        "Listen and Repeat": "lr-007",
+        "Take an Interview": "ti-006"
+      },
+      "listening": {
+        "1|1": [
+          "cr-207",
+          "cr-208",
+          "cr-209",
+          "cr-210",
+          "cr-211",
+          "cr-212",
+          "cr-213",
+          "cr-214",
+          "cr-215",
+          "cr-216",
+          "cr-217",
+          "cr-218"
+        ],
+        "1|2": [
+          "cn-078",
+          "cn-078"
+        ],
+        "1|3": [
+          "cn-080",
+          "cn-080"
+        ],
+        "1|4": [
+          "cn-081",
+          "cn-081"
+        ],
+        "1|5": [
+          "an-044",
+          "an-044"
+        ],
+        "1|6": [
+          "an-045",
+          "an-045"
+        ],
+        "1|7": [
+          "an-043",
+          "an-043"
+        ],
+        "1|8": [
+          "tk-087",
+          "tk-087",
+          "tk-087",
+          "tk-087"
+        ],
+        "1|9": [
+          "tk-088",
+          "tk-088",
+          "tk-088",
+          "tk-088"
+        ],
+        "2|1": [
+          "cr-219",
+          "cr-220",
+          "cr-221"
+        ],
+        "2|2": [
+          "cn-077",
+          "cn-077"
+        ],
+        "2|3": [
+          "cn-079",
+          "cn-079"
+        ],
+        "2|4": [
+          "tk-090",
+          "tk-090",
+          "tk-090",
+          "tk-090"
+        ],
+        "2|5": [
+          "tk-089",
+          "tk-089",
+          "tk-089",
+          "tk-089"
+        ]
+      }
+    },
+    "2026-07-16": {
+      "reading": {
+        "1|1": "cw-075",
+        "1|2": "cw-026",
+        "1|3": "dl-052",
+        "1|4": "dl-051",
+        "1|5": "dl-001",
+        "1|6": "dl-053",
+        "1|7": "ac-052",
+        "2|1": "cw-076",
+        "2|2": "ac-051"
+      },
+      "writing": {
+        "Build a Sentence – 9": "bs-072",
+        "Build a Sentence – 2": "bs-073",
+        "Build a Sentence – 8": "bs-082",
+        "Build a Sentence – 1": "bs-168",
+        "Build a Sentence – 10": "bs-169",
+        "Build a Sentence – 3": "bs-170",
+        "Build a Sentence – 4": "bs-171",
+        "Build a Sentence – 5": "bs-172",
+        "Build a Sentence – 6": "bs-173",
+        "Build a Sentence – 7": "bs-174",
+        "Write an Email – 1": "em-032",
+        "Write for an Academic Discussion – 1": "ad-017"
+      },
+      "speaking": {
+        "Listen and Repeat": "lr-020",
+        "Take an Interview": "ti-018"
+      },
+      "listening": {
+        "1|1": [
+          "cr-224",
+          "cr-226",
+          "cr-232",
+          "cr-227",
+          "cr-233",
+          "cr-032",
+          "cr-230",
+          "cr-229",
+          "cr-231",
+          "cr-222",
+          "cr-035",
+          "cr-228"
+        ],
+        "1|2": [
+          "cn-084",
+          "cn-084"
+        ],
+        "1|3": [
+          "cn-086",
+          "cn-086"
+        ],
+        "1|4": [
+          "cn-085",
+          "cn-085"
+        ],
+        "1|5": [
+          "an-047",
+          "an-047"
+        ],
+        "1|6": [
+          "an-046",
+          "an-046"
+        ],
+        "1|7": [
+          "an-048",
+          "an-048"
+        ],
+        "1|8": [
+          "tk-093",
+          "tk-093",
+          "tk-093",
+          "tk-093"
+        ],
+        "1|9": [
+          "tk-091",
+          "tk-091",
+          "tk-091",
+          "tk-091"
+        ],
+        "2|1": [
+          "cr-234",
+          "cr-223",
+          "cr-225"
+        ],
+        "2|2": [
+          "cn-083",
+          "cn-083"
+        ],
+        "2|3": [
+          "cn-082",
+          "cn-082"
+        ],
+        "2|4": [
+          "tk-094",
+          "tk-094",
+          "tk-094",
+          "tk-094"
+        ],
+        "2|5": [
+          "tk-092",
+          "tk-092",
+          "tk-092",
+          "tk-092"
+        ]
+      }
+    },
+    "2026-07-18": {
+      "reading": {
+        "1|1": "cw-077",
+        "1|2": "cw-038",
+        "1|3": "dl-056",
+        "1|4": "dl-054",
+        "1|5": "dl-007",
+        "1|6": "dl-055",
+        "1|7": "ac-053",
+        "2|1": "cw-039",
+        "2|2": "ac-028"
+      },
+      "writing": {
+        "Build a Sentence – 10": "bs-002",
+        "Build a Sentence – 6": "bs-003",
+        "Build a Sentence – 8": "bs-006",
+        "Build a Sentence – 1": "bs-175",
+        "Build a Sentence – 2": "bs-176",
+        "Build a Sentence – 3": "bs-177",
+        "Build a Sentence – 4": "bs-178",
+        "Build a Sentence – 5": "bs-179",
+        "Build a Sentence – 7": "bs-180",
+        "Build a Sentence – 9": "bs-181",
+        "Write an Email – 1": "em-013",
+        "Write for an Academic Discussion – 1": "ad-004"
+      },
+      "speaking": {
+        "Listen and Repeat": "lr-009",
+        "Take an Interview": "ti-019"
+      },
+      "listening": {
+        "1|1": [
+          "cr-239",
+          "cr-091",
+          "cr-236",
+          "cr-242",
+          "cr-005",
+          "cr-244",
+          "cr-240",
+          "cr-238",
+          "cr-237",
+          "cr-241",
+          "cr-235",
+          "cr-245"
+        ],
+        "1|2": [
+          "cn-088",
+          "cn-088"
+        ],
+        "1|3": [
+          "cn-033",
+          "cn-033"
+        ],
+        "1|4": [
+          "cn-089",
+          "cn-089"
+        ],
+        "1|5": [
+          "an-049",
+          "an-049"
+        ],
+        "1|6": [
+          "an-050",
+          "an-050"
+        ],
+        "1|7": [
+          "an-051",
+          "an-051"
+        ],
+        "1|8": [
+          "tk-096",
+          "tk-096",
+          "tk-096",
+          "tk-096"
+        ],
+        "1|9": [
+          "tk-095",
+          "tk-095",
+          "tk-095",
+          "tk-095"
+        ],
+        "2|1": [
+          "cr-093",
+          "cr-092",
+          "cr-243"
+        ],
+        "2|2": [
+          "cn-090",
+          "cn-090"
+        ],
+        "2|3": [
+          "cn-087",
+          "cn-087"
+        ],
+        "2|4": [
+          "tk-097",
+          "tk-097",
+          "tk-097",
+          "tk-097"
+        ],
+        "2|5": [
+          "tk-007",
+          "tk-007",
+          "tk-007",
+          "tk-007"
+        ]
+      }
+    },
+    "2026-07-19": {
+      "reading": {
+        "1|1": "cw-040",
+        "1|2": "cw-020",
+        "1|3": "dl-011",
+        "1|4": "dl-002",
+        "1|5": "dl-057",
+        "1|6": "dl-017",
+        "1|7": "ac-054",
+        "2|1": "cw-006",
+        "2|2": "ac-016"
+      },
+      "writing": {
+        "Build a Sentence – 3": "bs-001",
+        "Build a Sentence – 1": "bs-004",
+        "Build a Sentence – 2": "bs-013",
+        "Build a Sentence – 7": "bs-039",
+        "Build a Sentence – 9": "bs-040",
+        "Build a Sentence – 6": "bs-041",
+        "Build a Sentence – 8": "bs-042",
+        "Build a Sentence – 10": "bs-182",
+        "Build a Sentence – 4": "bs-183",
+        "Build a Sentence – 5": "bs-184",
+        "Write an Email – 1": "em-006",
+        "Write for an Academic Discussion – 1": "ad-002"
+      },
+      "speaking": {
+        "Listen and Repeat": "lr-006",
+        "Take an Interview": "ti-037"
+      },
+      "listening": {
+        "1|1": [
+          "cr-257",
+          "cr-253",
+          "cr-258",
+          "cr-254",
+          "cr-001",
+          "cr-256",
+          "cr-247",
+          "cr-252",
+          "cr-249",
+          "cr-246",
+          "cr-250",
+          "cr-008"
+        ],
+        "1|2": [
+          "cn-091",
+          "cn-091"
+        ],
+        "1|3": [
+          "cn-094",
+          "cn-094"
+        ],
+        "1|4": [
+          "cn-093",
+          "cn-093"
+        ],
+        "1|5": [
+          "an-052",
+          "an-052"
+        ],
+        "1|6": [
+          "an-053",
+          "an-053"
+        ],
+        "1|7": [
+          "an-054",
+          "an-054"
+        ],
+        "1|8": [
+          "tk-099",
+          "tk-099",
+          "tk-099",
+          "tk-099"
+        ],
+        "1|9": [
+          "tk-098",
+          "tk-098",
+          "tk-098",
+          "tk-098"
+        ],
+        "2|1": [
+          "cr-248",
+          "cr-251",
+          "cr-255"
+        ],
+        "2|2": [
+          "cn-092",
+          "cn-092"
+        ],
+        "2|3": [
+          "cn-095",
+          "cn-095"
+        ],
+        "2|4": [
+          "tk-100",
+          "tk-100",
+          "tk-100",
+          "tk-100"
+        ],
+        "2|5": [
+          "tk-101",
+          "tk-101",
+          "tk-101",
+          "tk-101"
+        ]
+      }
+    },
+    "2026-07-25": {
+      "reading": {
+        "1|1": "cw-005",
+        "1|2": "cw-012",
+        "1|3": "dl-020",
+        "1|4": "dl-022",
+        "1|5": "dl-023",
+        "1|6": "dl-021",
+        "1|7": "ac-002",
+        "2|1": "cw-032",
+        "2|2": "ac-004"
+      },
+      "writing": {
+        "Build a Sentence – 1": "bs-052",
+        "Build a Sentence – 10": "bs-053",
+        "Build a Sentence – 2": "bs-054",
+        "Build a Sentence – 3": "bs-055",
+        "Build a Sentence – 4": "bs-056",
+        "Build a Sentence – 5": "bs-057",
+        "Build a Sentence – 6": "bs-058",
+        "Build a Sentence – 7": "bs-059",
+        "Build a Sentence – 8": "bs-060",
+        "Build a Sentence – 9": "bs-061",
+        "Write an Email – 1": "em-011",
+        "Write for an Academic Discussion – 1": "ad-008"
+      },
+      "speaking": {
+        "Listen and Repeat": "lr-003",
+        "Take an Interview": "ti-005"
+      },
+      "listening": {
+        "1|1": [
+          "cr-259",
+          "cr-260",
+          "cr-261",
+          "cr-262",
+          "cr-263",
+          "cr-264"
+        ],
+        "1|2": [
+          "cn-023",
+          "cn-023"
+        ],
+        "1|3": [
+          "cn-019",
+          "cn-019",
+          "cn-019",
+          "cn-019"
+        ],
+        "1|4": [
+          "cn-022",
+          "cn-022",
+          "cn-022",
+          "cn-022"
+        ],
+        "1|5": [
+          "an-017",
+          "an-017"
+        ],
+        "1|6": [
+          "an-016",
+          "an-016"
+        ],
+        "1|7": [
+          "an-015",
+          "an-015",
+          "an-015",
+          "an-015"
+        ],
+        "1|8": [
+          "tk-026",
+          "tk-026",
+          "tk-026",
+          "tk-026"
+        ],
+        "1|9": [
+          "tk-027",
+          "tk-027",
+          "tk-027",
+          "tk-027"
+        ],
+        "2|1": [
+          "cr-265",
+          "cr-266",
+          "cr-267"
+        ],
+        "2|2": [
+          "cn-020",
+          "cn-020"
+        ],
+        "2|3": [
+          "cn-021",
+          "cn-021"
+        ],
+        "2|4": [
+          "tk-025",
+          "tk-025",
+          "tk-025",
+          "tk-025"
+        ],
+        "2|5": [
+          "tk-024",
+          "tk-024",
+          "tk-024",
+          "tk-024"
+        ]
+      }
+    },
+    "2026-07-29": {
+      "reading": {
+        "1|1": "cw-008",
+        "1|2": "cw-007",
+        "1|3": "dl-003",
+        "1|4": "dl-006",
+        "1|5": "dl-001",
+        "1|6": "dl-005",
+        "1|7": "ac-002",
+        "2|1": "cw-078",
+        "2|2": "ac-029"
+      },
+      "writing": {
+        "Build a Sentence – 7": "bs-003",
+        "Build a Sentence – 1": "bs-185",
+        "Build a Sentence – 10": "bs-186",
+        "Build a Sentence – 2": "bs-187",
+        "Build a Sentence – 3": "bs-188",
+        "Build a Sentence – 4": "bs-189",
+        "Build a Sentence – 5": "bs-190",
+        "Build a Sentence – 6": "bs-191",
+        "Build a Sentence – 8": "bs-192",
+        "Build a Sentence – 9": "bs-193",
+        "Write an Email – 1": "em-014",
+        "Write for an Academic Discussion – 1": "ad-018"
+      },
+      "speaking": {
+        "Listen and Repeat": "lr-021",
+        "Take an Interview": "ti-009"
+      },
+      "listening": {
+        "1|1": [
+          "cr-277",
+          "cr-274",
+          "cr-094",
+          "cr-272",
+          "cr-278",
+          "cr-271",
+          "cr-276",
+          "cr-273",
+          "cr-280",
+          "cr-076",
+          "cr-268",
+          "cr-275"
+        ],
+        "1|2": [
+          "cn-100",
+          "cn-100"
+        ],
+        "1|3": [
+          "cn-097",
+          "cn-097"
+        ],
+        "1|4": [
+          "cn-099",
+          "cn-099"
+        ],
+        "1|5": [
+          "an-056",
+          "an-056"
+        ],
+        "1|6": [
+          "an-055",
+          "an-055"
+        ],
+        "1|7": [
+          "an-057",
+          "an-057"
+        ],
+        "1|8": [
+          "tk-103",
+          "tk-103",
+          "tk-103",
+          "tk-103"
+        ],
+        "1|9": [
+          "tk-104",
+          "tk-104",
+          "tk-104",
+          "tk-104"
+        ],
+        "2|1": [
+          "cr-279",
+          "cr-270",
+          "cr-269"
+        ],
+        "2|2": [
+          "cn-096",
+          "cn-096"
+        ],
+        "2|3": [
+          "cn-098",
+          "cn-098"
+        ],
+        "2|4": [
+          "tk-102",
+          "tk-102",
+          "tk-102",
+          "tk-102"
+        ],
+        "2|5": [
+          "tk-007",
+          "tk-007",
+          "tk-007",
+          "tk-007"
+        ]
+      }
+    },
+    "2026-08-08": {
+      "reading": {
+        "1|1": "cw-079",
+        "1|2": "cw-038",
+        "1|3": "dl-058",
+        "1|4": "dl-059",
+        "1|5": "dl-027",
+        "1|6": "dl-007",
+        "1|7": "ac-008",
+        "2|1": "cw-041",
+        "2|2": "ac-026"
+      },
+      "writing": {
+        "Build a Sentence – 9": "bs-002",
+        "Build a Sentence – 8": "bs-006",
+        "Build a Sentence – 10": "bs-008",
+        "Build a Sentence – 3": "bs-074",
+        "Build a Sentence – 1": "bs-083",
+        "Build a Sentence – 2": "bs-194",
+        "Build a Sentence – 4": "bs-195",
+        "Build a Sentence – 5": "bs-196",
+        "Build a Sentence – 6": "bs-197",
+        "Build a Sentence – 7": "bs-198",
+        "Write an Email – 1": "em-033",
+        "Write for an Academic Discussion – 1": "ad-004"
+      },
+      "speaking": {
+        "Listen and Repeat": "lr-008",
+        "Take an Interview": "ti-038"
+      },
+      "listening": {
+        "1|1": [
+          "cr-284",
+          "cr-283",
+          "cr-292",
+          "cr-285",
+          "cr-289",
+          "cr-290",
+          "cr-075",
+          "cr-294",
+          "cr-281",
+          "cr-286",
+          "cr-293",
+          "cr-291"
+        ],
+        "1|2": [
+          "cn-103",
+          "cn-103"
+        ],
+        "1|3": [
+          "cn-104",
+          "cn-104"
+        ],
+        "1|4": [
+          "cn-105",
+          "cn-105"
+        ],
+        "1|5": [
+          "an-023",
+          "an-023"
+        ],
+        "1|6": [
+          "an-059",
+          "an-059"
+        ],
+        "1|7": [
+          "an-058",
+          "an-058"
+        ],
+        "1|8": [
+          "tk-107",
+          "tk-107",
+          "tk-107",
+          "tk-107"
+        ],
+        "1|9": [
+          "tk-108",
+          "tk-108",
+          "tk-108",
+          "tk-108"
+        ],
+        "2|1": [
+          "cr-282",
+          "cr-288",
+          "cr-287"
+        ],
+        "2|2": [
+          "cn-102",
+          "cn-102"
+        ],
+        "2|3": [
+          "cn-101",
+          "cn-101"
+        ],
+        "2|4": [
+          "tk-106",
+          "tk-106",
+          "tk-106",
+          "tk-106"
+        ],
+        "2|5": [
+          "tk-105",
+          "tk-105",
+          "tk-105",
+          "tk-105"
+        ]
+      }
+    },
+    "2026-08-12": {
+      "reading": {
+        "1|1": "cw-042",
+        "1|2": "cw-043",
+        "1|3": "cw-040",
+        "1|4": "cw-044",
+        "1|5": "cw-045",
+        "1|6": "dl-061",
+        "1|7": "dl-060",
+        "2|1": "ac-004",
+        "2|2": "ac-030"
+      },
+      "writing": {
+        "Write an Email – 1": "em-002",
+        "Write an Email – 3": "em-009",
+        "Write an Email – 2": "em-013",
+        "Write an Email – 4": "em-034",
+        "Write for an Academic Discussion – 2": "ad-005",
+        "Write for an Academic Discussion – 3": "ad-007",
+        "Write for an Academic Discussion – 1": "ad-011",
+        "Write for an Academic Discussion – 4": "ad-038",
+        "Write for an Academic Discussion – 5": "ad-039"
+      },
+      "speaking": {
+        "Listen and Repeat – 3": "lr-004",
+        "Listen and Repeat – 1": "lr-022",
+        "Listen and Repeat – 2": "lr-034",
+        "Take an Interview – 1": "ti-020",
+        "Take an Interview – 2": "ti-039",
+        "Take an Interview – 3": "ti-040"
+      },
+      "listening": {
+        "1|1": [
+          "tk-109",
+          "tk-109",
+          "tk-109",
+          "tk-109"
+        ],
+        "1|2": [
+          "tk-112",
+          "tk-112",
+          "tk-112",
+          "tk-112"
+        ],
+        "1|3": [
+          "tk-110",
+          "tk-110",
+          "tk-110",
+          "tk-110"
+        ],
+        "2|1": [
+          "tk-113",
+          "tk-113",
+          "tk-113",
+          "tk-113"
+        ],
+        "2|2": [
+          "tk-111",
+          "tk-111",
+          "tk-111",
+          "tk-111"
+        ]
+      }
+    },
+    "2026-08-19": {
+      "reading": {
+        "1|1": "cw-014",
+        "1|10": "ac-017",
+        "1|11": "ac-056",
+        "1|12": "ac-055",
+        "1|13": "ac-015",
+        "1|14": "ac-031",
+        "1|15": "ac-030",
+        "1|2": "cw-016",
+        "1|3": "cw-080",
+        "1|4": "cw-015",
+        "1|5": "cw-008",
+        "1|6": "cw-001",
+        "1|7": "cw-009",
+        "1|8": "dl-028",
+        "1|9": "ac-007"
+      },
+      "writing": {
+        "Write an Email – 3": "em-003",
+        "Write an Email – 2": "em-010",
+        "Write an Email – 1": "em-035",
+        "Write for an Academic Discussion – 1": "ad-003",
+        "Write for an Academic Discussion – 5": "ad-019",
+        "Write for an Academic Discussion – 2": "ad-040",
+        "Write for an Academic Discussion – 3": "ad-041",
+        "Write for an Academic Discussion – 4": "ad-042"
+      },
+      "speaking": {
+        "Listen and Repeat – 1": "lr-003",
+        "Listen and Repeat – 3": "lr-010",
+        "Listen and Repeat – 2": "lr-017",
+        "Listen and Repeat – 4": "lr-018",
+        "Take an Interview – 3": "ti-001",
+        "Take an Interview – 5": "ti-002",
+        "Take an Interview – 4": "ti-004",
+        "Take an Interview – 1": "ti-005",
+        "Take an Interview – 2": "ti-010",
+        "Take an Interview – 6": "ti-011"
+      },
+      "listening": {
+        "1|1": [
+          "tk-037",
+          "tk-037",
+          "tk-037",
+          "tk-037"
+        ],
+        "1|2": [
+          "tk-119",
+          "tk-119",
+          "tk-119",
+          "tk-119"
+        ],
+        "1|3": [
+          "tk-116",
+          "tk-116",
+          "tk-116",
+          "tk-116"
+        ],
+        "1|4": [
+          "tk-007",
+          "tk-007",
+          "tk-007",
+          "tk-007"
+        ],
+        "1|5": [
+          "tk-115",
+          "tk-115",
+          "tk-115",
+          "tk-115"
+        ],
+        "1|6": [
+          "tk-038",
+          "tk-038",
+          "tk-038",
+          "tk-038"
+        ],
+        "1|8": [
+          "tk-035",
+          "tk-035",
+          "tk-035",
+          "tk-035"
+        ],
+        "1|9": [
+          "tk-122",
+          "tk-122",
+          "tk-122",
+          "tk-122"
+        ],
+        "1|10": [
+          "tk-120",
+          "tk-120",
+          "tk-120",
+          "tk-120"
+        ],
+        "1|11": [
+          "tk-121",
+          "tk-121",
+          "tk-121",
+          "tk-121"
+        ],
+        "1|12": [
+          "tk-036",
+          "tk-036",
+          "tk-036",
+          "tk-036"
+        ],
+        "1|13": [
+          "tk-002",
+          "tk-002",
+          "tk-002",
+          "tk-002"
+        ],
+        "1|14": [
+          "tk-118",
+          "tk-118",
+          "tk-118",
+          "tk-118"
+        ],
+        "1|15": [
+          "tk-123",
+          "tk-123",
+          "tk-123",
+          "tk-123"
+        ],
+        "1|16": [
+          "tk-114",
+          "tk-114",
+          "tk-114",
+          "tk-114"
+        ],
+        "1|17": [
+          "tk-117",
+          "tk-117",
+          "tk-117",
+          "tk-117"
+        ],
+        "1|7": [
+          "tk-010",
+          "tk-010",
+          "tk-010",
+          "tk-010"
+        ]
+      }
+    },
+    "2026-08-22": {
+      "reading": {
+        "1|1": "cw-043",
+        "1|10": "ac-025",
+        "1|11": "ac-057",
+        "1|12": "ac-017",
+        "1|13": "ac-009",
+        "1|14": "ac-005",
+        "1|15": "ac-028",
+        "1|2": "cw-029",
+        "1|3": "cw-014",
+        "1|4": "cw-046",
+        "1|5": "cw-030",
+        "1|6": "cw-001",
+        "1|7": "cw-047",
+        "1|8": "cw-081",
+        "1|9": "dl-028"
+      },
+      "writing": {
+        "Write an Email – 1": "em-009",
+        "Write an Email – 2": "em-036",
+        "Write an Email – 3": "em-037",
+        "Write an Email – 4": "em-038",
+        "Write for an Academic Discussion – 4": "ad-005",
+        "Write for an Academic Discussion – 2": "ad-017",
+        "Write for an Academic Discussion – 3": "ad-020",
+        "Write for an Academic Discussion – 1": "ad-043",
+        "Write for an Academic Discussion – 5": "ad-044",
+        "Write for an Academic Discussion – 6": "ad-045"
+      },
+      "speaking": {
+        "Listen and Repeat – 5": "lr-006",
+        "Listen and Repeat – 3": "lr-007",
+        "Listen and Repeat – 1": "lr-011",
+        "Listen and Repeat – 4": "lr-014",
+        "Listen and Repeat – 6": "lr-023",
+        "Listen and Repeat – 2": "lr-035",
+        "Take an Interview – 4": "ti-003",
+        "Take an Interview – 2": "ti-009",
+        "Take an Interview – 3": "ti-012",
+        "Take an Interview – 1": "ti-041"
+      },
+      "listening": {
+        "1|1": [
+          "tk-127",
+          "tk-127",
+          "tk-127",
+          "tk-127"
+        ],
+        "1|2": [
+          "tk-126",
+          "tk-126",
+          "tk-126",
+          "tk-126"
+        ],
+        "1|3": [
+          "tk-124",
+          "tk-124",
+          "tk-124",
+          "tk-124"
+        ],
+        "1|4": [
+          "tk-125",
+          "tk-125",
+          "tk-125",
+          "tk-125"
+        ]
+      }
+    },
+    "2026-08-26": {
+      "reading": {
+        "1|1": "cw-082",
+        "1|2": "cw-010",
+        "1|3": "dl-063",
+        "1|4": "dl-062",
+        "1|5": "dl-064",
+        "1|6": "dl-065",
+        "1|7": "ac-058",
+        "2|1": "cw-083",
+        "2|2": "ac-010"
+      },
+      "writing": {
+        "Build a Sentence – 4": "bs-001",
+        "Build a Sentence – 7": "bs-014",
+        "Build a Sentence – 2": "bs-075",
+        "Build a Sentence – 8": "bs-083",
+        "Build a Sentence – 1": "bs-199",
+        "Build a Sentence – 10": "bs-200",
+        "Build a Sentence – 3": "bs-201",
+        "Build a Sentence – 5": "bs-202",
+        "Build a Sentence – 6": "bs-203",
+        "Build a Sentence – 9": "bs-204",
+        "Write an Email – 1": "em-039",
+        "Write for an Academic Discussion – 1": "ad-046"
+      },
+      "speaking": {
+        "Listen and Repeat": "lr-036",
+        "Take an Interview": "ti-042"
+      },
+      "listening": {
+        "1|1": [
+          "cr-297",
+          "cr-094",
+          "cr-302",
+          "cr-295",
+          "cr-299",
+          "cr-303",
+          "cr-298",
+          "cr-305",
+          "cr-091",
+          "cr-301",
+          "cr-304",
+          "cr-296"
+        ],
+        "1|2": [
+          "cn-109",
+          "cn-109"
+        ],
+        "1|3": [
+          "cn-033",
+          "cn-033"
+        ],
+        "1|4": [
+          "cn-106",
+          "cn-106"
+        ],
+        "1|5": [
+          "an-060",
+          "an-060"
+        ],
+        "1|6": [
+          "an-061",
+          "an-061"
+        ],
+        "1|7": [
+          "an-023",
+          "an-023"
+        ],
+        "1|9": [
+          "tk-039",
+          "tk-039",
+          "tk-039",
+          "tk-039"
+        ],
+        "2|1": [
+          "cr-300",
+          "cr-093",
+          "cr-092"
+        ],
+        "2|2": [
+          "cn-108",
+          "cn-108"
+        ],
+        "2|3": [
+          "cn-107",
+          "cn-107"
+        ],
+        "2|4": [
+          "tk-129",
+          "tk-129",
+          "tk-129",
+          "tk-129"
+        ],
+        "2|5": [
+          "tk-128",
+          "tk-128",
+          "tk-128",
+          "tk-128"
+        ],
+        "1|8": [
+          "tk-146",
+          "tk-146",
+          "tk-146",
+          "tk-146"
+        ]
+      }
+    },
+    "2026-08-30": {
+      "reading": {
+        "1|1": "cw-084",
+        "1|10": "cw-091",
+        "1|11": "cw-017",
+        "1|12": "cw-092",
+        "1|13": "cw-093",
+        "1|14": "cw-094",
+        "1|15": "cw-015",
+        "1|16": "cw-095",
+        "1|17": "ac-059",
+        "1|2": "cw-085",
+        "1|3": "cw-086",
+        "1|4": "cw-087",
+        "1|5": "cw-041",
+        "1|6": "cw-088",
+        "1|7": "cw-089",
+        "1|8": "cw-039",
+        "1|9": "cw-090"
+      },
+      "writing": {
+        "Write an Email – 3": "em-014",
+        "Write an Email – 1": "em-040",
+        "Write an Email – 2": "em-041",
+        "Write an Email – 4": "em-042",
+        "Write an Email – 5": "em-043",
+        "Write for an Academic Discussion – 1": "ad-010",
+        "Write for an Academic Discussion – 5": "ad-012",
+        "Write for an Academic Discussion – 4": "ad-013",
+        "Write for an Academic Discussion – 3": "ad-018",
+        "Write for an Academic Discussion – 2": "ad-021"
+      },
+      "speaking": {
+        "Listen and Repeat – 4": "lr-002",
+        "Listen and Repeat – 2": "lr-004",
+        "Listen and Repeat – 1": "lr-021",
+        "Listen and Repeat – 3": "lr-022",
+        "Take an Interview – 1": "ti-015",
+        "Take an Interview – 2": "ti-020"
+      },
+      "listening": {
+        "1|1": [
+          "tk-041",
+          "tk-041",
+          "tk-041",
+          "tk-041"
+        ],
+        "1|2": [
+          "tk-040",
+          "tk-040",
+          "tk-040",
+          "tk-040"
+        ],
+        "1|3": [
+          "tk-130",
+          "tk-130",
+          "tk-130",
+          "tk-130"
+        ],
+        "1|4": [
+          "tk-044",
+          "tk-044",
+          "tk-044",
+          "tk-044"
+        ],
+        "1|5": [
+          "tk-038",
+          "tk-038",
+          "tk-038",
+          "tk-038"
+        ],
+        "1|6": [
+          "tk-002",
+          "tk-002",
+          "tk-002",
+          "tk-002"
+        ],
+        "1|7": [
+          "tk-043",
+          "tk-043",
+          "tk-043",
+          "tk-043"
+        ],
+        "1|8": [
+          "tk-003",
+          "tk-003",
+          "tk-003",
+          "tk-003"
+        ],
+        "1|9": [
+          "tk-042",
+          "tk-042",
+          "tk-042",
+          "tk-042"
+        ],
+        "1|10": [
+          "tk-037",
+          "tk-037",
+          "tk-037",
+          "tk-037"
+        ],
+        "1|11": [
+          "tk-008",
+          "tk-008",
+          "tk-008",
+          "tk-008"
+        ],
+        "1|12": [
+          "an-062",
+          "an-062"
+        ]
+      }
+    },
+    "2026-09-02": {
+      "reading": {
+        "1|1": "cw-096",
+        "1|2": "cw-016",
+        "1|3": "dl-069",
+        "1|4": "dl-067",
+        "1|5": "dl-066",
+        "1|6": "dl-068",
+        "1|7": "ac-019",
+        "2|1": "cw-097",
+        "2|2": "ac-018"
+      },
+      "writing": {
+        "Build a Sentence – 1": "bs-205",
+        "Build a Sentence – 10": "bs-206",
+        "Build a Sentence – 2": "bs-207",
+        "Build a Sentence – 3": "bs-208",
+        "Build a Sentence – 4": "bs-209",
+        "Build a Sentence – 5": "bs-210",
+        "Build a Sentence – 6": "bs-211",
+        "Build a Sentence – 7": "bs-212",
+        "Build a Sentence – 8": "bs-213",
+        "Build a Sentence – 9": "bs-214",
+        "Write an Email – 1": "em-001",
+        "Write for an Academic Discussion – 1": "ad-022"
+      },
+      "speaking": {
+        "Listen and Repeat": "lr-024",
+        "Take an Interview": "ti-043"
+      },
+      "listening": {
+        "1|1": [
+          "cr-306",
+          "cr-320",
+          "cr-316",
+          "cr-315",
+          "cr-317",
+          "cr-309",
+          "cr-318",
+          "cr-319",
+          "cr-311",
+          "cr-310",
+          "cr-312",
+          "cr-313"
+        ],
+        "1|2": [
+          "cn-110",
+          "cn-110"
+        ],
+        "1|3": [
+          "cn-113",
+          "cn-113"
+        ],
+        "1|4": [
+          "cn-112",
+          "cn-112"
+        ],
+        "1|5": [
+          "an-064",
+          "an-064"
+        ],
+        "1|6": [
+          "an-021",
+          "an-021"
+        ],
+        "1|7": [
+          "an-063",
+          "an-063"
+        ],
+        "1|8": [
+          "tk-131",
+          "tk-131",
+          "tk-131",
+          "tk-131"
+        ],
+        "1|9": [
+          "tk-132",
+          "tk-132",
+          "tk-132",
+          "tk-132"
+        ],
+        "2|1": [
+          "cr-314",
+          "cr-307",
+          "cr-308"
+        ],
+        "2|2": [
+          "cn-111",
+          "cn-111"
+        ],
+        "2|3": [
+          "cn-114",
+          "cn-114"
+        ],
+        "2|4": [
+          "tk-133",
+          "tk-133",
+          "tk-133",
+          "tk-133"
+        ],
+        "2|5": [
+          "tk-134",
+          "tk-134",
+          "tk-134",
+          "tk-134"
+        ]
+      }
+    },
+    "2026-09-05": {
+      "reading": {
+        "1|1": "cw-098",
+        "1|10": "ac-033",
+        "1|11": "ac-032",
+        "1|12": "ac-005",
+        "1|13": "ac-009",
+        "1|14": "ac-060",
+        "1|15": "ac-004",
+        "1|2": "cw-003",
+        "1|3": "cw-048",
+        "1|4": "cw-046",
+        "1|5": "cw-099",
+        "1|6": "cw-049",
+        "1|7": "cw-042",
+        "1|8": "ac-001",
+        "1|9": "ac-018"
+      },
+      "writing": {
+        "Write an Email – 4": "em-008",
+        "Write an Email – 1": "em-015",
+        "Write an Email – 2": "em-044",
+        "Write an Email – 3": "em-045",
+        "Write for an Academic Discussion – 3": "ad-004",
+        "Write for an Academic Discussion – 1": "ad-010",
+        "Write for an Academic Discussion – 2": "ad-019",
+        "Write for an Academic Discussion – 4": "ad-047"
+      },
+      "speaking": {
+        "Listen and Repeat – 2": "lr-003",
+        "Listen and Repeat – 3": "lr-007",
+        "Listen and Repeat – 1": "lr-010",
+        "Listen and Repeat – 4": "lr-037",
+        "Listen and Repeat – 5": "lr-038",
+        "Take an Interview – 5": "ti-001",
+        "Take an Interview – 1": "ti-002",
+        "Take an Interview – 2": "ti-004",
+        "Take an Interview – 3": "ti-005",
+        "Take an Interview – 6": "ti-006",
+        "Take an Interview – 7": "ti-010",
+        "Take an Interview – 4": "ti-011"
+      },
+      "listening": {
+        "1|1": [
+          "tk-009",
+          "tk-009",
+          "tk-009",
+          "tk-009"
+        ],
+        "1|2": [
+          "tk-035",
+          "tk-035",
+          "tk-035",
+          "tk-035"
+        ],
+        "1|3": [
+          "tk-020",
+          "tk-020",
+          "tk-020",
+          "tk-020"
+        ],
+        "1|4": [
+          "tk-136",
+          "tk-136",
+          "tk-136",
+          "tk-136"
+        ],
+        "1|5": [
+          "tk-047",
+          "tk-047",
+          "tk-047",
+          "tk-047"
+        ],
+        "1|6": [
+          "tk-135",
+          "tk-135",
+          "tk-135",
+          "tk-135"
+        ],
+        "1|7": [
+          "tk-137",
+          "tk-137",
+          "tk-137",
+          "tk-137"
+        ],
+        "1|8": [
+          "tk-046",
+          "tk-046",
+          "tk-046",
+          "tk-046"
+        ],
+        "1|9": [
+          "tk-003",
+          "tk-003",
+          "tk-003",
+          "tk-003"
+        ],
+        "1|10": [
+          "tk-045",
+          "tk-045",
+          "tk-045",
+          "tk-045"
+        ],
+        "1|11": [
+          "tk-006",
+          "tk-006",
+          "tk-006",
+          "tk-006"
+        ],
+        "1|12": [
+          "tk-011",
+          "tk-011",
+          "tk-011",
+          "tk-011"
+        ],
+        "1|13": [
+          "tk-138",
+          "tk-138",
+          "tk-138",
+          "tk-138"
+        ]
+      }
+    },
+    "2026-09-13": {
+      "reading": {
+        "1|1": "cw-017",
+        "1|10": "ac-014",
+        "1|11": "ac-061",
+        "1|12": "ac-062",
+        "1|13": "ac-003",
+        "1|14": "ac-010",
+        "1|15": "ac-027",
+        "1|16": "ac-034",
+        "1|2": "cw-018",
+        "1|3": "cw-045",
+        "1|4": "cw-100",
+        "1|5": "cw-004",
+        "1|6": "cw-028",
+        "1|7": "cw-013",
+        "1|8": "dl-071",
+        "1|9": "dl-070"
+      },
+      "writing": {
+        "Write an Email – 2": "em-016",
+        "Write an Email – 1": "em-046",
+        "Write an Email – 3": "em-047",
+        "Write an Email – 4": "em-048",
+        "Write for an Academic Discussion – 2": "ad-008",
+        "Write for an Academic Discussion – 3": "ad-015",
+        "Write for an Academic Discussion – 1": "ad-023"
+      },
+      "speaking": {
+        "Listen and Repeat – 4": "lr-001",
+        "Listen and Repeat – 1": "lr-002",
+        "Listen and Repeat – 2": "lr-019",
+        "Listen and Repeat – 3": "lr-025",
+        "Take an Interview – 2": "ti-003",
+        "Take an Interview – 3": "ti-007",
+        "Take an Interview – 4": "ti-021",
+        "Take an Interview – 1": "ti-022"
+      },
+      "listening": {
+        "1|1": [
+          "tk-146",
+          "tk-146",
+          "tk-146",
+          "tk-146"
+        ],
+        "1|2": [
+          "tk-009",
+          "tk-009",
+          "tk-009",
+          "tk-009"
+        ],
+        "1|3": [
+          "tk-139",
+          "tk-139",
+          "tk-139",
+          "tk-139"
+        ],
+        "1|4": [
+          "tk-045",
+          "tk-045",
+          "tk-045",
+          "tk-045"
+        ],
+        "1|5": [
+          "tk-144",
+          "tk-144",
+          "tk-144",
+          "tk-144"
+        ],
+        "1|6": [
+          "tk-047",
+          "tk-047",
+          "tk-047",
+          "tk-047"
+        ],
+        "1|7": [
+          "tk-034",
+          "tk-034",
+          "tk-034",
+          "tk-034"
+        ],
+        "1|8": [
+          "tk-141",
+          "tk-141",
+          "tk-141",
+          "tk-141"
+        ],
+        "1|9": [
+          "tk-145",
+          "tk-145",
+          "tk-145",
+          "tk-145"
+        ],
+        "1|10": [
+          "tk-142",
+          "tk-142",
+          "tk-142",
+          "tk-142"
+        ],
+        "1|11": [
+          "tk-006",
+          "tk-006",
+          "tk-006",
+          "tk-006"
+        ],
+        "1|12": [
+          "tk-143",
+          "tk-143",
+          "tk-143",
+          "tk-143"
+        ],
+        "1|13": [
+          "tk-140",
+          "tk-140",
+          "tk-140",
+          "tk-140"
+        ],
+        "1|14": [
+          "tk-019",
+          "tk-019",
+          "tk-019",
+          "tk-019"
+        ],
+        "1|15": [
+          "an-065",
+          "an-065"
+        ]
+      }
+    },
+    "2026-09-19": {
+      "reading": {
+        "1|1": "cw-101",
+        "1|2": "cw-010",
+        "1|3": "dl-073",
+        "1|4": "dl-072",
+        "1|5": "dl-007",
+        "1|6": "dl-074",
+        "1|7": "ac-003",
+        "2|1": "cw-102",
+        "2|2": "ac-063"
+      },
+      "writing": {
+        "Build a Sentence – 1": "bs-215",
+        "Build a Sentence – 10": "bs-216",
+        "Build a Sentence – 2": "bs-217",
+        "Build a Sentence – 3": "bs-218",
+        "Build a Sentence – 4": "bs-219",
+        "Build a Sentence – 5": "bs-220",
+        "Build a Sentence – 6": "bs-221",
+        "Build a Sentence – 7": "bs-222",
+        "Build a Sentence – 8": "bs-223",
+        "Build a Sentence – 9": "bs-224",
+        "Write an Email – 1": "em-049",
+        "Write for an Academic Discussion – 1": "ad-003"
+      },
+      "speaking": {
+        "Listen and Repeat": "lr-039",
+        "Take an Interview": "ti-044"
+      },
+      "listening": {
+        "1|1": [
+          "cr-325",
+          "cr-333",
+          "cr-332",
+          "cr-322",
+          "cr-326",
+          "cr-334",
+          "cr-323",
+          "cr-331",
+          "cr-328",
+          "cr-324",
+          "cr-335",
+          "cr-327"
+        ],
+        "1|2": [
+          "cn-119",
+          "cn-119"
+        ],
+        "1|3": [
+          "cn-118",
+          "cn-118"
+        ],
+        "1|4": [
+          "cn-116",
+          "cn-116"
+        ],
+        "1|6": [
+          "an-066",
+          "an-066"
+        ],
+        "1|7": [
+          "an-067",
+          "an-067"
+        ],
+        "1|8": [
+          "tk-039",
+          "tk-039",
+          "tk-039",
+          "tk-039"
+        ],
+        "1|9": [
+          "tk-148",
+          "tk-148",
+          "tk-148",
+          "tk-148"
+        ],
+        "2|1": [
+          "cr-329",
+          "cr-330",
+          "cr-321"
+        ],
+        "2|2": [
+          "cn-117",
+          "cn-117"
+        ],
+        "2|3": [
+          "cn-115",
+          "cn-115"
+        ],
+        "2|4": [
+          "tk-149",
+          "tk-149",
+          "tk-149",
+          "tk-149"
+        ],
+        "2|5": [
+          "tk-147",
+          "tk-147",
+          "tk-147",
+          "tk-147"
+        ],
+        "1|5": [
+          "an-061",
+          "an-061"
+        ]
+      }
+    },
+    "2026-09-23": {
+      "reading": {
+        "1|1": "cw-103",
+        "1|10": "ac-020",
+        "1|11": "ac-017",
+        "1|12": "ac-034",
+        "1|2": "cw-104",
+        "1|3": "cw-019",
+        "1|4": "cw-105",
+        "1|5": "cw-049",
+        "1|6": "cw-011",
+        "1|7": "cw-050",
+        "1|8": "cw-106",
+        "1|9": "ac-007"
+      },
+      "writing": {
+        "Write an Email – 4": "em-001",
+        "Write an Email – 1": "em-017",
+        "Write an Email – 2": "em-018",
+        "Write an Email – 3": "em-050",
+        "Write an Email – 5": "em-051",
+        "Write an Email – 6": "em-052",
+        "Write an Email – 7": "em-053",
+        "Write for an Academic Discussion – 4": "ad-005",
+        "Write for an Academic Discussion – 1": "ad-007",
+        "Write for an Academic Discussion – 5": "ad-011",
+        "Write for an Academic Discussion – 2": "ad-024",
+        "Write for an Academic Discussion – 3": "ad-048",
+        "Write for an Academic Discussion – 6": "ad-049"
+      },
+      "speaking": {
+        "Listen and Repeat – 4": "lr-001",
+        "Listen and Repeat – 3": "lr-002",
+        "Listen and Repeat – 2": "lr-005",
+        "Listen and Repeat – 1": "lr-011",
+        "Listen and Repeat – 6": "lr-025",
+        "Listen and Repeat – 5": "lr-040",
+        "Take an Interview – 3": "ti-003",
+        "Take an Interview – 1": "ti-007",
+        "Take an Interview – 2": "ti-022"
+      },
+      "listening": {
+        "1|2": [
+          "tk-151",
+          "tk-151",
+          "tk-151",
+          "tk-151"
+        ],
+        "1|3": [
+          "tk-048",
+          "tk-048",
+          "tk-048",
+          "tk-048"
+        ],
+        "1|4": [
+          "tk-049",
+          "tk-049",
+          "tk-049",
+          "tk-049"
+        ],
+        "1|5": [
+          "tk-152",
+          "tk-152",
+          "tk-152",
+          "tk-152"
+        ],
+        "1|6": [
+          "tk-003",
+          "tk-003",
+          "tk-003",
+          "tk-003"
+        ],
+        "1|7": [
+          "tk-043",
+          "tk-043",
+          "tk-043",
+          "tk-043"
+        ],
+        "1|8": [
+          "tk-150",
+          "tk-150",
+          "tk-150",
+          "tk-150"
+        ],
+        "1|9": [
+          "tk-154",
+          "tk-154",
+          "tk-154",
+          "tk-154"
+        ],
+        "1|10": [
+          "tk-008",
+          "tk-008",
+          "tk-008",
+          "tk-008"
+        ],
+        "1|11": [
+          "tk-153",
+          "tk-153",
+          "tk-153",
+          "tk-153"
+        ],
+        "1|12": [
+          "tk-009",
+          "tk-009",
+          "tk-009",
+          "tk-009"
+        ],
+        "1|13": [
+          "tk-002",
+          "tk-002",
+          "tk-002",
+          "tk-002"
+        ],
+        "1|1": [
+          "tk-041",
+          "tk-041",
+          "tk-041",
+          "tk-041"
+        ]
+      }
+    },
+    "2026-09-30": {
+      "reading": {
+        "1|1": "cw-017",
+        "1|10": "cw-051",
+        "1|11": "ac-064",
+        "1|12": "ac-020",
+        "1|13": "ac-019",
+        "1|2": "cw-005",
+        "1|3": "cw-047",
+        "1|4": "cw-015",
+        "1|5": "cw-018",
+        "1|6": "cw-107",
+        "1|7": "cw-044",
+        "1|8": "cw-019",
+        "1|9": "cw-003"
+      },
+      "writing": {
+        "Write an Email – 4": "em-016",
+        "Write an Email – 1": "em-054",
+        "Write an Email – 2": "em-055",
+        "Write an Email – 3": "em-056",
+        "Write an Email – 5": "em-057",
+        "Write for an Academic Discussion – 2": "ad-012",
+        "Write for an Academic Discussion – 4": "ad-016",
+        "Write for an Academic Discussion – 1": "ad-022",
+        "Write for an Academic Discussion – 3": "ad-023",
+        "Write for an Academic Discussion – 5": "ad-050"
+      },
+      "speaking": {
+        "Listen and Repeat – 2": "lr-001",
+        "Listen and Repeat – 3": "lr-009",
+        "Listen and Repeat – 1": "lr-024",
+        "Take an Interview – 1": "ti-001",
+        "Take an Interview – 2": "ti-007",
+        "Take an Interview – 3": "ti-045"
+      },
+      "listening": {
+        "1|1": [
+          "tk-046",
+          "tk-046",
+          "tk-046",
+          "tk-046"
+        ],
+        "1|2": [
+          "tk-155",
+          "tk-155",
+          "tk-155",
+          "tk-155"
+        ],
+        "1|3": [
+          "tk-002",
+          "tk-002",
+          "tk-002",
+          "tk-002"
+        ],
+        "1|5": [
+          "tk-156",
+          "tk-156",
+          "tk-156",
+          "tk-156"
+        ],
+        "1|4": [
+          "tk-048",
+          "tk-048",
+          "tk-048",
+          "tk-048"
+        ]
+      }
+    },
+    "2026-10-14": {
+      "reading": {
+        "1|1": "cw-014",
+        "1|10": "dl-076",
+        "1|11": "dl-026",
+        "1|12": "dl-075",
+        "1|13": "dl-077",
+        "1|14": "dl-029",
+        "1|15": "dl-078",
+        "1|16": "ac-029",
+        "1|17": "ac-019",
+        "1|18": "ac-020",
+        "1|19": "ac-066",
+        "1|2": "cw-016",
+        "1|20": "ac-003",
+        "1|21": "ac-065",
+        "1|22": "ac-022",
+        "1|3": "cw-051",
+        "1|4": "cw-108",
+        "1|5": "cw-109",
+        "1|6": "cw-110",
+        "1|7": "cw-111",
+        "1|8": "cw-022",
+        "1|9": "cw-112"
+      },
+      "writing": {
+        "Write an Email – 4": "em-001",
+        "Write an Email – 1": "em-002",
+        "Write an Email – 3": "em-004",
+        "Write an Email – 5": "em-015",
+        "Write an Email – 2": "em-018",
+        "Write for an Academic Discussion – 5": "ad-001",
+        "Write for an Academic Discussion – 3": "ad-002",
+        "Write for an Academic Discussion – 2": "ad-011",
+        "Write for an Academic Discussion – 1": "ad-051",
+        "Write for an Academic Discussion – 4": "ad-052",
+        "Write for an Academic Discussion – 6": "ad-053"
+      },
+      "speaking": {
+        "Listen and Repeat – 5": "lr-002",
+        "Listen and Repeat – 1": "lr-003",
+        "Listen and Repeat – 2": "lr-010",
+        "Listen and Repeat – 3": "lr-023",
+        "Listen and Repeat – 4": "lr-041",
+        "Take an Interview – 1": "ti-002",
+        "Take an Interview – 5": "ti-004",
+        "Take an Interview – 2": "ti-008",
+        "Take an Interview – 3": "ti-046",
+        "Take an Interview – 4": "ti-047"
+      },
+      "listening": {
+        "1|1": [
+          "tk-042",
+          "tk-042",
+          "tk-042",
+          "tk-042"
+        ],
+        "1|2": [
+          "tk-159",
+          "tk-159",
+          "tk-159",
+          "tk-159"
+        ],
+        "1|3": [
+          "an-006",
+          "an-006"
+        ],
+        "1|4": [
+          "an-068",
+          "an-068"
+        ],
+        "2|1": [
+          "cn-005",
+          "cn-005"
+        ],
+        "2|2": [
+          "cn-121",
+          "cn-121"
+        ],
+        "2|3": [
+          "cn-120",
+          "cn-120"
+        ],
+        "2|4": [
+          "tk-040",
+          "tk-040",
+          "tk-040",
+          "tk-040"
+        ],
+        "2|5": [
+          "tk-157",
+          "tk-157",
+          "tk-157",
+          "tk-157"
+        ],
+        "2|6": [
+          "tk-017",
+          "tk-017",
+          "tk-017",
+          "tk-017"
+        ],
+        "2|7": [
+          "tk-002",
+          "tk-002",
+          "tk-002",
+          "tk-002"
+        ],
+        "2|8": [
+          "tk-008",
+          "tk-008",
+          "tk-008",
+          "tk-008"
+        ],
+        "2|9": [
+          "tk-158",
+          "tk-158",
+          "tk-158",
+          "tk-158"
+        ],
+        "2|10": [
+          "tk-016",
+          "tk-016",
+          "tk-016",
+          "tk-016"
+        ],
+        "1|5": [
+          "an-058",
+          "an-058"
+        ]
+      }
+    },
+    "2026-10-17": {
+      "reading": {
+        "1|1": "cw-113",
+        "1|10": "ac-018",
+        "1|11": "ac-024",
+        "1|12": "ac-010",
+        "1|13": "ac-009",
+        "1|14": "ac-033",
+        "1|2": "cw-001",
+        "1|3": "cw-114",
+        "1|4": "cw-115",
+        "1|5": "cw-116",
+        "1|6": "cw-117",
+        "1|7": "dl-079",
+        "1|8": "dl-030",
+        "1|9": "ac-014"
+      },
+      "writing": {
+        "Write an Email – 1": "em-007",
+        "Write an Email – 5": "em-011",
+        "Write an Email – 2": "em-012",
+        "Write an Email – 3": "em-017",
+        "Write an Email – 4": "em-058",
+        "Write for an Academic Discussion – 1": "ad-005",
+        "Write for an Academic Discussion – 4": "ad-012",
+        "Write for an Academic Discussion – 3": "ad-024",
+        "Write for an Academic Discussion – 2": "ad-025"
+      },
+      "speaking": {
+        "Listen and Repeat – 3": "lr-001",
+        "Listen and Repeat – 1": "lr-002",
+        "Listen and Repeat – 4": "lr-005",
+        "Listen and Repeat – 5": "lr-007",
+        "Listen and Repeat – 2": "lr-009",
+        "Take an Interview – 3": "ti-001",
+        "Take an Interview – 6": "ti-003",
+        "Take an Interview – 1": "ti-009",
+        "Take an Interview – 2": "ti-010",
+        "Take an Interview – 5": "ti-012",
+        "Take an Interview – 4": "ti-018"
+      },
+      "listening": {
+        "1|1": [
+          "tk-162",
+          "tk-162",
+          "tk-162",
+          "tk-162"
+        ],
+        "1|2": [
+          "tk-044",
+          "tk-044",
+          "tk-044",
+          "tk-044"
+        ],
+        "1|3": [
+          "tk-164",
+          "tk-164",
+          "tk-164",
+          "tk-164"
+        ],
+        "1|4": [
+          "tk-108",
+          "tk-108",
+          "tk-108",
+          "tk-108"
+        ],
+        "1|5": [
+          "tk-009",
+          "tk-009",
+          "tk-009",
+          "tk-009"
+        ],
+        "1|6": [
+          "tk-161",
+          "tk-161",
+          "tk-161",
+          "tk-161"
+        ],
+        "1|7": [
+          "tk-163",
+          "tk-163",
+          "tk-163",
+          "tk-163"
+        ],
+        "1|8": [
+          "tk-165",
+          "tk-165",
+          "tk-165",
+          "tk-165"
+        ],
+        "2|1": [
+          "tk-160",
+          "tk-160",
+          "tk-160",
+          "tk-160"
+        ],
+        "2|2": [
+          "tk-003",
+          "tk-003",
+          "tk-003",
+          "tk-003"
+        ],
+        "2|3": [
+          "tk-050",
+          "tk-050",
+          "tk-050",
+          "tk-050"
+        ]
+      }
+    },
+    "2026-10-25": {
+      "reading": {
+        "1|1": "cw-019",
+        "1|10": "cw-012",
+        "1|11": "cw-018",
+        "1|12": "cw-006",
+        "1|13": "cw-050",
+        "1|14": "dl-030",
+        "1|15": "dl-080",
+        "1|16": "dl-029",
+        "1|17": "ac-004",
+        "1|18": "ac-069",
+        "1|19": "ac-032",
+        "1|2": "cw-048",
+        "1|20": "ac-031",
+        "1|21": "ac-071",
+        "1|22": "ac-067",
+        "1|23": "ac-015",
+        "1|24": "ac-070",
+        "1|25": "ac-010",
+        "1|26": "ac-068",
+        "1|3": "cw-037",
+        "1|4": "cw-001",
+        "1|5": "cw-003",
+        "1|6": "cw-004",
+        "1|7": "cw-118",
+        "1|8": "cw-036",
+        "1|9": "cw-013"
+      },
+      "writing": {
+        "Write an Email – 3": "em-001",
+        "Write an Email – 5": "em-003",
+        "Write an Email – 1": "em-059",
+        "Write an Email – 2": "em-060",
+        "Write an Email – 4": "em-061",
+        "Write an Email – 6": "em-062",
+        "Write for an Academic Discussion – 3": "ad-001",
+        "Write for an Academic Discussion – 4": "ad-006",
+        "Write for an Academic Discussion – 7": "ad-009",
+        "Write for an Academic Discussion – 2": "ad-020",
+        "Write for an Academic Discussion – 6": "ad-021",
+        "Write for an Academic Discussion – 1": "ad-025",
+        "Write for an Academic Discussion – 5": "ad-054"
+      },
+      "speaking": {
+        "Listen and Repeat – 3": "lr-001",
+        "Listen and Repeat – 1": "lr-008",
+        "Listen and Repeat – 2": "lr-011",
+        "Listen and Repeat – 5": "lr-020",
+        "Listen and Repeat – 4": "lr-042",
+        "Listen and Repeat – 6": "lr-043",
+        "Listen and Repeat – 7": "lr-044",
+        "Take an Interview – 6": "ti-002",
+        "Take an Interview – 2": "ti-004",
+        "Take an Interview – 3": "ti-005",
+        "Take an Interview – 1": "ti-011",
+        "Take an Interview – 4": "ti-012",
+        "Take an Interview – 5": "ti-019",
+        "Take an Interview – 7": "ti-021"
+      },
+      "listening": {
+        "1|1": [
+          "an-069",
+          "an-069"
+        ],
+        "1|2": [
+          "tk-169",
+          "tk-169",
+          "tk-169",
+          "tk-169"
+        ],
+        "1|3": [
+          "tk-168",
+          "tk-168",
+          "tk-168",
+          "tk-168"
+        ],
+        "1|4": [
+          "tk-171",
+          "tk-171",
+          "tk-171",
+          "tk-171"
+        ],
+        "2|1": [
+          "tk-166",
+          "tk-166",
+          "tk-166",
+          "tk-166"
+        ],
+        "2|2": [
+          "tk-167",
+          "tk-167",
+          "tk-167",
+          "tk-167"
+        ],
+        "2|3": [
+          "tk-050",
+          "tk-050",
+          "tk-050",
+          "tk-050"
+        ],
+        "2|4": [
+          "tk-174",
+          "tk-174",
+          "tk-174",
+          "tk-174"
+        ],
+        "2|5": [
+          "tk-049",
+          "tk-049",
+          "tk-049",
+          "tk-049"
+        ],
+        "2|6": [
+          "tk-036",
+          "tk-036",
+          "tk-036",
+          "tk-036"
+        ],
+        "2|7": [
+          "tk-003",
+          "tk-003",
+          "tk-003",
+          "tk-003"
+        ],
+        "2|8": [
+          "tk-173",
+          "tk-173",
+          "tk-173",
+          "tk-173"
+        ],
+        "2|9": [
+          "tk-170",
+          "tk-170",
+          "tk-170",
+          "tk-170"
+        ],
+        "2|10": [
+          "tk-172",
+          "tk-172",
+          "tk-172",
+          "tk-172"
+        ],
+        "2|11": [
+          "tk-175",
+          "tk-175",
+          "tk-175",
+          "tk-175"
+        ]
+      }
+    },
+    "TPO-01": {
+      "reading": {
+        "1|1": "cw-119",
+        "1|2": "cw-120",
+        "1|3": "dl-081",
+        "1|4": "dl-082",
+        "1|5": "dl-083",
+        "1|6": "ac-073",
+        "2|1": "cw-121",
+        "2|2": "ac-072"
+      },
+      "writing": {
+        "Build a Sentence – 1": "bs-225",
+        "Build a Sentence – 10": "bs-226",
+        "Build a Sentence – 2": "bs-227",
+        "Build a Sentence – 3": "bs-228",
+        "Build a Sentence – 4": "bs-229",
+        "Build a Sentence – 5": "bs-230",
+        "Build a Sentence – 6": "bs-231",
+        "Build a Sentence – 7": "bs-232",
+        "Build a Sentence – 8": "bs-233",
+        "Build a Sentence – 9": "bs-234",
+        "Write an Email – 1": "em-063",
+        "Write for an Academic Discussion – 1": "ad-055"
+      },
+      "speaking": {
+        "Listen and Repeat": "lr-045",
+        "Take an Interview": "ti-048"
+      },
+      "listening": {
+        "1|1": [
+          "cr-343",
+          "cr-338",
+          "cr-346",
+          "cr-340",
+          "cr-342",
+          "cr-337",
+          "cr-344",
+          "cr-336"
+        ],
+        "1|2": [
+          "cn-125",
+          "cn-125"
+        ],
+        "1|3": [
+          "cn-124",
+          "cn-124"
+        ],
+        "1|4": [
+          "an-071",
+          "an-071"
+        ],
+        "1|5": [
+          "an-070",
+          "an-070"
+        ],
+        "1|6": [
+          "tk-176",
+          "tk-176",
+          "tk-176",
+          "tk-176"
+        ],
+        "2|1": [
+          "cr-341",
+          "cr-339",
+          "cr-345"
+        ],
+        "2|2": [
+          "cn-122",
+          "cn-122"
+        ],
+        "2|3": [
+          "cn-123",
+          "cn-123"
+        ],
+        "2|4": [
+          "tk-177",
+          "tk-177",
+          "tk-177",
+          "tk-177"
+        ],
+        "2|5": [
+          "tk-178",
+          "tk-178",
+          "tk-178",
+          "tk-178"
+        ]
+      }
+    },
+    "TPO-02": {
+      "reading": {
+        "1|1": "cw-122",
+        "1|2": "dl-084",
+        "1|3": "dl-085",
+        "1|4": "dl-086",
+        "1|5": "ac-075",
+        "1|6": "ac-074",
+        "2|1": "cw-123",
+        "2|2": "ac-076"
+      },
+      "writing": {
+        "Build a Sentence – 1": "bs-235",
+        "Build a Sentence – 10": "bs-236",
+        "Build a Sentence – 2": "bs-237",
+        "Build a Sentence – 3": "bs-238",
+        "Build a Sentence – 4": "bs-239",
+        "Build a Sentence – 5": "bs-240",
+        "Build a Sentence – 6": "bs-241",
+        "Build a Sentence – 7": "bs-242",
+        "Build a Sentence – 8": "bs-243",
+        "Build a Sentence – 9": "bs-244",
+        "Write an Email – 1": "em-064",
+        "Write for an Academic Discussion – 1": "ad-056"
+      },
+      "speaking": {
+        "Listen and Repeat": "lr-046",
+        "Take an Interview": "ti-049"
+      },
+      "listening": {
+        "1|1": [
+          "cr-354",
+          "cr-351",
+          "cr-348",
+          "cr-347",
+          "cr-349",
+          "cr-355",
+          "cr-356",
+          "cr-353"
+        ],
+        "1|2": [
+          "cn-128",
+          "cn-128"
+        ],
+        "1|3": [
+          "cn-129",
+          "cn-129"
+        ],
+        "1|4": [
+          "an-073",
+          "an-073"
+        ],
+        "1|5": [
+          "an-072",
+          "an-072"
+        ],
+        "1|6": [
+          "tk-179",
+          "tk-179",
+          "tk-179",
+          "tk-179"
+        ],
+        "2|1": [
+          "cr-357",
+          "cr-350",
+          "cr-352"
+        ],
+        "2|2": [
+          "cn-126",
+          "cn-126"
+        ],
+        "2|3": [
+          "cn-127",
+          "cn-127"
+        ],
+        "2|4": [
+          "tk-180",
+          "tk-180",
+          "tk-180",
+          "tk-180"
+        ],
+        "2|5": [
+          "tk-181",
+          "tk-181",
+          "tk-181",
+          "tk-181"
+        ]
+      }
+    },
+    "TPO-03": {
+      "reading": {
+        "1|1": "cw-124",
+        "1|2": "dl-088",
+        "1|3": "dl-087",
+        "1|4": "ac-078",
+        "2|1": "cw-125",
+        "2|2": "ac-077"
+      },
+      "writing": {
+        "Build a Sentence – 1": "bs-245",
+        "Build a Sentence – 10": "bs-246",
+        "Build a Sentence – 2": "bs-247",
+        "Build a Sentence – 3": "bs-248",
+        "Build a Sentence – 4": "bs-249",
+        "Build a Sentence – 5": "bs-250",
+        "Build a Sentence – 6": "bs-251",
+        "Build a Sentence – 7": "bs-252",
+        "Build a Sentence – 8": "bs-253",
+        "Build a Sentence – 9": "bs-254",
+        "Write an Email – 1": "em-065",
+        "Write for an Academic Discussion – 1": "ad-057"
+      },
+      "speaking": {
+        "Listen and Repeat": "lr-047",
+        "Take an Interview": "ti-050"
+      },
+      "listening": {
+        "1|1": [
+          "cr-370",
+          "cr-368",
+          "cr-363",
+          "cr-366",
+          "cr-362",
+          "cr-367",
+          "cr-364",
+          "cr-371",
+          "cr-360",
+          "cr-365",
+          "cr-361",
+          "cr-359"
+        ],
+        "1|2": [
+          "cn-134",
+          "cn-134"
+        ],
+        "1|3": [
+          "cn-130",
+          "cn-130"
+        ],
+        "1|4": [
+          "cn-131",
+          "cn-131"
+        ],
+        "1|5": [
+          "an-075",
+          "an-075"
+        ],
+        "1|6": [
+          "an-076",
+          "an-076"
+        ],
+        "1|7": [
+          "an-077",
+          "an-077"
+        ],
+        "1|8": [
+          "an-074",
+          "an-074"
+        ],
+        "1|9": [
+          "tk-182",
+          "tk-182",
+          "tk-182",
+          "tk-182"
+        ],
+        "2|1": [
+          "cr-358",
+          "cr-372",
+          "cr-369"
+        ],
+        "2|2": [
+          "cn-132",
+          "cn-132"
+        ],
+        "2|3": [
+          "cn-133",
+          "cn-133"
+        ],
+        "2|4": [
+          "tk-184",
+          "tk-184",
+          "tk-184",
+          "tk-184"
+        ],
+        "2|5": [
+          "tk-183",
+          "tk-183",
+          "tk-183",
+          "tk-183"
+        ]
+      }
+    },
+    "TPO-04": {
+      "reading": {
+        "1|1": "cw-126",
+        "1|2": "dl-090",
+        "1|3": "dl-089",
+        "1|4": "ac-079",
+        "2|1": "cw-127",
+        "2|2": "ac-080"
+      },
+      "writing": {
+        "Build a Sentence – 1": "bs-255",
+        "Build a Sentence – 10": "bs-256",
+        "Build a Sentence – 2": "bs-257",
+        "Build a Sentence – 3": "bs-258",
+        "Build a Sentence – 4": "bs-259",
+        "Build a Sentence – 5": "bs-260",
+        "Build a Sentence – 6": "bs-261",
+        "Build a Sentence – 7": "bs-262",
+        "Build a Sentence – 8": "bs-263",
+        "Build a Sentence – 9": "bs-264",
+        "Write an Email – 1": "em-066",
+        "Write for an Academic Discussion – 1": "ad-058"
+      },
+      "speaking": {
+        "Listen and Repeat": "lr-048",
+        "Take an Interview": "ti-051"
+      },
+      "listening": {
+        "1|1": [
+          "cr-381",
+          "cr-385",
+          "cr-375",
+          "cr-380",
+          "cr-386",
+          "cr-384",
+          "cr-387",
+          "cr-378",
+          "cr-379",
+          "cr-373",
+          "cr-383",
+          "cr-377"
+        ],
+        "1|2": [
+          "cn-137",
+          "cn-137"
+        ],
+        "1|3": [
+          "cn-139",
+          "cn-139"
+        ],
+        "1|4": [
+          "cn-135",
+          "cn-135"
+        ],
+        "1|5": [
+          "an-079",
+          "an-079"
+        ],
+        "1|6": [
+          "an-081",
+          "an-081"
+        ],
+        "1|7": [
+          "an-080",
+          "an-080"
+        ],
+        "1|8": [
+          "an-078",
+          "an-078"
+        ],
+        "1|9": [
+          "tk-185",
+          "tk-185",
+          "tk-185",
+          "tk-185"
+        ],
+        "2|1": [
+          "cr-374",
+          "cr-382",
+          "cr-376"
+        ],
+        "2|2": [
+          "cn-138",
+          "cn-138"
+        ],
+        "2|3": [
+          "cn-136",
+          "cn-136"
+        ],
+        "2|4": [
+          "tk-186",
+          "tk-186",
+          "tk-186",
+          "tk-186"
+        ],
+        "2|5": [
+          "tk-187",
+          "tk-187",
+          "tk-187",
+          "tk-187"
+        ]
+      }
+    },
+    "TPO-05": {
+      "reading": {
+        "1|1": "cw-128",
+        "1|2": "dl-091",
+        "1|3": "dl-092",
+        "1|4": "ac-081",
+        "2|1": "cw-129",
+        "2|2": "ac-082"
+      },
+      "writing": {
+        "Build a Sentence – 1": "bs-265",
+        "Build a Sentence – 10": "bs-266",
+        "Build a Sentence – 2": "bs-267",
+        "Build a Sentence – 3": "bs-268",
+        "Build a Sentence – 4": "bs-269",
+        "Build a Sentence – 5": "bs-270",
+        "Build a Sentence – 6": "bs-271",
+        "Build a Sentence – 7": "bs-272",
+        "Build a Sentence – 8": "bs-273",
+        "Build a Sentence – 9": "bs-274",
+        "Write an Email – 1": "em-067",
+        "Write for an Academic Discussion – 1": "ad-059"
+      },
+      "speaking": {
+        "Listen and Repeat": "lr-049",
+        "Take an Interview": "ti-052"
+      },
+      "listening": {
+        "1|1": [
+          "cr-393",
+          "cr-398",
+          "cr-400",
+          "cr-392",
+          "cr-395",
+          "cr-388",
+          "cr-397",
+          "cr-390",
+          "cr-396",
+          "cr-389"
+        ],
+        "1|2": [
+          "cn-142",
+          "cn-142"
+        ],
+        "1|3": [
+          "cn-143",
+          "cn-143"
+        ],
+        "1|4": [
+          "cn-144",
+          "cn-144"
+        ],
+        "1|5": [
+          "an-082",
+          "an-082"
+        ],
+        "1|6": [
+          "an-083",
+          "an-083"
+        ],
+        "1|7": [
+          "tk-189",
+          "tk-189",
+          "tk-189",
+          "tk-189"
+        ],
+        "1|8": [
+          "tk-191",
+          "tk-191",
+          "tk-191",
+          "tk-191"
+        ],
+        "2|1": [
+          "cr-394",
+          "cr-399",
+          "cr-391"
+        ],
+        "2|2": [
+          "cn-141",
+          "cn-141"
+        ],
+        "2|3": [
+          "cn-140",
+          "cn-140"
+        ],
+        "2|4": [
+          "tk-188",
+          "tk-188",
+          "tk-188",
+          "tk-188"
+        ],
+        "2|5": [
+          "tk-190",
+          "tk-190",
+          "tk-190",
+          "tk-190"
+        ]
+      }
+    },
+    "TPO-06": {
+      "reading": {
+        "1|1": "cw-130",
+        "1|2": "dl-093",
+        "1|3": "dl-094",
+        "1|4": "ac-084",
+        "2|1": "cw-131",
+        "2|2": "ac-083"
+      },
+      "writing": {
+        "Build a Sentence – 1": "bs-275",
+        "Build a Sentence – 10": "bs-276",
+        "Build a Sentence – 2": "bs-277",
+        "Build a Sentence – 3": "bs-278",
+        "Build a Sentence – 4": "bs-279",
+        "Build a Sentence – 5": "bs-280",
+        "Build a Sentence – 6": "bs-281",
+        "Build a Sentence – 7": "bs-282",
+        "Build a Sentence – 8": "bs-283",
+        "Build a Sentence – 9": "bs-284",
+        "Write an Email – 1": "em-068",
+        "Write for an Academic Discussion – 1": "ad-060"
+      },
+      "speaking": {
+        "Listen and Repeat": "lr-050",
+        "Take an Interview": "ti-053"
+      },
+      "listening": {
+        "1|1": [
+          "cr-407",
+          "cr-408",
+          "cr-402",
+          "cr-401",
+          "cr-412",
+          "cr-411",
+          "cr-403",
+          "cr-409",
+          "cr-413",
+          "cr-410"
+        ],
+        "1|2": [
+          "cn-149",
+          "cn-149"
+        ],
+        "1|3": [
+          "cn-146",
+          "cn-146"
+        ],
+        "1|4": [
+          "cn-145",
+          "cn-145"
+        ],
+        "1|5": [
+          "an-084",
+          "an-084"
+        ],
+        "1|6": [
+          "an-085",
+          "an-085"
+        ],
+        "1|7": [
+          "tk-193",
+          "tk-193",
+          "tk-193",
+          "tk-193"
+        ],
+        "1|8": [
+          "tk-192",
+          "tk-192",
+          "tk-192",
+          "tk-192"
+        ],
+        "2|1": [
+          "cr-404",
+          "cr-406",
+          "cr-405"
+        ],
+        "2|2": [
+          "cn-148",
+          "cn-148"
+        ],
+        "2|3": [
+          "cn-147",
+          "cn-147"
+        ],
+        "2|4": [
+          "tk-195",
+          "tk-195",
+          "tk-195",
+          "tk-195"
+        ],
+        "2|5": [
+          "tk-194",
+          "tk-194",
+          "tk-194",
+          "tk-194"
+        ]
+      }
+    },
+    "TPO-07": {
+      "reading": {
+        "1|1": "cw-132",
+        "1|2": "dl-097",
+        "1|3": "dl-098",
+        "1|4": "ac-085",
+        "2|1": "cw-133",
+        "2|2": "dl-095",
+        "2|3": "dl-096",
+        "2|4": "ac-086"
+      },
+      "writing": {
+        "Build a Sentence – 1": "bs-285",
+        "Build a Sentence – 10": "bs-286",
+        "Build a Sentence – 2": "bs-287",
+        "Build a Sentence – 3": "bs-288",
+        "Build a Sentence – 4": "bs-289",
+        "Build a Sentence – 5": "bs-290",
+        "Build a Sentence – 6": "bs-291",
+        "Build a Sentence – 7": "bs-292",
+        "Build a Sentence – 8": "bs-293",
+        "Build a Sentence – 9": "bs-294",
+        "Write an Email – 1": "em-069",
+        "Write for an Academic Discussion – 1": "ad-061"
+      },
+      "speaking": {
+        "Listen and Repeat": "lr-051",
+        "Take an Interview": "ti-054"
+      },
+      "listening": {
+        "1|1": [
+          "cr-421",
+          "cr-420",
+          "cr-422",
+          "cr-425",
+          "cr-417",
+          "cr-426",
+          "cr-427",
+          "cr-414"
+        ],
+        "1|2": [
+          "cn-152",
+          "cn-152"
+        ],
+        "1|3": [
+          "cn-150",
+          "cn-150"
+        ],
+        "1|4": [
+          "an-086",
+          "an-086"
+        ],
+        "1|5": [
+          "tk-197",
+          "tk-197",
+          "tk-197",
+          "tk-197"
+        ],
+        "2|1": [
+          "cr-428",
+          "cr-419",
+          "cr-415",
+          "cr-429",
+          "cr-418",
+          "cr-424",
+          "cr-423",
+          "cr-416"
+        ],
+        "2|2": [
+          "cn-151",
+          "cn-151"
+        ],
+        "2|3": [
+          "an-087",
+          "an-087"
+        ],
+        "2|4": [
+          "tk-196",
+          "tk-196",
+          "tk-196",
+          "tk-196"
+        ]
+      }
+    },
+    "TPO-08": {
+      "reading": {
+        "1|1": "cw-134",
+        "1|2": "dl-099",
+        "1|3": "dl-101",
+        "1|4": "ac-088",
+        "2|1": "cw-135",
+        "2|2": "dl-100",
+        "2|3": "dl-094",
+        "2|4": "ac-087"
+      },
+      "writing": {
+        "Build a Sentence – 1": "bs-295",
+        "Build a Sentence – 10": "bs-296",
+        "Build a Sentence – 2": "bs-297",
+        "Build a Sentence – 3": "bs-298",
+        "Build a Sentence – 4": "bs-299",
+        "Build a Sentence – 5": "bs-300",
+        "Build a Sentence – 6": "bs-301",
+        "Build a Sentence – 7": "bs-302",
+        "Build a Sentence – 8": "bs-303",
+        "Build a Sentence – 9": "bs-304",
+        "Write an Email – 1": "em-070",
+        "Write for an Academic Discussion – 1": "ad-062"
+      },
+      "speaking": {
+        "Listen and Repeat": "lr-052",
+        "Take an Interview": "ti-055"
+      },
+      "listening": {
+        "1|1": [
+          "cr-431",
+          "cr-441",
+          "cr-435",
+          "cr-437",
+          "cr-442",
+          "cr-439",
+          "cr-436",
+          "cr-440"
+        ],
+        "1|2": [
+          "cn-153",
+          "cn-153"
+        ],
+        "1|3": [
+          "cn-155",
+          "cn-155"
+        ],
+        "1|4": [
+          "an-089",
+          "an-089"
+        ],
+        "1|5": [
+          "tk-199",
+          "tk-199",
+          "tk-199",
+          "tk-199"
+        ],
+        "2|1": [
+          "cr-444",
+          "cr-445",
+          "cr-430",
+          "cr-432",
+          "cr-433",
+          "cr-443",
+          "cr-438",
+          "cr-434"
+        ],
+        "2|2": [
+          "cn-154",
+          "cn-154"
+        ],
+        "2|3": [
+          "an-088",
+          "an-088"
+        ],
+        "2|4": [
+          "tk-198",
+          "tk-198",
+          "tk-198",
+          "tk-198"
+        ]
+      }
+    },
+    "TPO-09": {
+      "reading": {
+        "1|1": "cw-136",
+        "1|2": "dl-103",
+        "1|3": "dl-105",
+        "1|4": "ac-089",
+        "2|1": "cw-137",
+        "2|2": "dl-104",
+        "2|3": "dl-102",
+        "2|4": "ac-090"
+      },
+      "writing": {
+        "Build a Sentence – 1": "bs-305",
+        "Build a Sentence – 10": "bs-306",
+        "Build a Sentence – 2": "bs-307",
+        "Build a Sentence – 3": "bs-308",
+        "Build a Sentence – 4": "bs-309",
+        "Build a Sentence – 5": "bs-310",
+        "Build a Sentence – 6": "bs-311",
+        "Build a Sentence – 7": "bs-312",
+        "Build a Sentence – 8": "bs-313",
+        "Build a Sentence – 9": "bs-314",
+        "Write an Email – 1": "em-071",
+        "Write for an Academic Discussion – 1": "ad-063"
+      },
+      "speaking": {
+        "Listen and Repeat": "lr-053",
+        "Take an Interview": "ti-056"
+      },
+      "listening": {
+        "1|1": [
+          "cr-451",
+          "cr-457",
+          "cr-452",
+          "cr-456",
+          "cr-460",
+          "cr-450",
+          "cr-453",
+          "cr-446"
+        ],
+        "1|2": [
+          "cn-157",
+          "cn-157"
+        ],
+        "1|3": [
+          "cn-156",
+          "cn-156"
+        ],
+        "1|4": [
+          "an-091",
+          "an-091"
+        ],
+        "1|5": [
+          "tk-201",
+          "tk-201",
+          "tk-201",
+          "tk-201"
+        ],
+        "2|1": [
+          "cr-459",
+          "cr-461",
+          "cr-447",
+          "cr-448",
+          "cr-454",
+          "cr-458",
+          "cr-449",
+          "cr-455"
+        ],
+        "2|2": [
+          "cn-158",
+          "cn-158"
+        ],
+        "2|3": [
+          "an-090",
+          "an-090"
+        ],
+        "2|4": [
+          "tk-200",
+          "tk-200",
+          "tk-200",
+          "tk-200"
+        ]
+      }
+    },
+    "TPO-10": {
+      "reading": {
+        "1|1": "cw-138",
+        "1|2": "dl-107",
+        "1|3": "dl-109",
+        "1|4": "ac-091",
+        "2|1": "cw-139",
+        "2|2": "dl-108",
+        "2|3": "dl-106",
+        "2|4": "ac-092"
+      },
+      "writing": {
+        "Build a Sentence – 1": "bs-315",
+        "Build a Sentence – 10": "bs-316",
+        "Build a Sentence – 2": "bs-317",
+        "Build a Sentence – 3": "bs-318",
+        "Build a Sentence – 4": "bs-319",
+        "Build a Sentence – 5": "bs-320",
+        "Build a Sentence – 6": "bs-321",
+        "Build a Sentence – 7": "bs-322",
+        "Build a Sentence – 8": "bs-323",
+        "Build a Sentence – 9": "bs-324",
+        "Write an Email – 1": "em-072",
+        "Write for an Academic Discussion – 1": "ad-064"
+      },
+      "speaking": {
+        "Listen and Repeat": "lr-054",
+        "Take an Interview": "ti-057"
+      },
+      "listening": {
+        "1|1": [
+          "cr-465",
+          "cr-471",
+          "cr-466",
+          "cr-474",
+          "cr-469",
+          "cr-476",
+          "cr-463",
+          "cr-473"
+        ],
+        "1|2": [
+          "cn-159",
+          "cn-159"
+        ],
+        "1|3": [
+          "cn-161",
+          "cn-161"
+        ],
+        "1|4": [
+          "an-093",
+          "an-093"
+        ],
+        "1|5": [
+          "tk-203",
+          "tk-203",
+          "tk-203",
+          "tk-203"
+        ],
+        "2|1": [
+          "cr-470",
+          "cr-475",
+          "cr-462",
+          "cr-477",
+          "cr-468",
+          "cr-472",
+          "cr-464",
+          "cr-467"
+        ],
+        "2|2": [
+          "cn-160",
+          "cn-160"
+        ],
+        "2|3": [
+          "an-092",
+          "an-092"
+        ],
+        "2|4": [
+          "tk-202",
+          "tk-202",
+          "tk-202",
+          "tk-202"
+        ]
+      }
+    },
+    "TPO-11": {
+      "reading": {
+        "1|1": "cw-140",
+        "1|2": "dl-110",
+        "1|3": "dl-112",
+        "1|4": "ac-093",
+        "2|1": "cw-141",
+        "2|2": "dl-111",
+        "2|3": "dl-113",
+        "2|4": "ac-094"
+      },
+      "writing": {
+        "Build a Sentence – 1": "bs-325",
+        "Build a Sentence – 10": "bs-326",
+        "Build a Sentence – 2": "bs-327",
+        "Build a Sentence – 3": "bs-328",
+        "Build a Sentence – 4": "bs-329",
+        "Build a Sentence – 5": "bs-330",
+        "Build a Sentence – 6": "bs-331",
+        "Build a Sentence – 7": "bs-332",
+        "Build a Sentence – 8": "bs-333",
+        "Build a Sentence – 9": "bs-334",
+        "Write an Email – 1": "em-073",
+        "Write for an Academic Discussion – 1": "ad-065"
+      },
+      "speaking": {
+        "Listen and Repeat": "lr-055",
+        "Take an Interview": "ti-058"
+      },
+      "listening": {
+        "1|1": [
+          "cr-490",
+          "cr-486",
+          "cr-479",
+          "cr-481",
+          "cr-487",
+          "cr-480",
+          "cr-484",
+          "cr-485"
+        ],
+        "1|2": [
+          "cn-162",
+          "cn-162"
+        ],
+        "1|3": [
+          "cn-163",
+          "cn-163"
+        ],
+        "1|4": [
+          "an-094",
+          "an-094"
+        ],
+        "1|5": [
+          "tk-205",
+          "tk-205",
+          "tk-205",
+          "tk-205"
+        ],
+        "2|1": [
+          "cr-489",
+          "cr-492",
+          "cr-482",
+          "cr-493",
+          "cr-488",
+          "cr-478",
+          "cr-483",
+          "cr-491"
+        ],
+        "2|2": [
+          "cn-164",
+          "cn-164"
+        ],
+        "2|3": [
+          "an-095",
+          "an-095"
+        ],
+        "2|4": [
+          "tk-204",
+          "tk-204",
+          "tk-204",
+          "tk-204"
+        ]
+      }
+    },
+    "TPO-12": {
+      "reading": {
+        "1|1": "cw-142",
+        "1|2": "dl-117",
+        "1|3": "dl-114",
+        "1|4": "ac-095",
+        "2|1": "cw-143",
+        "2|2": "dl-115",
+        "2|3": "dl-116",
+        "2|4": "ac-096"
+      },
+      "writing": {
+        "Build a Sentence – 1": "bs-335",
+        "Build a Sentence – 10": "bs-336",
+        "Build a Sentence – 2": "bs-337",
+        "Build a Sentence – 3": "bs-338",
+        "Build a Sentence – 4": "bs-339",
+        "Build a Sentence – 5": "bs-340",
+        "Build a Sentence – 6": "bs-341",
+        "Build a Sentence – 7": "bs-342",
+        "Build a Sentence – 8": "bs-343",
+        "Build a Sentence – 9": "bs-344",
+        "Write an Email – 1": "em-074",
+        "Write for an Academic Discussion – 1": "ad-066"
+      },
+      "speaking": {
+        "Listen and Repeat": "lr-056",
+        "Take an Interview": "ti-059"
+      },
+      "listening": {
+        "1|1": [
+          "cr-495",
+          "cr-502",
+          "cr-506",
+          "cr-494",
+          "cr-500",
+          "cr-504",
+          "cr-505",
+          "cr-499"
+        ],
+        "1|2": [
+          "cn-166",
+          "cn-166"
+        ],
+        "1|3": [
+          "cn-165",
+          "cn-165"
+        ],
+        "1|4": [
+          "an-097",
+          "an-097"
+        ],
+        "1|5": [
+          "tk-207",
+          "tk-207",
+          "tk-207",
+          "tk-207"
+        ],
+        "2|1": [
+          "cr-497",
+          "cr-503",
+          "cr-507",
+          "cr-501",
+          "cr-498",
+          "cr-508",
+          "cr-509",
+          "cr-496"
+        ],
+        "2|2": [
+          "cn-167",
+          "cn-167"
+        ],
+        "2|3": [
+          "an-096",
+          "an-096"
+        ],
+        "2|4": [
+          "tk-206",
+          "tk-206",
+          "tk-206",
+          "tk-206"
+        ]
+      }
+    },
+    "TPO-13": {
+      "reading": {
+        "1|1": "cw-144",
+        "1|2": "dl-090",
+        "1|3": "dl-087",
+        "1|4": "ac-097",
+        "2|1": "cw-145",
+        "2|2": "dl-118",
+        "2|3": "dl-119",
+        "2|4": "ac-098"
+      },
+      "writing": {
+        "Build a Sentence – 1": "bs-345",
+        "Build a Sentence – 10": "bs-346",
+        "Build a Sentence – 2": "bs-347",
+        "Build a Sentence – 3": "bs-348",
+        "Build a Sentence – 4": "bs-349",
+        "Build a Sentence – 5": "bs-350",
+        "Build a Sentence – 6": "bs-351",
+        "Build a Sentence – 7": "bs-352",
+        "Build a Sentence – 8": "bs-353",
+        "Build a Sentence – 9": "bs-354",
+        "Write an Email – 1": "em-075",
+        "Write for an Academic Discussion – 1": "ad-067"
+      },
+      "speaking": {
+        "Listen and Repeat": "lr-057",
+        "Take an Interview": "ti-060"
+      },
+      "listening": {
+        "1|1": [
+          "cr-524",
+          "cr-511",
+          "cr-520",
+          "cr-512",
+          "cr-514",
+          "cr-518",
+          "cr-515",
+          "cr-522"
+        ],
+        "1|2": [
+          "cn-170",
+          "cn-170"
+        ],
+        "1|3": [
+          "cn-169",
+          "cn-169"
+        ],
+        "1|4": [
+          "an-098",
+          "an-098"
+        ],
+        "1|5": [
+          "tk-209",
+          "tk-209",
+          "tk-209",
+          "tk-209"
+        ],
+        "2|1": [
+          "cr-516",
+          "cr-523",
+          "cr-513",
+          "cr-525",
+          "cr-517",
+          "cr-521",
+          "cr-510",
+          "cr-519"
+        ],
+        "2|2": [
+          "cn-168",
+          "cn-168"
+        ],
+        "2|3": [
+          "an-099",
+          "an-099"
+        ],
+        "2|4": [
+          "tk-208",
+          "tk-208",
+          "tk-208",
+          "tk-208"
+        ]
+      }
+    }
+  }
+}
