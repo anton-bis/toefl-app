@@ -707,6 +707,15 @@
 - **验证**：`npm run content:verify-bank` 返回 `verified: true`，58 日期卷、232 文档、7,857 题、4,520 文件（大小与 SHA-256 全部匹配）；`npm run lint` 通过；`npm test` Node **374 pass / 1 skip / 0 fail**、Vitest **211 pass**；`npm run build` 通过（232 documents，bundle check passed）。未执行 `content:publish`，未打包/发布，未 push。
 - **提交**：`b34af4d` `feat(content): align desktop bank with canonical sources`（develop，未 push）；本日志单独提交。
 
+### 3.47 2026-12-26 — 题库内容包与 v1.11.0 桌面应用正式发布
+
+- **推送与内容包**：用户明确授权推送、打包更新并替换旧版本后，先将本轮 `develop`（`93121af` 之前）推送到 `origin/develop`，再运行 `npm run content:publish`。新 manifestId 为 `3ee592a38ad1abdf482e0b4bec99362a00aa02828d16120ae5f6f6dfd62a1dbc`（GitHub `content` 分支最终 `cf16b8e`）；内容 release 为 `content-3ee592a38ad1`，本次上传 59 个变更包（1,359,568,205 字节），其余 2 包按哈希复用旧资产。合计 61 个 pack：58 个 TPO/日期卷、1 个 catalog、1 个 vocabulary、1 个 typing，含 TPO-04。
+- **OSS 镜像复核**：内容发布脚本因本地无 ossutil 自动派发 `Mirror content packs to Aliyun OSS`（run `51958723455`，success）。核对 GitHub `content` 分支、Aliyun OSS `/releases/content/manifest.json` 与本地 `.content-media-state.json` 的 manifestId 完全一致；61/61 个 pack 的 `ossUrl` 均为 HTTP 200 且 Content-Length 等于声明 size（总大小 1,372,358,826 字节），修正后的镜像清单已带全部 `ossUrl`。
+- **应用版本**：`package.json` 从 `1.10.2` 升至 `1.11.0`，`CHANGELOG.md` 新增 1.11.0（2026-12-26）条目，汇总 2026 新真题内容更新及许可证续期调度、交卷持久化、更新说明容错、TPO-04 头像与听力/口语转写修正。发布提交 `93121af` `release: v1.11.0 recent exams and desktop reliability fixes` 已推送 `origin/develop`；注解 tag `v1.11.0`（tag 对象 `35283ff`）已推送。
+- **验证**：发布前本地 `npm run release:notes -- v1.11.0` 通过；`npm run lint` 通过；`npm test` Node **374 pass / 1 skip / 0 fail**、Vitest **211 pass（20 文件）**；`npm run build` 通过（bundle check passed）。GitHub Actions：develop CI run `51959383606` success；tag Release run `51959401612` success（verify → package-windows / package-linux / package-macos → publish 全部成功）。GitHub `v1.11.0` 为 Latest 正式 release，13 个资产包含三平台安装包、blockmap、`hashes.sha256` 和三份更新清单。
+- **客户端更新源复核**：OSS 匿名 GET `releases/latest/latest.yml`、`latest-mac.yml`、`latest-linux.yml` 的 version 均为 `1.11.0`；三平台六份安装包在 OSS `/releases/latest/` 均 200 且大小与 GitHub release 资产逐项相同；根路径三个 `justtofu-*-latest` 稳定下载链接均为 200 且已指向 1.11.0 对应大小。
+- **旧版处理**：`releases/latest/` 的 feed 与稳定下载链接已由 1.10.2 覆盖为 1.11.0，旧版不再是 Latest。按发布/内容文档的回滚约定，未物理删除历史 GitHub release、tag、OSS 版本文件或 content 包目录；文档只给出误发 release 的删除流程，没有日常清理旧版本的指令。
+
 ---
 
 ## 4. 附：分支 / 版本 / 内容 速查
