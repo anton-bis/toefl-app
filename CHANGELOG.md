@@ -1,5 +1,24 @@
 # Changelog
 
+## [1.11.0] - 2026-12-26
+
+### Added
+
+- The official-test library now includes the recent 2026 exam sets across reading, listening,
+  speaking and writing, with their images and per-question audio available through content updates.
+
+### Fixed
+
+- Background license renewal checks now keep scheduling the next six-hour check, so a desktop
+  install that stays open no longer stops renewing after the first check.
+- Completed exam attempts are saved as a full snapshot before the database write, retried after a
+  transient failure, and flushed before the window closes. A failed write no longer discards the
+  final answers or reports success prematurely.
+- Update notes containing out-of-range numeric character references no longer fail to parse and
+  hide an otherwise valid application update.
+- Restored the TPO-04 speaking avatar required by the runtime asset check, and corrected listening
+  and speaking timestamps, transcripts and audio references in the updated question bank.
+
 ## [1.10.2] - 2026-10-17
 
 ### Added
