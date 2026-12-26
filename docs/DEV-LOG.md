@@ -699,6 +699,14 @@
 - **验证**：`npm run lint` 通过；`npm test` node **371 pass / 1 skip / 0 fail** + vitest **211 pass**；`npm run build` 通过（232 documents，bundle check passed）。本次为本地验证，未 push 触发 GitHub Actions。
 - **提交**：`578a85c` `fix(ci): verify the develop integration branch`（develop，未 push）。
 
+### 3.46 2026-12-26 — 桌面端题库与统一真值题库全量对齐
+
+- **背景**：`D:\托福题库` 已经删减并校订过，桌面端 `assets/questions` 仍是旧快照。复核确认两边仍是同样的 58 套（TPO-01~13 + 45 个日期卷）和 232 份四科文档；同步后在题数从 7,854 变为 7,857，差异正是用户确认的 2026-05-24 阅读 Module 1 Task 4（Supply and Demand）9→10 空和 Task 6（Lonesome George）8→10 空。
+- **同步结果**：按 canonical 逐题对齐阅读、听力、写作、口语的题面、选项/答案、写作要求与范文、口语题图、听力原文/表格等；覆盖写入全部 232 份题库 Markdown，并复制源目录匹配媒体到 `assets/questions`（4,520 个、共 1,496,292,543 字节，沿用已有 `canon-*` 命名，媒体为本地忽略文件，由内容发布流程打包上传，未提交 Git）。共引用 1,978 个 canonical 条目，保留既有 1,653 个模块任务及桌面端 set id / 学习进度结构。
+- **工具与守卫**：新增 `scripts/question-bank-content.js`（canonical 解析/映射辅助）、`scripts/question-bank-mapping.json`（逐槽位对应）、`scripts/question-bank-sync.js`（同步与只读校验）及 `tests/content/question-bank-sync.test.js`。`scripts/question-bank-sync-baseline.json` 保存同步前桌面端结构；仅在题量已批准修正或题号范围顺移时重排后续题号，旧卷仍保留原题号的 `question.id`，不破坏历史进度。`package.json` 增加 `content:sync-bank`（写）与 `content:verify-bank`（只读）；`docs/content-publishing.md` 新增更新规程。
+- **验证**：`npm run content:verify-bank` 返回 `verified: true`，58 日期卷、232 文档、7,857 题、4,520 文件（大小与 SHA-256 全部匹配）；`npm run lint` 通过；`npm test` Node **374 pass / 1 skip / 0 fail**、Vitest **211 pass**；`npm run build` 通过（232 documents，bundle check passed）。未执行 `content:publish`，未打包/发布，未 push。
+- **提交**：`b34af4d` `feat(content): align desktop bank with canonical sources`（develop，未 push）；本日志单独提交。
+
 ---
 
 ## 4. 附：分支 / 版本 / 内容 速查
