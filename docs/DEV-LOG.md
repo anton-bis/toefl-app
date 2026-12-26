@@ -692,6 +692,13 @@
 - **验证**：`pnpm lint` 通过；`pnpm test` node **371 pass / 1 skip / 0 fail**、vitest **211 pass**（20 个测试文件）；`pnpm build` 通过（manifest 232 documents，Vite 136 modules，bundle check passed）。
 - **提交**：`40619ab` `fix(updater): tolerate invalid release note entities`（develop，未 push）。
 
+### 3.45 2026-12-26 — CI 自动验证对齐 develop 集成分支
+
+- **问题**：仓库实际开发/发布线为 `develop`（`release.yml` 也由 `develop` 触发），但通用 CI 的 push / pull_request 筛选仍只包含已过时的 `master`。推送到 `develop` 或对其开 PR 时，自动 lint/test/build 检查不会触发。
+- **修复**：`.github/workflows/ci.yml` 的 `on.pull_request.branches` 与 `on.push.branches` 从 `[master]` 改为 `[develop]`；不改作业步骤、依赖或权限。
+- **验证**：`npm run lint` 通过；`npm test` node **371 pass / 1 skip / 0 fail** + vitest **211 pass**；`npm run build` 通过（232 documents，bundle check passed）。本次为本地验证，未 push 触发 GitHub Actions。
+- **提交**：`578a85c` `fix(ci): verify the develop integration branch`（develop，未 push）。
+
 ---
 
 ## 4. 附：分支 / 版本 / 内容 速查
