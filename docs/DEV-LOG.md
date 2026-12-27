@@ -725,6 +725,12 @@
 - **验证**：`tests/content/question-bank-sync.test.js` 增两个用例，检查 58 套/1,288 槽/27 池文件，并实测解析全部同步后 Markdown 的每个配图槽与映射一致。`node --test tests/content/question-bank-sync.test.js` 5 pass；`npm run lint` 通过；`npm test` Node **376 pass / 1 skip / 0 fail**（377 tests）、Vitest **211 pass（20 文件）**；`npm run content:verify-bank` 通过（58 套、232 文档、7,857 题、5,590 媒体）；`npm run build` 通过（bundle check passed）。
 - **提交**：`1851adc` `fix(content): restore canonical listening illustrations`（develop，未 push）；本日志单独提交。
 
+### 3.49 2026-12-27 — 发布听力配图修复的内容包
+
+- **发布**：听力配图修复提交 `1851adc` 和开发日志 `6da9427` 已先推送到 `origin/develop`。随后运行 `npm run content:publish`，发布新 manifestId `3416a72247c9b7cc1a63285e36ea07bf8c9f02e2167c63ca54eca775ea018d10` 和 GitHub Prerelease `content-3416a72247c9`；本次上传 59 个变更 ZIP（1,522,830,882 字节），合计 61 个 pack（58 套整卷、catalog、vocabulary、typing），复用未变化的旧包。
+- **OSS 镜像**：发布脚本自动派发 `Mirror content packs to Aliyun OSS`（run `52124897086`，success）；镜像完成后 `origin/content` 为 `8b29a85`。远端 `content` 分支 manifest、公开 OSS `/releases/content/manifest.json` 与本地 `.content-media-state.json` 的 manifestId 一致，61 个 pack 的哈希和大小无差异；61/61 个 `ossUrl` 均带镜像地址，匿名 HTTP HEAD 全为 200，且 Content-Length 等于声明 size。
+- **更新范围**：本轮只有题库 Markdown、同步工具、测试和文档变化，运行时应用代码未变，因此已安装的 v1.11.0 无需重新下载安装包；下次内容检查会从上述 manifest 获取包含 58 套听力配图的更新包。历史 content 目录与旧包按发布文档保留，不覆盖或删除不可变资产。
+
 ---
 
 ## 4. 附：分支 / 版本 / 内容 速查
