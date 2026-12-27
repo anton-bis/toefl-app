@@ -716,6 +716,15 @@
 - **客户端更新源复核**：OSS 匿名 GET `releases/latest/latest.yml`、`latest-mac.yml`、`latest-linux.yml` 的 version 均为 `1.11.0`；三平台六份安装包在 OSS `/releases/latest/` 均 200 且大小与 GitHub release 资产逐项相同；根路径三个 `justtofu-*-latest` 稳定下载链接均为 200 且已指向 1.11.0 对应大小。
 - **旧版处理**：`releases/latest/` 的 feed 与稳定下载链接已由 1.10.2 覆盖为 1.11.0，旧版不再是 Latest。按发布/内容文档的回滚约定，未物理删除历史 GitHub release、tag、OSS 版本文件或 content 包目录；文档只给出误发 release 的删除流程，没有日常清理旧版本的指令。
 
+### 3.48 2026-12-27 — 按共享图池恢复全部桌面听力配图
+
+- **问题与题库约定**：标准题库不把图片逐条绑定到听力条目，统一由 `D:\托福题库\听力\images\_manifest.json` 的 27 张代表图组成共享池，消费端自行保存分配；因此上一轮题库同步没有为桌面端生成 `image:` 字段，58 套听力卷面缺少配图。已在题库（非 Git 工作区）更新 `听力/images/_说明.md`、`整理与命名规范.md` §23/§26、`_build/make_listening_image_pool.py` 及 manifest 的 note，明确池取用、旧格式落位、打包和校验规则；27 张池图的 MD5 逐一复核通过与 manifest 一致。
+- **恢复映射**：按同步前提交 `d4f4f71` 的 58 份旧听力 Markdown，将 1,288 个旧 slot 的 PNG MD5 与池 manifest 的 `members[].md5` 对齐到旧视觉组的池代表，保存为消费者自己的 `scripts/question-bank-listening-images.json`（58 套、1,288 个槽、27 个池文件名；不修改题库逐题绑定，也不在运行时随机选图）。listen-response 使用 `m<module>.t<task>.q<number>` 题级图片；其他任务使用 `m<module>.t<task>.task`，其题目继承任务图片。
+- **实现**：`scripts/question-bank-sync.js` 校验映射与池文件名，确定性生成 `image:` 字段并把池图按 `canon-listening-image-<pool-name>.png` 复制到对应套目录；strict verifier 对所有槽位核对生成的 task/question 图片名和媒体大小、哈希。保留既有 `content:sync-bank` / `content:verify-bank` 命令与 58 套、7,857 题内容。`docs/content-publishing.md` 增补映射与发布说明。
+- **同步结果**：`npm run content:sync-bank` 通过，58 份听力 Markdown 更新，新增 1,070 个被引用的池图副本（163,207,399 字节，同套同图复用）；全部媒体 5,590 文件、1,659,499,942 字节。媒体保持 ignored `canon-*` 文件名，不提交 Git，随内容包上传。
+- **验证**：`tests/content/question-bank-sync.test.js` 增两个用例，检查 58 套/1,288 槽/27 池文件，并实测解析全部同步后 Markdown 的每个配图槽与映射一致。`node --test tests/content/question-bank-sync.test.js` 5 pass；`npm run lint` 通过；`npm test` Node **376 pass / 1 skip / 0 fail**（377 tests）、Vitest **211 pass（20 文件）**；`npm run content:verify-bank` 通过（58 套、232 文档、7,857 题、5,590 媒体）；`npm run build` 通过（bundle check passed）。
+- **提交**：`1851adc` `fix(content): restore canonical listening illustrations`（develop，未 push）；本日志单独提交。
+
 ---
 
 ## 4. 附：分支 / 版本 / 内容 速查
