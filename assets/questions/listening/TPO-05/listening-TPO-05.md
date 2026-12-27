@@ -5,6 +5,7 @@
 ### Listen and Choose a Response – Questions 1-10
 
 1. Our printer is out of ink again isn't it?
+image: canon-listening-image-man-purple-polo-glasses.png
 audio: canon-cr-393-audio.mp3
 A. Please print this double sided.
 B. Have you tried the one on the third floor?
@@ -15,6 +16,7 @@ B
 [/ANSWER]
 
 2. Would you like to share a taxi?
+image: canon-listening-image-woman-mint-shirt-glasses.png
 audio: canon-cr-398-audio.mp3
 A. I'll bring you up to speed.
 B. No I haven't.
@@ -25,6 +27,7 @@ C
 [/ANSWER]
 
 3. Would you prefer a cup of tea or a glass of water?
+image: canon-listening-image-woman-purple-top-arms-crossed.png
 audio: canon-cr-400-audio.mp3
 A. It's downtown.
 B. A wide variety.
@@ -35,6 +38,7 @@ C
 [/ANSWER]
 
 4. Only three people will attend the weekly check in.
+image: canon-listening-image-man-mint-shirt-glasses.png
 audio: canon-cr-392-audio.mp3
 A. The team is growing.
 B. It's the second or third on the right.
@@ -45,6 +49,7 @@ C
 [/ANSWER]
 
 5. Where can we buy some decorations?
+image: canon-listening-image-man-pink-shirt-glasses.png
 audio: canon-cr-395-audio.mp3
 A. The food order.
 B. The party's been canceled.
@@ -55,6 +60,7 @@ D
 [/ANSWER]
 
 6. Can you help me carry these to the car?
+image: canon-listening-image-man-blazer-and-tie.png
 audio: canon-cr-388-audio.mp3
 A. I'm tied up at the moment.
 B. I don't need any help thanks.
@@ -65,6 +71,7 @@ A
 [/ANSWER]
 
 7. Would you like a sandwich or a salad?
+image: canon-listening-image-man-green-polo-pockets.png
 audio: canon-cr-397-audio.mp3
 A. Everytime.
 B. Neither thanks.
@@ -75,6 +82,7 @@ B
 [/ANSWER]
 
 8. How far away is Theo's house?
+image: canon-listening-image-woman-pink-cardigan-smiling.png
 audio: canon-cr-390-audio.mp3
 A. There are five new homes in the neighborhood.
 B. My uncle lives in town.
@@ -85,6 +93,7 @@ C
 [/ANSWER]
 
 9. Whose car is this?
+image: canon-listening-image-man-blue-jacket.png
 audio: canon-cr-396-audio.mp3
 A. It's in the garage.
 B. I think it's Ms Kim's.
@@ -95,6 +104,7 @@ B
 [/ANSWER]
 
 10. Have you seen the new guidelines?
+image: canon-listening-image-woman-light-blue-shirt.png
 audio: canon-cr-389-audio.mp3
 A. I'll draw up some new ones before we meet again.
 B. It's a new theory.
@@ -107,6 +117,7 @@ C
 ### Listen to a Conversation – Questions 11-12
 
 audio: canon-cn-142-audio.mp3
+image: canon-listening-image-pair-walking-and-talking.png
 
 Woman: So are you all set for the picnic tomorrow?
 Man: Not quite. I still need to pick up some snacks and drinks, and maybe a few extra napkins.
@@ -136,6 +147,7 @@ A
 ### Listen to a Conversation – Questions 13-14
 
 audio: canon-cn-143-audio.mp3
+image: canon-listening-image-pair-talking-pink-top.png
 
 Woman: Have you decided on a venue for your wedding reception?
 Man: Yes, we're going to have it at the Riverside Pavilion. It has a beautiful view of the river.
@@ -164,6 +176,7 @@ B
 ### Listen to a Conversation – Questions 15-16
 
 audio: canon-cn-144-audio.mp3
+image: canon-listening-image-pair-talking-maroon-and-grey.png
 
 Man: Have you tried the new app for tracking your workouts?
 Woman: Not yet. Is it any good?
@@ -192,6 +205,7 @@ B
 ### Listen to an Announcement at a university club meeting – Questions 17-18
 
 audio: canon-an-082-audio.mp3
+image: canon-listening-image-woman-blonde-cardigan.png
 
 Man: welcome everyone! Today we'll be discussing the details for our annual fundraising event. This year will be hosting a charity bake sale next Friday in the student center. All proceeds will go to local food banks. We hope you all can participate and make a difference!
 
@@ -216,6 +230,7 @@ B
 ### Listen to an Announcement in a classroom – Questions 19-20
 
 audio: canon-an-083-audio.mp3
+image: canon-listening-image-woman-yellow-top-hands-on-hips.png
 
 Man: attention everyone! Due to the forecast severe weather, the university has decided to cancel all classes and activitiestomorrow. Please stay safe and check your email for further updates
 
@@ -240,6 +255,7 @@ C
 ### Listen to a Talk on a podcast about psychology – Questions 21-24
 
 audio: canon-tk-189-audio.mp3
+image: canon-listening-image-man-shirt-and-tie.png
 
 Professor: We'll discuss the psychology of decision making, focusing on the concept of cognitive biases. Cognitive biases a patterns of irrational thinking and they often affect the decisions we make every day. One common cognitive bias is the confirmation bias, where individuals tend to search for and remember information that confirms their pre-existing beliefs, while ignoring or undervaluing evidence that goes against their beliefs. This bias can lead to poor decision making as it prevents people from considering alternative viewpoints or new information objectively. Another significant bias is the anchoring effect. This refers to people's tendency to rely heavily on the first piece of information they receive, the anchor, when making decisions. For instance, if someone's negotiating to buy a car and the seller sets the initial price very high, the buyer is likely to decide to make a higher offer to start, regardless of what the car is actually worth. The availability heuristic is another bias that involves making decisions based on the information that is most readily available, rather than all relevant information. This can lead to skewed perceptions and choices, as easily remembered or recent events can disproportionately influence decisions. Understanding cognitive biases is crucial for improving decision making processes. By recognizing these biases, individuals can work to mitigate their effects, leading to more rational and effective decisions. This knowledge is valuable not just personally, but also professionally, as businesses and organizations can benefit from more objective and thorough decision making practices
 
@@ -282,6 +298,7 @@ B
 ### Listen to a Talk in a sociology class – Questions 25-28
 
 audio: canon-tk-191-audio.mp3
+image: canon-listening-image-woman-purple-cardigan-scarf.png
 
 Professor: social capital is the network of relationships among people who live and work in a particular society. These networks enable society to function effectively. Social capital includes things like trust, mutual understanding and shared values, and also behaviors that bind people together and facilitate cooperation. Social capital can be divided into two main types bonding social capital and bridging social capital. Bonding social capital refers to the tight bonds within a close knit group, like family members or close friends. These strong ties are essential for providing support and assistance during times of need. Bridging social capital, on the other hand, involves connections that transcend different social groups, like relationships between acquaintances or colleagues from different backgrounds, these weaker ties are crucial for accessing new information and opportunities. The benefits of social capital are numerous. It can give people emotional support, increase their access to resources and information, and foster communal cooperation. And interestingly, people in communities with higher levels of social capital actually tend to have better health. Next, we will discuss how social capital can be measured and the challenges associated with its quantification
 
@@ -326,6 +343,7 @@ B
 ### Listen and Choose a Response – Questions 1-3
 
 1. When does the concert start?
+image: canon-listening-image-woman-mint-shirt-glasses.png
 audio: canon-cr-394-audio.mp3
 A. I'd like two tickets for the second performance.
 B. don't know but the doors open an hour before the show.
@@ -336,6 +354,7 @@ B
 [/ANSWER]
 
 2. Would you like to share a taxi?
+image: canon-listening-image-woman-red-blouse.png
 audio: canon-cr-399-audio.mp3
 A. I've done mine already.
 B. Not right now.
@@ -346,6 +365,7 @@ B
 [/ANSWER]
 
 3. Is the meeting on Monday?
+image: canon-listening-image-man-red-tshirt.png
 audio: canon-cr-391-audio.mp3
 A. No it will be online.
 B. It was moved to the next day.
@@ -358,6 +378,7 @@ B
 ### Listen to a Conversation – Questions 4-5
 
 audio: canon-cn-141-audio.mp3
+image: canon-listening-image-pair-students-standing-grey-top.png
 
 Man: Hey, did you ever return that architecture book you borrowed from the library?
 Woman: Not yet. I was planning to drop it off tomorrow.
@@ -387,6 +408,7 @@ B
 ### Listen to a Conversation – Questions 6-7
 
 audio: canon-cn-140-audio.mp3
+image: canon-listening-image-pair-talking-long-blue-skirt.png
 
 Woman: Are you all set for the conference next week?
 Man: Almost. I just booked my flight this morning, so that's one thing off the list.
@@ -416,6 +438,7 @@ B
 ### Listen to a Talk in a biology class – Questions 8-11
 
 audio: canon-tk-188-audio.mp3
+image: canon-listening-image-man-maroon-sweater-glasses.png
 
 Professor: We're discussing the fascinating phenomenon of bioluminescence, the ability of certain organisms to produce light. This trait is found across a variety of species, including bacteria, fungi, and animals like jellyfish and fireflies. Bioluminescence occurs through a chemical reaction that involves the enzyme luciferase, which interacts with a molecule called luciferin. When oxygen is introduced into this reaction, light is produced. This light can serve multiple purposes depending on the organism. For instance, deep sea fish use bioluminescence to attract prey or communicate with potential mates in the dark ocean depths. Fireflies, on the other hand, use their glow primarily for mating signals. Interestingly, the color of bioluminescent light can vary between species. Some emit blue, while others glow green or even red. Researchers have found that the specific wavelengths of light produced, can be crucial for the organism's survival and interaction within its environment. In addition to biological functions, bioluminescence has attracted scientific interest for its potential applications. Medical researchers, for example, are exploring ways to use bioluminescent markers and imaging techniques. This could one day help in tracking processes like the spread of cancer cells or the effectiveness of a drug. The study of bioluminescence not only illuminates the wonders of nature but also opens doors to innovative scientific advancements
 
@@ -458,6 +481,7 @@ D
 ### Listen to a Talk in a philosophy class – Questions 12-15
 
 audio: canon-tk-190-audio.mp3
+image: canon-listening-image-woman-purple-top-arms-crossed.png
 
 Professor: today we'll explore the concept of existentialism a philosophical movement that emphasizes individual freedom choice and existence. existentialism gained prominence in the twentieth century through thinkers such as Jean Paul Sartre, Simone de Beauvoir and Albert Camus. the core idea of existentialism is that humans are not defined by pre-existing categories or essential characteristics. instead we exist first and then define ourselves through our actions and choices. this notion is encapsulated in such famous phrase existence precedes essence. existentialists argue that each person is responsible for creating their own meaning in life rather than finding it through external sources like religion or societal norms. this can lead to feelings of anxiety or existential acts, as individuals confront the freedom and burden of shaping their own lives. For instance, such spoke extensively about the concept of bad faith where individuals deceive themselves to escape the anxiety of freedom by conforming to societal expectations or denying their own potential. existentialism also addresses themes of authenticity and alienation. authenticity involves embracing one's freedom and making choices that reflect one's true self, while alienation refers to the disconnection from one's true self or others in society. although existentialism may seem abstract, its ideas have influenced literature psychology and even politics, offering profound insights into the human condition and the complexities of modern life
 

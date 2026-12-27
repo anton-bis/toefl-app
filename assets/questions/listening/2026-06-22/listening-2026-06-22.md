@@ -5,6 +5,7 @@
 ### Listen and Choose a Response – Questions 1-12
 
 1. How long is the bus ride to the regional debate finals?
+image: canon-listening-image-woman-mint-shirt-glasses.png
 audio: canon-cr-034-audio.mp3
 A. About two hours.
 B. This weekend.
@@ -15,6 +16,7 @@ A
 [/ANSWER]
 
 2. The restaurant has a great ambiance.
+image: canon-listening-image-woman-green-polo-hands-on-hips.png
 audio: canon-cr-203-audio.mp3
 A. The dining hall is open on Sundays.
 B. I've never been inside.
@@ -25,6 +27,7 @@ B
 [/ANSWER]
 
 3. Where can I find the study materials?
+image: canon-listening-image-woman-yellow-top-hands-on-hips.png
 audio: canon-cr-033-audio.mp3
 A. It was yesterday.
 B. Yes, please do that.
@@ -35,6 +38,7 @@ D
 [/ANSWER]
 
 4. I thought the professor said the exam would be cumulative.
+image: canon-listening-image-man-pink-shirt-glasses.png
 audio: canon-cr-200-audio.mp3
 A. The results are usually posted online.
 B. Yes, it was rescheduled for next week.
@@ -45,6 +49,7 @@ D
 [/ANSWER]
 
 5. The nature hike starts at 7 a.m.
+image: canon-listening-image-man-purple-polo-glasses.png
 audio: canon-cr-202-audio.mp3
 A. We should leave our dorm early to get there on time.
 B. There is a park near the campus.
@@ -55,6 +60,7 @@ A
 [/ANSWER]
 
 6. The doctor recommends regular exercise.
+image: canon-listening-image-woman-purple-top-arms-crossed.png
 audio: canon-cr-076-audio.mp3
 A. That store is having a sale.
 B. I need to finish my report.
@@ -65,6 +71,7 @@ C
 [/ANSWER]
 
 7. Are you joining us for dinner tonight?
+image: canon-listening-image-man-shirt-and-tie.png
 audio: canon-cr-196-audio.mp3
 A. They are joined at the hip.
 B. Dinner is at seven p.m.
@@ -75,6 +82,7 @@ D
 [/ANSWER]
 
 8. I hear that the local gym has new equipment.
+image: canon-listening-image-man-blue-jacket.png
 audio: canon-cr-199-audio.mp3
 A. The equipment goes in the back.
 B. The student rec center is closed.
@@ -85,6 +93,7 @@ D
 [/ANSWER]
 
 9. When is the Student Government Forum starting?
+image: canon-listening-image-man-white-shirt.png
 audio: canon-cr-205-audio.mp3
 A. She registered in advance.
 B. It's scheduled to last two hours.
@@ -95,6 +104,7 @@ D
 [/ANSWER]
 
 10. The bookstore has a section on self-help books.
+image: canon-listening-image-man-red-tshirt.png
 audio: canon-cr-201-audio.mp3
 A. Help yourself to some drinks and appetizers.
 B. I know, I found it during my last visit.
@@ -105,6 +115,7 @@ B
 [/ANSWER]
 
 11. What can I help you with?
+image: canon-listening-image-man-mint-shirt-glasses.png
 audio: canon-cr-050-audio.mp3
 A. It would be my pleasure.
 B. I still have a lot to do for my history presentation.
@@ -115,6 +126,7 @@ B
 [/ANSWER]
 
 12. What's the best way to reach customer service?
+image: canon-listening-image-woman-mint-shirt-glasses.png
 audio: canon-cr-204-audio.mp3
 A. The student bookstore should have it.
 B. The customer is always right.
@@ -127,6 +139,7 @@ C
 ### Listen to a Conversation – Questions 13-14
 
 audio: canon-cn-075-audio.mp3
+image: canon-listening-image-pair-walking-green-shirt.png
 
 I have great news. I was able to reserve the Wave restaurant for the theater program's awards night. The Wave? How did you pull that off? That place usually has a waitlist as long as the phone book. It was easy. The manager helped us get a private room. Do you remember Chloe? She was in the theater program here two or three years ago. Oh, that's terrific. The program sure has some dedicated alumni. It really does.
 
@@ -151,6 +164,7 @@ B
 ### Listen to a Conversation – Questions 15-16
 
 audio: canon-cn-073-audio.mp3
+image: canon-listening-image-pair-talking-pink-top.png
 
 Hi, Laura. Did you go to your cooking class yesterday? We learned how to make crumpets. What's a crumpet? It's a bread that you make in a pan or on a griddle. They're like English muffins. Oh, I know all about English muffins. They're great with butter and jam. I like mine with honey, or I'll use them to make sandwiches for lunch. Well, maybe I should give crumpets a try. I'll show you how to make them. Yes, let's do it.
 
@@ -175,6 +189,7 @@ B
 ### Listen to a Conversation – Questions 17-18
 
 audio: canon-cn-071-audio.mp3
+image: canon-listening-image-pair-talking-maroon-and-grey.png
 
 Hey, Megan, did you check out that new boutique on Andre Avenue yet? I did yesterday, actually. It was packed, but their summer collection is stunning, floral prints, skirts, and even some vintage hats. Sounds like a fashion treasure hunt. Did you end up getting anything? After trying on five dresses and debating with the sales clerk about sizes, I finally settled on a lightweight blue one. It was the last in stock. Lucky find. Hope it wasn't too pricey. Let's just say my bank account is greatly reduced. Still, my friends are going to be jealous.
 
@@ -199,6 +214,7 @@ C
 ### Listen to an Announcement – Questions 19-20
 
 audio: canon-an-040-audio.mp3
+image: canon-listening-image-man-red-tshirt.png
 
 Listen to a school radio announcement. Attention students. Starting next week, there will be some changes to our computer lab equipment usage policy. All computers in the lab must be logged out and shut down by 10 p.m. to allow for nightly maintenance of our systems. This will ensure that our equipment remains in optimal condition for everyone's use. If you plan to use the lab during peak hours, especially in the afternoons, we urge you to reserve a workstation in advance to guarantee access.
 
@@ -223,6 +239,7 @@ B
 ### Listen to an Announcement – Questions 21-22
 
 audio: canon-an-041-audio.mp3
+image: canon-listening-image-woman-pink-cardigan-smiling.png
 
 Good evening, everyone. In preparation for tonight's gala, I'd like to go over some important instructions. When you arrive, please check in at the registration desk to receive your name badge and program booklet. Dinner will be served at 7 p.m. and will be followed by a series of speeches and a musical performance. Scan the QR code in your booklet for more information on any of the participants. Special thanks to the student government for its financial backing at this event.
 
@@ -247,6 +264,7 @@ C
 ### Listen to an Announcement – Questions 23-24
 
 audio: canon-an-021-audio.mp3
+image: canon-listening-image-man-pink-shirt-glasses.png
 
 I want to remind you all that we will have a paper due every Friday. The paper should be a response to the week's reading and should be at least two pages long. Papers should be uploaded to the class portal on Fridays by 5 p.m. I will grade them and send you feedback by the end of the weekend. Late papers will be marked down by one letter grade each day unless you speak with me ahead of time and receive an extension.
 
@@ -271,6 +289,7 @@ B
 ### Listen to a Talk on a Physics Podcast – Questions 25-28
 
 audio: canon-tk-083-audio.mp3
+image: canon-listening-image-woman-orange-top-black-skirt.png
 
 Have you ever wondered why ice floats on water? It's a curious phenomenon that has puzzled scientists for centuries. Normally, solids are denser than liquids because their molecules are packed more closely together. But water has a unique molecular structure, and it behaves differently. As water molecules cool and form ice, they arrange themselves in a crystal structure that occupies more space than when they are in liquid form. This arrangement causes ice to be less dense than liquid water, enabling it to float. But why is this important beyond just curiosity? Imagine a world where ice sank. Lakes and ponds would freeze from the bottom up, and this could have a huge impact on aquatic ecosystems. Aquatic life relies on ice forming at the surface, which creates an insulating layer that prevents the entire body of water from freezing. This insulation is vital for the survival of fish and other animals during harsh winters. Even if the top layer is frozen, they can survive in the water underneath. Floating ice, especially in polar regions, also reflects a significant amount of sunlight back into space. This helps regulate global temperatures. If ice sank, it would disappear beneath the water, allowing more solar energy to be absorbed by the darker ocean or lake surfaces. This would lead to warmer water temperatures, accelerating global warming and disrupting climate patterns worldwide.
 
@@ -313,6 +332,7 @@ D
 ### Listen to a Talk in a Music Class – Questions 29-32
 
 audio: canon-tk-084-audio.mp3
+image: canon-listening-image-woman-purple-top-arms-crossed.png
 
 Have you ever listened to a piece of music and felt like you were suddenly somewhere else? Maybe walking through a Brazilian street market or climbing a misty mountain trail in China? That's the magic of musical borrowing, a practice where artists blend elements from different global traditions to create something fresh and emotionally resonant. Take bossa nova, for example. It's a genre that merges the laid-back swing of United States jazz music with the rhythmic pulse of Brazilian samba. When you listen to bossa nova, it feels both familiar and new at the same time. But successful musical borrowing isn't just about mixing sounds. It's about respect. When artists draw from other cultures, they need to understand the meanings behind the music. Composers like Tan Dun nail this in his score for the film Crouching Tiger, Hidden Dragon. He blends Chinese instruments like the arrow and pipa with Western orchestration, but not just for effect. The arrows haunting tones and the pipa's intricate rhythms reflect centuries of Chinese musical storytelling. Tan Dun doesn't just borrow. He honors the culture, letting its emotional depth shine through. Of course, fusion isn't always seamless. Sometimes the mix feels forced, or the original meaning gets lost. But when it works, when the traditions truly speak to each other, it's proof that music can be a universal language capable of bridging worlds and telling stories that transcend borders.
 
@@ -357,6 +377,7 @@ A
 ### Listen and Choose a Response – Questions 1-3
 
 1. Can you tell me more about the new attendance policy?
+image: canon-listening-image-woman-red-blouse.png
 audio: canon-cr-197-audio.mp3
 A. Parking policy requires everyone to park in assigned spaces on campus.
 B. All of the best actors were in attendance.
@@ -367,6 +388,7 @@ C
 [/ANSWER]
 
 2. Who will present the research findings?
+image: canon-listening-image-man-blazer-and-tie.png
 audio: canon-cr-206-audio.mp3
 A. Professor Li didn't come to class today.
 B. Just a brief summary.
@@ -377,6 +399,7 @@ D
 [/ANSWER]
 
 3. How come the professor decided on such a tight deadline?
+image: canon-listening-image-man-green-polo-pockets.png
 audio: canon-cr-198-audio.mp3
 A. I think he wanted to challenge us.
 B. It's in the first chapter of the textbook.
@@ -389,6 +412,7 @@ A
 ### Listen to a Conversation – Questions 4-5
 
 audio: canon-cn-072-audio.mp3
+image: canon-listening-image-pair-students-standing-grey-top.png
 
 Did you get your computer issues sorted out? Yes. The technician said it was a pretty nasty virus, but he removed it and reinstalled a few programs. That's good. I'm glad it worked out. It's running better now. I did lose a few important files, though. I guess I should have backed them up to the cloud.
 
@@ -413,6 +437,7 @@ B
 ### Listen to a Conversation – Questions 6-7
 
 audio: canon-cn-074-audio.mp3
+image: canon-listening-image-pair-walking-and-talking.png
 
 Have you checked out the new restaurant downtown? The sushi is made by an award-winning chef and is absolutely top-notch. I'd love to, but I'm saving money for a vacation. Do you have specific plans? Not yet, but I'd love to spend a month somewhere in nature. Have you considered a camping trip? You could just pack a tent and a sleeping bag into your car and travel around the mountains while sleeping at campsites. No need for hotels or plane tickets. Well, I do love a comfortable bed at the end of an eventful day.
 
@@ -437,6 +462,7 @@ D
 ### Listen to a Talk in an Environmental Science Class – Questions 8-11
 
 audio: canon-tk-085-audio.mp3
+image: canon-listening-image-woman-purple-cardigan-scarf.png
 
 Today, we're revisiting the topic of urban green spaces, green areas in cities like parks and gardens. These spaces are known to improve air quality and reduce heat in cities. They also support the health of city residents. Creating and maintaining urban green spaces can be challenging, however, especially in densely populated cities. An obvious issue is space. In areas where land is expensive or already developed, finding room for parks or gardens can be difficult. One way cities address this is by building green roofs. That's a layer of vegetation planted on top of a building. Green roofs help cool buildings, absorb rainwater, and add greenery without taking up ground space. Cities also often repurpose and used lot, such as abandoned parking areas or vacant lot, turning them into small parks or gardens. Vertical gardens are another innovation. These are walls covered with plants, often using special structures that allow greenery to grow upward. They're useful in places where horizontal space is limited and can improve air quality and insulation. Of course, cost and upkeep of green spaces are legitimate concerns. Many cities are adopting green space quotas, policies that require a minimum amount of greenery in new development. Quotas mandate builders to include features like trees, rooftop gardens, or courtyards. Though they may raise construction costs, many urban planners support them because they ensure that green space is not overlooked in city growth. Quotas help balance development with environmental health and are a step toward more sustainable urban living.
 
@@ -479,6 +505,7 @@ B
 ### Listen to a Talk on a Personal Health Podcast – Questions 12-15
 
 audio: canon-tk-082-audio.mp3
+image: canon-listening-image-woman-blonde-cardigan.png
 
 Let's talk about biohacking. Biohacking is an increasingly popular self-directed approach to enhancing physical and mental performance, often through methods that lack full scientific support. One widely practiced biohacking technique is intermittent fasting, where people restrict eating to only specific windows of time. The practice is believed to help regulate energy levels and support metabolic efficiency. Although research is ongoing, results so far do show some metabolic benefits. Certain types of substances that are considered cognitive enhancers are another cornerstone of biohacking. Green tea extract, for example, is intended to improve memory, attention, and focus. Users often keep track of their productivity, mood, and memory to refine their intake. However, long-term data about the effects of green tea extract and other cognitive enhancers are often lacking. Such gaps emphasize the need for more rigorous large-scale studies to determine their safety and effectiveness. Tracking sleep patterns is also central to biohacking. Wearable devices can monitor sleep stages, heart rate, and movement. This can help users identify patterns and make changes to improve sleep quality, such as adjusting room temperature in evening routines. Some people use sound skates, for example ocean waves or forest sounds, to influence brainwave activity and deepen their sleep. Light plays a role in sleep, too. Less nighttime light from digital screens and more bright light in the morning help improve one's sleep wake cycle. The biohacking method that seems most strongly supported by research is manipulating light exposure, since it does appear to significantly affect sleep quality. For more information on biohacking, please visit www.mooji.org
 

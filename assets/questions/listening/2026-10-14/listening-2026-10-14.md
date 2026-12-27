@@ -5,6 +5,7 @@
 ### Listen to a Talk in a Music Class – Questions 1-4
 
 audio: canon-tk-042-audio.mp3
+image: canon-listening-image-woman-mint-shirt-glasses.png
 
 have you ever listened to a piece of music and felt like you were suddenly somewhere else Maybe walking through a Brazilian street market or climbing a misty mountain trail in China That's the magic of musical borrowing a practice where artists blend elements from different global traditions to create something fresh and Emotionally resonant take bossa nova for example It's a genre that merges the laid-back swing of United States jazz music with the rhythmic pulse of Brazilian Samba When you listen to bossa nova it feels both familiar and new at the same time But successful musical borrowing isn't just about mixing sounds. It's about respect When artists draw from other cultures, they need to understand the traditions behind the music Composer Tan Dun nails this in his score for the film Crouching Tiger, Hidden Dragon He blends Chinese instruments like the Erhu and pipa with Western orchestration, but not just for effect The Erhu's haunting tones and the pipa's intricate rhythms reflect centuries of Chinese musical storytelling Tan Dun doesn't just borrow he honors the culture letting its emotional depth shine through Of course fusion isn't always seamless Sometimes the mix feels forced or the original meaning gets lost But when it works when the traditions truly speak to each other It's proof that music can be a universal language capable of bridging worlds and telling stories that transcend borders
 
@@ -47,6 +48,7 @@ A
 ### Listen to a Talk in an Art History Class – Questions 5-8
 
 audio: canon-tk-159-audio.mp3
+image: canon-listening-image-woman-green-polo-hands-on-hips.png
 
 You've probably seen graffiti, writing on a building or some other structure, like someone might tag, like spray a quick signature, on a wall. Often a person will use spray paint to create graffiti. Spray paint comes in an aerosol can. You shake it and then press down on a small dispenser valve while aiming it at a surface you want to paint. Now aerosol cans themselves were developed in the 1920s. Initially they were used to dispense insect repellent, bug spray. A years later an inventor named Edward Seymour used aerosol cans to spray paint in the 1940s. This was actually his wife's idea. Anyway Seymour was trying to paint radiators efficiently and spray paint did the job. Spray paint has a number of everyday uses. A construction company could use a stencil, a thin sheet with a design cut out of it, to spray paint their company logo onto their trucks or other equipment. They can use the same stencil multiple times, so it's less expensive than other, more costly methods to label their stuff. Then there's street art, like graffiti. Historically it's a frowned upon activity. Did you know? Attitudes change. These days there's specific spray paints for graffiti artists. It's quite cool. They're more expensive, but artists can get a whole range of colours. And the paints are made so that they're less likely to drip down the side of a building or what have you.
 
@@ -89,6 +91,7 @@ D
 ### Listen to an Announcement – Questions 9-10
 
 audio: canon-an-006-audio.mp3
+image: canon-listening-image-woman-yellow-top-hands-on-hips.png
 
 Students starting next Monday, our Career Counseling Office will update its schedule and offer extended hours for the spring semester. The office will be open from 8am to 7pm on weekdays to handle the additional demand from students looking for summer jobs and internships or preparing for work post-graduation. The Career Counseling Office will also be merging with the Office of Volunteer Services so that assistance with both paid and volunteer work opportunities will be available in the same location.
 
@@ -113,6 +116,7 @@ C
 ### Listen to an Announcement – Questions 11-12
 
 audio: canon-an-068-audio.mp3
+image: canon-listening-image-man-pink-shirt-glasses.png
 
 Attention residents of Parkview Hall. As outlined in your housing agreement, noise should be kept to a minimum after 10pm on weekdays and 11pm on weekends. This includes playing loud music, hosting parties or engaging in other noisy activities. If complaints continue at their current pace, stricter enforcement measures will be introduced, such as citations and fines. Please be considerate of your neighbours. Following these guidelines helps make Parkview Hall a respectful community. Thank you.
 
@@ -137,6 +141,7 @@ B
 ### Listen to an Announcement – Questions 13-14
 
 audio: canon-an-058-audio.mp3
+image: canon-listening-image-man-purple-polo-glasses.png
 
 I wanted to make everyone aware that there has been a change to my office hours. Starting next week, I will be available on Wednesdays from 2pm to 4pm, in addition to the existing time on Thursdays. If neither day works for you, please book an appointment through the course website. But be aware I may have limited availability in the next two weeks, as I have set aside time to discuss course registration with students. Thank you for your understanding.
 
@@ -163,6 +168,7 @@ D
 ### Listen to a Conversation – Questions 1-2
 
 audio: canon-cn-005-audio.mp3
+image: canon-listening-image-pair-walking-green-shirt.png
 
 Man: Did you go to the rock concert in the park yesterday afternoon?
 Woman: I went to a gardening workshop at the University Center instead. It's sad that I missed out on the concert, but I'm starting my own garden and I need to know all the ins and outs of growing herbs and vegetables.
@@ -189,6 +195,7 @@ D
 ### Listen to a Conversation – Questions 3-4
 
 audio: canon-cn-121-audio.mp3
+image: canon-listening-image-pair-talking-pink-top.png
 
 Lisa. You've been taking guitar lessons, right? How's that going? It's good I'm having fun and there are four or five songs. I can play pretty well now. I've been thinking about it myself I just finished a big world project. So I've got some spare time if you'll wait here a minute I'll give you my teacher's information. She's great. You do it online or in person I took a few lessons in person to get started. It's helpful to have someone show you some basic things But now we do it online and it works well
 
@@ -213,6 +220,7 @@ B
 ### Listen to a Conversation – Questions 5-6
 
 audio: canon-cn-120-audio.mp3
+image: canon-listening-image-pair-talking-maroon-and-grey.png
 
 Hey, are you going to the paleontology conference in Chicago this weekend? Yes Professor Chang is presenting a paper and I was one of her research assistants So I'm actually going to give the first part of the presentation I'm nervous You'll do fine. What's your plan? I'll go through the site data and show some slides She discovered some strange looking leg bones on a dig last summer and she thinks they might be a new dinosaur species Wow, that'll probably lead to a vigorous debate. Definitely. It should be
 
@@ -237,6 +245,7 @@ B
 ### Listen to a Talk in a Social Sciences Class – Questions 7-10
 
 audio: canon-tk-040-audio.mp3
+image: canon-listening-image-woman-purple-top-arms-crossed.png
 
 Have you ever wondered why certain urban neighborhoods flourish while others stagnate? A fascinating theory, known as the creative class, offers one explanation. Coined by sociologist Richard Florida, this concept suggests that cities with a high concentration of creative professionals, including artists, scientists, and entrepreneurs, tend to experience more significant economic growth and revitalization. The idea is that these individuals drive innovation and attract others like them, creating a vibrant dynamic atmosphere. However, it's important to note that such a transformation isn't without its drawbacks. When these creative hubs thrive economically, it can inadvertently lead to gentrification. That is, it can cause rising property values and living costs. This often displaces long-standing residents who can no longer afford to live in their own neighborhoods. This process can erode the unique cultural fabric that made the area attractive in the first place. Despite this, cities continue to pursue the creative class strategy. They invest in cultural infrastructure, like galleries and performance spaces, to lure creative professionals. Yet, critics argue that this focus on attracting the creative class might overshadow the needs of other community members, particularly those in lower income brackets. It's a delicate balancing act that cities must navigate carefully, fostering economic vitality while ensuring inclusivity and equity. So, next time you stroll through a bustling urban district filled with lively cafes and art installations, consider the multifaceted dynamics at play that underpin its success.
 
@@ -279,6 +288,7 @@ B
 ### Listen to a Talk in an Ecology Class – Questions 11-14
 
 audio: canon-tk-157-audio.mp3
+image: canon-listening-image-man-shirt-and-tie.png
 
 An invasive species is a plant, animal, or other organism that is introduced into an ecosystem, usually by humans. An invasive species can cause harm to its new environment. An example is when humans introduced goats to the Galapagos Islands. The Galapagos are a chain of islands roughly 1,000 km off the coast of Ecuador. Throughout the 1800s, people, mostly whalers and explorers, stopped at the islands during long ocean voyages. At that time long ocean voyages made it hard to keep fresh meat on ships. So sailors released goats on some islands as it's a living food supply. They could hunt later when passing through. They most likely didn't know how much their actions were going to damage the islands. Goats are very adaptable and can survive in harsh environments like the Galapagos. They definitely are not picky eaters. They consume everything from tough shrubs to grasses so they didn't run out of food easily. With no natural predators, their population exploded. As time went on, the goats' eating habits caused native plants, like one species of cactus, to mostly disappear. And that was a huge problem for native animals like giant tortoises. These tortoises rely on plants like this cactus for food and shade. Without them, many tortoise populations collapsed. So how can we address this problem? Well, in the early 2000s conservation efforts began to reintroduce tortoises to islands where they had gone extinct. Let's take a look at these efforts and determine how effective they've been.
 
@@ -321,6 +331,7 @@ A
 ### Listen to a Talk in a Biology Class – Questions 15-18
 
 audio: canon-tk-017-audio.mp3
+image: canon-listening-image-man-blue-jacket.png
 
 Professor: The phenomenon of animal migration is a fascinating subject in biology. Migration involves the regular, often seasonal movement of animals from one region to another, typically in search of food, breeding grounds, or better climates. This behavior is observed in a wide variety of species, including birds, mammals, fish, and insects. One of the most well-known examples is the migration of monarch butterflies. These butterflies travel thousands of miles from North America to Central Mexico, to escape the cold winter. This journey involves multiple generations, as no single butterfly makes the round trip. Another remarkable example is the migration of humpback whales. These massive creatures travel from their feeding grounds in polar waters to warmer tropical regions, where they breed and give birth. Birds like the Arctic tern undertake one of the longest migrations, traveling from the Arctic to the Antarctic and back each year. Despite their differences in size, species, and reasons for migrating, they all migrate vast distances with precision. They navigate like seasoned human pilots flying transcontinental routes, only without aircraft, instruments, or GPS. Of course, migration is not without its challenges. Animals must navigate vast distances, often facing predators, adverse weather, and human-made obstacles, like buildings and roads. Protecting habitats and reducing human interference can help maintain the delicate balance that allows migration to occur. Understanding animal migration provides insight into the complex behaviors and survival strategies of various species.
 
@@ -363,6 +374,7 @@ D
 ### Listen to a Talk in a Film Class – Questions 19-22
 
 audio: canon-tk-002-audio.mp3
+image: canon-listening-image-man-white-shirt.png
 
 You're familiar with documentaries, non-fiction films that use things like interviews and news footage to tell a true story. Of course, they're likely to show the filmmaker's perspective. If the filmmaker has an axe to grind, that's the version of the story you'll learn. So, it's important to use caution before being too credulous about what you see in one. Documentaries have become much more popular over the last several years. It seems like every streaming service is showing them, and all the streaming services seem to be creating their own. One from a few years back, called My Octopus Teacher, was recognized for its high production value. My Octopus Teacher had a team of camera operators, editors, plus a compelling story and great music. On the other hand, we have ethnographic films. These are also non-fiction. But unlike documentaries, ethnographic films don't have such elaborate production. They're non-fiction films about people, particular cultures around the world. Forest of Bliss is one. Forest of Bliss is about daily life in a city in India. Now, researchers making ethnographic films might spend years living within a particular cultural group. This way, they learn about the everyday life of its people and integrate into the group. This enables them to make ethnographic films. They're more like research films than movies. They're not likely to have dramatic music or cinematography. Instead, they'll focus on everyday life and show the complexity of life while not trying to tell one particular story.
 
@@ -405,6 +417,7 @@ C
 ### Listen to a Talk in an Architecture Class – Questions 23-26
 
 audio: canon-tk-008-audio.mp3
+image: canon-listening-image-man-red-tshirt.png
 
 Construction materials have changed significantly over the centuries. The desire to employ more sustainable, more environmentally friendly building methods in recent years has led to advances in what we use for construction. For example, there's actually a new building in Amsterdam in the Netherlands whose structure is made with concrete that captures carbon from the atmosphere. And as you know, capturing atmospheric carbon helps mitigate global warming. However, a building technique doesn't need to be newly invented to be environmentally friendly. In fact, an ancient building technique involving the use of adobe bricks is making a comeback. So what's good about it? Well, for starters, adobe bricks are made from simple, natural materials. Clay, sand, water, and sometimes organic fibers. They're shaped and left to dry in the sun, which means we skip the energy-heavy manufacturing process. Pretty efficient, right? Adobe also has an amazing ability to regulate temperature. Its thermal mass absorbs heat during the day and slowly releases it at night. That means less need for air conditioning and more natural comfort. Adobe's insulation really shines in some places in the southwestern United States which experience huge temperature fluctuations and where native populations made adobe from local materials and used it thousands of years ago. Today's builders are rediscovering adobe as it blends tradition with sustainability. Using local materials cuts down on transportation costs and emissions. So, less need for transportation is another thing that makes adobe so eco-friendly.
 
@@ -447,6 +460,7 @@ D
 ### Listen to a Talk in a Music History Class – Questions 27-30
 
 audio: canon-tk-158-audio.mp3
+image: canon-listening-image-man-mint-shirt-glasses.png
 
 Imagine taking a regular piano and transforming its sound by inserting everyday objects like screws, bolts and rubber erasers between the strings. This is what's known as a prepared piano. It was developed by the avant-garde composer John Cage in 1940. Cage was working at a university in Seattle and he needed to write music with percussion to accompany dancers. But the performance space's stage wasn't big enough for percussion instruments like drums, so he made the sounds with just the piano by placing objects between the strings. Now, Cage spent time searching for items that made the kind of sounds he was looking for. It had a feel of improvisation. Cage himself said that looking for items was kind of like walking on the beach and looking for shiny or beautiful seashells that you liked. That is, he didn't know ahead of time what items he wanted to use. He just kept looking around and seeing what suited his needs. Cage ended up composing a collection of music for prepared piano in the mid-1940s. He included specific instructions for how to prepare the piano. For this collection, Cage was inspired by ancient Hindu theory of about eight essential emotions. He wanted his listeners to sense eight essential emotions from Hindu philosophy. The result is a blending of sounds that would be familiar to a Western audience, plus sounds reminiscent of Indonesian gamelan. Gamelan is traditional Indonesian percussion music. This prepared piano music really raised John Cage's profile in the music world.
 
@@ -489,6 +503,7 @@ A
 ### Listen to a Talk in an Archaeology Class – Questions 31-34
 
 audio: canon-tk-016-audio.mp3
+image: canon-listening-image-woman-mint-shirt-glasses.png
 
 Professor: For decades, archaeologists believed that complex societies, and the monumental architecture, the large buildings signifying them, only emerged after agriculture, and that farming was essential for societal development. After all, before agriculture developed, people tended not to settle in a single place, but moved from place to place in search of food. We call such people nomadic hunter-gatherers. They were continuously on the move to hunt and collect food. And for people who aren’t settled, it was more practical to live in small mobile groups, rather than in complex societies. Or so it was believed. But the excavation of the ancient site of Gobekli Tepe threw a wrench in this whole story. Gobekli Tepe, dating back about eleven thousand years, consists of multiple massive pillars arranged in circles, and is considered the world’s oldest known temple. Remarkably, it predates the earliest evidence of agriculture in the area by several thousand years. This suggests that spiritual practices, not agriculture, may have caused early communities to form. Many scholars interpret the site as a ceremonial center, a periodic gathering place for nomadic hunter-gatherers. More recently, archaeologists there did find traces of things like food processing areas, stone tools for grinding grains, as well as actual plant residues. Yet these residues come from local wild grains, not domesticated crops, and the structures may not indicate year-round habitation. So while Gobekli Tepe might have hosted temporary gatherings, the evidence still supports the idea that spiritual practices played a central role in early societal development.
 

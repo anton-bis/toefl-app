@@ -5,6 +5,7 @@
 ### Listen and Choose a Response – Questions 1-12
 
 1. How can I apply for the Study Abroad program?
+image: canon-listening-image-woman-mint-shirt-glasses.png
 audio: canon-cr-005-audio.mp3
 A. You could check the university's website.
 B. Eight a.m. to eight p.m.
@@ -15,6 +16,7 @@ A
 [/ANSWER]
 
 2. How can I improve my rowing skills?
+image: canon-listening-image-woman-green-polo-hands-on-hips.png
 audio: canon-cr-020-audio.mp3
 A. Maybe you should join the student club.
 B. You can find it in the row near the exit.
@@ -25,6 +27,7 @@ A
 [/ANSWER]
 
 3. What time does the Registrar's Office open tomorrow?
+image: canon-listening-image-woman-yellow-top-hands-on-hips.png
 audio: canon-cr-027-audio.mp3
 A. The conference room is booked.
 B. I didn't make it to the office today.
@@ -35,6 +38,7 @@ C
 [/ANSWER]
 
 4. The library has a quiet study area.
+image: canon-listening-image-man-pink-shirt-glasses.png
 audio: canon-cr-024-audio.mp3
 A. The projector is not working.
 B. I will have to check it out.
@@ -45,6 +49,7 @@ B
 [/ANSWER]
 
 5. If you're comfortable with the schedule, we can book the lab for tomorrow.
+image: canon-listening-image-man-purple-polo-glasses.png
 audio: canon-cr-023-audio.mp3
 A. I think her office is on the second floor.
 B. Yes, the lab equipment is brand-new.
@@ -55,6 +60,7 @@ D
 [/ANSWER]
 
 6. Where is the nearest train station?
+image: canon-listening-image-woman-purple-top-arms-crossed.png
 audio: canon-cr-030-audio.mp3
 A. On Platform B.
 B. Yes, the bus is running a little late.
@@ -65,6 +71,7 @@ C
 [/ANSWER]
 
 7. When is the next class in advanced data analysis being offered?
+image: canon-listening-image-man-shirt-and-tie.png
 audio: canon-cr-028-audio.mp3
 A. I think the professor's name is Dr. Chen.
 B. No, I have not registered for any classes yet.
@@ -75,6 +82,7 @@ D
 [/ANSWER]
 
 8. I don't think I'll be able to go hiking today.
+image: canon-listening-image-man-blue-jacket.png
 audio: canon-cr-021-audio.mp3
 A. Yes, the trip was last weekend over fall break.
 B. Make sure you bring enough water.
@@ -85,6 +93,7 @@ C
 [/ANSWER]
 
 9. Who is doing the extra credit assignment?
+image: canon-listening-image-man-white-shirt.png
 audio: canon-cr-031-audio.mp3
 A. The project deadline is soon.
 B. All students are able to.
@@ -95,6 +104,7 @@ B
 [/ANSWER]
 
 10. What should we do about the broken desk chair?
+image: canon-listening-image-man-red-tshirt.png
 audio: canon-cr-026-audio.mp3
 A. The department chair will be by shortly.
 B. Office chairs are usually manufactured with three or four legs.
@@ -105,6 +115,7 @@ D
 [/ANSWER]
 
 11. Where did you buy your laptop?
+image: canon-listening-image-man-mint-shirt-glasses.png
 audio: canon-cr-029-audio.mp3
 A. It was on sale.
 B. My old one stopped working.
@@ -115,6 +126,7 @@ D
 [/ANSWER]
 
 12. How can I access the local archives?
+image: canon-listening-image-woman-mint-shirt-glasses.png
 audio: canon-cr-019-audio.mp3
 A. The archives have many documents.
 B. The ingredients are from local farms.
@@ -127,6 +139,7 @@ D
 ### Listen to a Conversation – Questions 13-14
 
 audio: canon-cn-027-audio.mp3
+image: canon-listening-image-pair-walking-green-shirt.png
 
 How are your morning runs going? Overall great, though it's hard to run on the trails at the local park I've been going to. I feel like I'm always getting stuck behind people or bumping into them. I see. Are you working toward a specific goal? My main goal is just to be healthier. But if I'm making enough progress, I might sign up for the campus 5K race at the end of the semester. Have you done one before? It'll be my first, so that's why I'm still undecided. I have faith in you.
 
@@ -151,6 +164,7 @@ D
 ### Listen to a Conversation – Questions 15-16
 
 audio: canon-cn-032-audio.mp3
+image: canon-listening-image-pair-talking-pink-top.png
 
 I went to the student activities fair yesterday. Oh, how was it? I meant to go, but I was working on a paper for my sociology class. Well, I saw a table for a debate club, and I thought of you. You were on the debate team in high school, weren't you? I was. Maybe you should sign up. I don't know. I'd like something that requires a little less brain power. My classes this semester are going to be really difficult. I think the hiking club is more up my alley.
 
@@ -175,6 +189,7 @@ C
 ### Listen to a Conversation – Questions 17-18
 
 audio: canon-cn-026-audio.mp3
+image: canon-listening-image-pair-talking-maroon-and-grey.png
 
 What do you know about this rock festival that is happening? Not much. Do you know what time it starts? It kicks off at 3 p.m. That's perfect. Oh, I remember hearing that there'll be food trucks. Oh, right. And a dance floor. No way. You can't keep us away. Let's get there early so we can get a good spot.
 
@@ -199,6 +214,7 @@ B
 ### Listen to an Announcement – Questions 19-20
 
 audio: canon-an-020-audio.mp3
+image: canon-listening-image-man-red-tshirt.png
 
 Good morning students. We wanted to remind you about some recent updates to our campus shuttle schedule. Beginning next Monday, the shuttle service will operate on a new extended schedule in the mornings, starting at 7 a.m. It will also add two additional stops to its route, the Campus Art Museum and the Zimmerman Theatre. These changes are in response to student feedback. Please check the updated schedule on the Transportation Office website and plan your travel accordingly. Listen to another announcement.
 
@@ -223,6 +239,7 @@ A
 ### Listen to an Announcement – Questions 21-22
 
 audio: canon-an-019-audio.mp3
+image: canon-listening-image-woman-pink-cardigan-smiling.png
 
 Let me tell you about something exciting, starting next week, all our course readings, assignments, and lecture slides will be available through our new online platform. This should make it easier for you to stay organized and access everything in one place. Please create your account by Friday and take some time to explore the layout and features. There is also a tutorial video on the homepage to help you get started.
 
@@ -247,6 +264,7 @@ B
 ### Listen to an Announcement – Questions 23-24
 
 audio: canon-an-018-audio.mp3
+image: canon-listening-image-man-pink-shirt-glasses.png
 
 Before we begin our film screening, I want to invite you all to the Regional University Debate Championship on Thursday at 7 p.m. in the Student Center Auditorium. We are excited to be hosting this special event for the second year in a row. Come see Nordgren University Debate Team take on the South Melville University Team. Registration is free. Remember to sign up on the Debate Team website soon.
 
@@ -271,6 +289,7 @@ D
 ### Listen to a Talk in an Anthropology Class – Questions 25-28
 
 audio: canon-tk-030-audio.mp3
+image: canon-listening-image-woman-orange-top-black-skirt.png
 
 Previously, we discussed the significance of pottery to ancient cultures, including pottery as an art form and pottery's crucial role in trade. Today, we'll focus on the development of pottery over time. One breakthrough was the invention of the Potter's Wheel, around 3500 BCE in Mesopotamia. Before this, pottery was shaped mostly by hand, which was slow and produced less uniform results. The Potter's Wheel allowed artisans to spin and shape the clay more quickly and evenly, making it possible to create symmetrical vessels with greater precision and speed. Firing technology also advanced. Early pots were fired in open pits which limited temperature control, resulting in uneven or fragile pots. So kilns were developed, enclosed ovens that could reach higher and more consistent temperatures. These allowed for stronger, more durable pottery. Another advance was the updraft kiln, which directed heat upward through the chamber. By adjusting the airflow, Potter's could control how much oxygen reached the fire. This helped them produce pottery with specific colors like red or black, depending on how the clay reacted to the firing atmosphere. Then, in ancient China, Potters developed kilns that could reach very high temperatures. This allowed them to create stoneware, and eventually porcelain. Porcelain is made from a special mix of fine clay and minerals and must be fired at temperatures above 1200 degrees Celsius. The result is a smooth white ceramic that is strong, lightweight, and slightly translucent. Porcelain was a major breakthrough because it was more durable and versatile than earlier pottery.
 
@@ -313,6 +332,7 @@ B
 ### Listen to a Talk on a Physics Podcast – Questions 29-32
 
 audio: canon-tk-029-audio.mp3
+image: canon-listening-image-woman-purple-top-arms-crossed.png
 
 Welcome to Science in Motion, the show where we explore the hidden physics behind everyday experiences. Today, we're investigating why ice skating feels so smooth and fluid. The answer lies in a fascinating physical phenomenon that's happening right beneath your feet. When a skate blade moves across the ice, it's not just slicing through a frozen surface, it's actually causing a tiny bit of it to melt. The pressure from the blade creates a thin layer of water between the skate and the ice. This slippery film is what allows skaters to move so gracefully. It's called the pressure melting point, and it means that ice can melt at temperatures below freezing, simply because of the force being applied. As the skater moves, the blade keeps applying pressure, maintaining this delicate balance between solid and liquid. However, friction between the blade and the ice can also generate heat. Too much heat, and the ice melts more than it should, slowing skaters down, or even causing them to lose control. That's why elite skaters develop techniques to minimize friction. In addition, researchers are studying these dynamics to design skate blades that reduce friction and boost performance. But the story doesn't end at the rink. Similar principles are at play in nature, specifically in glaciers. Pressure and melting help these massive ice sheets move across landscapes. As scientists dig deeper into how these mechanisms work, they're learning how glaciers might respond to climate change, offering clues about our planet's future.
 
@@ -357,6 +377,7 @@ A
 ### Listen and Choose a Response – Questions 1-3
 
 1. The school assembly was very engaging.
+image: canon-listening-image-woman-red-blouse.png
 audio: canon-cr-025-audio.mp3
 A. Assemble the group and we will discuss the work project.
 B. All of the students enjoyed it.
@@ -367,6 +388,7 @@ B
 [/ANSWER]
 
 2. Any idea where the new science library is?
+image: canon-listening-image-man-blazer-and-tie.png
 audio: canon-cr-018-audio.mp3
 A. Actually, it is right in front of us!
 B. We are looking for a more convenient location.
@@ -377,6 +399,7 @@ A
 [/ANSWER]
 
 3. I was sure the professor mentioned an optional assignment.
+image: canon-listening-image-man-green-polo-pockets.png
 audio: canon-cr-022-audio.mp3
 A. I had to read the book several times.
 B. I have emailed him to ask about it.
@@ -389,6 +412,7 @@ B
 ### Listen to a Conversation – Questions 4-5
 
 audio: canon-cn-025-audio.mp3
+image: canon-listening-image-pair-students-standing-grey-top.png
 
 Hey, how was your check-up? Get a load of this, Tom. The doctor said I need to exercise more. Really? You? Didn't you run a marathon last year? Three of them. I have never been in better shape. So why would your doctor say something like that? I think she was distracted and maybe confused me with another patient. But when I called her out on it, she insisted that she was right. Time to find a new doctor. Agreed.
 
@@ -413,6 +437,7 @@ B
 ### Listen to a Conversation – Questions 6-7
 
 audio: canon-cn-024-audio.mp3
+image: canon-listening-image-pair-walking-and-talking.png
 
 My parents are visiting a few days before graduation weekend, and I am thinking about renting bikes for us to explore the city. They are both in good shape, but they are a little older. Do you think they could handle it? It is pretty flat here, so it is easy riding. The thing is, some intersections get pretty busy, so they will need to be careful at the traffic lights. Yeah, like where Main Street meets George Street. Have you looked into rental prices? Yeah, there is a place near the university that offers hourly rentals. They are always very busy. Then you had better get on it.
 
@@ -437,6 +462,7 @@ C
 ### Listen to a Talk on a Science Podcast – Questions 8-11
 
 audio: canon-tk-028-audio.mp3
+image: canon-listening-image-woman-purple-cardigan-scarf.png
 
 If you were to take a walk in the Arctic tundra, you'd be walking over permafrost, a soil layer that has remained frozen for thousands of years. As global temperatures rise, however, the stability of this permafrost is compromised, and this brings something into play that you might not expect. Microbes. Now, you might wonder, why does such tiny organisms even matter? It's because when permafrost thaws, dormant microbes activate and decompose organic material, releasing greenhouse gases like carbon dioxide and methane. Okay, so this actually initiates a feedback loop. The emission of gases accelerates warming, and that warming leads to further thawing of permafrost. This kind of cycle is a relatively recent discovery, and it's more influential than previously assumed. To put it into perspective, permafrost holds about double the carbon present in the entire atmosphere. This means that we have to understand microbial activities if we want to forecast future climate trends. To address this issue, researchers use sophisticated models, analyzing a number of elements, including the specific microbial species in these thawing soils. But what are the implications if these feedback loops persist? Well, it could lead to a significant rise in atmospheric greenhouse gases, intensifying global warming. That's why scientists emphasize the necessity of monitoring permafrost regions and coming up with strategies to mitigate these effects. Climate change isn't just about ice caps melting dramatically. It also involves invisible underground processes that hold the potential to tip the scales. Listen to part of a talk in a psychology class.
 
@@ -479,6 +505,7 @@ B
 ### Listen to a Talk in a Psychology Class – Questions 12-15
 
 audio: canon-tk-081-audio.mp3
+image: canon-listening-image-woman-blonde-cardigan.png
 
 Imagine you're a painter. Now, would your passion for painting be driven purely by internal motivation? In other words, would you paint just for the joy of it? What if you're being paid for your paintings? Intuitively, we might assume that an external reward or financial incentive would amplify your motivation. But that's not the case. Paradoxically, the opposite often occurs, a phenomenon known in psychology as the over-justification effect. Intrinsic motivation decreases when external incentives come into play. Let me describe an experiment from the 1970s. Children who naturally gravitated toward drawing with markers were observed. Some children were promised rewards for their drawings. Then, during free time, the group that expected rewards spent significantly less time drawing compared to other kids, suggesting that extrinsic rewards can lower an individual's interest. The underlying mechanism here is a perceived shift in autonomy. So, take an activity that's initially pursued just for the fun of it. Introduce an external reward, and individuals feel their actions are no longer self-driven but driven by the reward itself. The activity feels more like an obligation than a passion. And you can imagine implications across various fields. Education, business, where encouraging intrinsic motivation is crucial. Students or employees who are rewarded for activities they already enjoy could lose their natural enthusiasm over time. Understanding the over-justification effect can help us when we're creating settings intended to nurture, not suppress, intrinsic motivation.
 

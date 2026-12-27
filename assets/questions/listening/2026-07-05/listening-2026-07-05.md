@@ -5,6 +5,7 @@
 ### Listen to a Talk in a Biology Class – Questions 1-4
 
 audio: canon-tk-034-audio.mp3
+image: canon-listening-image-woman-mint-shirt-glasses.png
 
 Professor: I once saw a video of a lionfish with its intimidating long spikes. Then it suddenly turned into a snake. Well, it turns out I was actually watching a mimic octopus.
 Professor: The mimic octopus lives in relatively shallow ocean water, and it is the first animal known to show dynamic mimicry, which means it can shift quickly between multiple imitations.
@@ -53,6 +54,7 @@ C
 ### Listen to an Announcement – Questions 5-6
 
 audio: canon-an-042-audio.mp3
+image: canon-listening-image-woman-green-polo-hands-on-hips.png
 
 For your upcoming project, please write a detailed report on a topic related to environmental science. It should be about 1500 words long and include at least two scholarly sources. Please follow the university formatting guidelines. If you have any questions, my office hours are on Tuesdays and Thursdays. Just keep in mind, my office hours on the last Thursday of this month will be moved forward a day to Wednesday, because I'll be travelling to a research symposium.
 
@@ -77,6 +79,7 @@ D
 ### Listen to a Conversation – Questions 7-8
 
 audio: canon-cn-076-audio.mp3
+image: canon-listening-image-pair-walking-green-shirt.png
 
 Man: Hi Jane, have you tried that new fitness app everyone's talking about?
 Woman: Yes, I started using it last week. It is great for tracking workouts and meals, so I have a record of everything I do. But I ran into a problem syncing it with my smartwatch.
@@ -106,6 +109,7 @@ C
 ### Listen to a Talk in a Business Class – Questions 9-12
 
 audio: canon-tk-086-audio.mp3
+image: canon-listening-image-woman-yellow-top-hands-on-hips.png
 
 Professor: Today we are discussing the concept of dark stores. That is, retail centers that resemble warehouses and are usually located near city centers. Unlike traditional storefronts, they are not designed for walk-in customers, but function as fulfillment hubs optimized for rapid online delivery.
 Professor: The rise of dark stores has been fueled by the growing demand for online shopping, especially in urban areas where space is limited and rent is high. The main appeal of dark stores lies in their efficiency. By eliminating the traditional storefront, businesses can reduce overhead costs and pass savings on to consumers through lower prices.

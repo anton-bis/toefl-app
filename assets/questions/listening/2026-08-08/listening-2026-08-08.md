@@ -5,6 +5,7 @@
 ### Listen and Choose a Response – Questions 1-12
 
 1. Could you save me a spot in the computer lab today?
+image: canon-listening-image-woman-mint-shirt-glasses.png
 audio: canon-cr-284-audio.mp3
 A. Of course, let's work on it together.
 B. I haven't been to the dining hall yet.
@@ -15,6 +16,7 @@ D
 [/ANSWER]
 
 2. Could you ask the advisor about electives?
+image: canon-listening-image-woman-green-polo-hands-on-hips.png
 audio: canon-cr-283-audio.mp3
 A. Let's reschedule our meeting next week.
 B. I don't advise watching that movie.
@@ -25,6 +27,7 @@ D
 [/ANSWER]
 
 3. The cafe offers cooking classes on weekends.
+image: canon-listening-image-woman-yellow-top-hands-on-hips.png
 audio: canon-cr-292-audio.mp3
 A. There are many restaurants downtown.
 B. Oh, that's interesting.
@@ -35,6 +38,7 @@ B
 [/ANSWER]
 
 4. Did you get a chance to review the group project slides?
+image: canon-listening-image-man-pink-shirt-glasses.png
 audio: canon-cr-285-audio.mp3
 A. Not yet, but I'll check them later.
 B. Actually, we have a good chance of winning.
@@ -45,6 +49,7 @@ A
 [/ANSWER]
 
 5. It seems the professor canceled office hours. Did you know?
+image: canon-listening-image-man-purple-polo-glasses.png
 audio: canon-cr-289-audio.mp3
 A. Yes, the lecture is almost over.
 B. I already canceled it yesterday.
@@ -55,6 +60,7 @@ C
 [/ANSWER]
 
 6. It was absolutely stunning.
+image: canon-listening-image-woman-purple-top-arms-crossed.png
 audio: canon-cr-290-audio.mp3
 A. I enjoy live music.
 B. Yes, the author really wrote a masterpiece.
@@ -65,6 +71,7 @@ B
 [/ANSWER]
 
 7. How can I learn more about the chemistry course?
+image: canon-listening-image-man-shirt-and-tie.png
 audio: canon-cr-075-audio.mp3
 A. They have great chemistry as friends.
 B. The laboratory building is across campus.
@@ -75,6 +82,7 @@ D
 [/ANSWER]
 
 8. Yesterday's lecture explained several complex theories.
+image: canon-listening-image-man-blue-jacket.png
 audio: canon-cr-294-audio.mp3
 A. The university lunch hall is closed.
 B. I found the weather yesterday to be beautiful.
@@ -85,6 +93,7 @@ C
 [/ANSWER]
 
 9. Are you interested in joining the robotics club?
+image: canon-listening-image-man-white-shirt.png
 audio: canon-cr-281-audio.mp3
 A. I'd love to visit there someday.
 B. I'm too busy with extracurricular activities these days.
@@ -95,6 +104,7 @@ B
 [/ANSWER]
 
 10. How did you enjoy the movie?
+image: canon-listening-image-man-red-tshirt.png
 audio: canon-cr-286-audio.mp3
 A. I haven't seen it yet.
 B. I would prefer not to.
@@ -105,6 +115,7 @@ A
 [/ANSWER]
 
 11. What's the best way to train for a marathon?
+image: canon-listening-image-man-mint-shirt-glasses.png
 audio: canon-cr-293-audio.mp3
 A. It's on the third floor.
 B. The train departs every day at 5 P.M.
@@ -115,6 +126,7 @@ C
 [/ANSWER]
 
 12. Let's meet and discuss it after class.
+image: canon-listening-image-woman-mint-shirt-glasses.png
 audio: canon-cr-291-audio.mp3
 A. Sounds like a plan.
 B. The discussion we had yesterday.
@@ -127,6 +139,7 @@ A
 ### Listen to a Conversation – Questions 13-14
 
 audio: canon-cn-103-audio.mp3
+image: canon-listening-image-pair-walking-green-shirt.png
 
 Are you going to the concert this weekend? I want to, but I haven't bought a ticket yet. You should hurry. I heard they're selling out quickly. I know. I'm also trying to decide between general admission and the VIP section. The VIP section offers a better view and some perks like free snacks. That sounds like something I can't pass up.
 
@@ -151,6 +164,7 @@ C
 ### Listen to a Conversation – Questions 15-16
 
 audio: canon-cn-104-audio.mp3
+image: canon-listening-image-pair-talking-pink-top.png
 
 I want to get your opinion on something in the novel we're reading this week for literature class. Oh, you mean to the lighthouse? Yeah. When James, the son, wants to visit a lighthouse the next day, Mr. Ramsay says no due to the forecast. I think he's being practical, don't you? I think he's being insensitive. James is six, and his father shuts down something the boy is excited about. But Mr. Ramsay knows storms are likely. He could still give James some hope. Mr. Ramsay believes that preparing kids for disappointment builds strength.
 
@@ -175,6 +189,7 @@ A
 ### Listen to a Conversation – Questions 17-18
 
 audio: canon-cn-105-audio.mp3
+image: canon-listening-image-pair-talking-maroon-and-grey.png
 
 None of the projects really grabbed my attention Didn't you want something in environmental science? Yeah, but the environmental projects I saw involved lab work. I prefer field research being outdoors interacting with natural habitats What about professor Bennett's project? Sampling pollutants from Silver Willow Marsh and implementing a cleanup strategy Huh, I must have missed her booth. I'd rather do something like that than stare into a microscope all day Think I should send her an email? Definitely
 
@@ -199,6 +214,7 @@ C
 ### Listen to an Announcement – Questions 19-20
 
 audio: canon-an-023-audio.mp3
+image: canon-listening-image-man-red-tshirt.png
 
 Attention students, join us at the composting initiative launch next Monday at 4 p.m. in the dining hall. Composting is the process of turning food scraps and other biodegradable items like fruit peels, coffee grounds, and napkins into soil instead of trash. The event will include a hands-on workshop on how to properly identify compostable items. The workshop will end with a game quiz on composting, and the winners will get free tickets for the Environmental Film Festival on campus next month.
 
@@ -223,6 +239,7 @@ C
 ### Listen to an Announcement – Questions 21-22
 
 audio: canon-an-059-audio.mp3
+image: canon-listening-image-woman-pink-cardigan-smiling.png
 
 Listen to a university radio announcement. Hello students! Our end of semester celebration is next Friday at 6pm in the Student Lounge. It's a great chance to relax before finals week. We'll have food, music and a few games and activities, including trivia and a raffle with small prizes. Faculty from several departments will be there too, so it's a great opportunity to connect with instructors outside of class. We still need a few volunteers to help set up before the event. If interested, please contact the Student Activities Coordinator by Wednesday.
 
@@ -247,6 +264,7 @@ C
 ### Listen to an Announcement – Questions 23-24
 
 audio: canon-an-058-audio.mp3
+image: canon-listening-image-man-pink-shirt-glasses.png
 
 I wanted to make everyone aware that there has been a change to my office hours. Starting next week, I will be available on Wednesdays from 2pm to 4pm, in addition to the existing time on Thursdays. If neither day works for you, please book an appointment through the course website. But be aware I may have limited availability in the next two weeks, as I have set aside time to discuss course registration with students. Thank you for your understanding.
 
@@ -271,6 +289,7 @@ D
 ### Listen to a Talk on a Social Sciences Podcast – Questions 25-28
 
 audio: canon-tk-107-audio.mp3
+image: canon-listening-image-woman-orange-top-black-skirt.png
 
 One of the most fascinating aspects of human culture is gift-giving. While it might seem simple, it's actually a deeply social act shaped by cultural norms. Anthropologists have found that gifts aren't just about exchanging goods, they're about building relationships. In many indigenous communities, gift-giving plays a central role in ceremonies and rituals. For example, in the potlatch tradition among indigenous groups in the Pacific Northwest, gifts like food, blankets, or tools are exchanged during communal gatherings to honor guests, mark life events, and reinforce social bonds. These gifts carry meaning and create mutual obligations, helping maintain harmony and unity within the group. Now interestingly, receiving a gift often comes with an expectation to give back, not immediately, but eventually. Anthropologist Marcel Mose described this as a spirit of reciprocity, and what's important is that it's not just a one-time transaction of, you gave me something, so I'll give you something. This cycle is often repeated in a continuous loop, creating long-term connections and trust. Over time, this rhythm of giving and returning strengthens relationships and community ties. Okay, now in more formal settings like business and diplomacy, gift-giving can signal goodwill, but cultural sensitivity is key. For instance, while a potted plant might seem thoughtful and eco-friendly, in some cultures it could symbolize something negative, making it unsuitable for formal occasions. So knowing what's appropriate really matters.
 
@@ -313,6 +332,7 @@ B
 ### Listen to a Talk in a Business Class – Questions 29-32
 
 audio: canon-tk-108-audio.mp3
+image: canon-listening-image-woman-purple-top-arms-crossed.png
 
 Let's talk about lean manufacturing and its impact on efficiency in production processes. Lean manufacturing is a systematic approach to minimizing waste within a manufacturing system while maximizing productivity. While the methodology has been adopted by many companies worldwide, it was developed by a Japanese car maker in the mid-20th century. But its roots can actually be traced to the supermarket. In the 1950s, Japanese engineers observed that supermarkets in the United States only restocked items as customers purchased them, maintaining just enough inventory to meet demand. This idea of just-in-time inventory management became a core principle of lean manufacturing by identifying and removing excess inventory and eliminating other inefficiencies companies could reduce costs and increase their overall productivity. Another important aspect of lean manufacturing is continuous improvement, often referred to as Kaizen. This involves constantly seeking ways to enhance processes, products and services. Employees at all levels are encouraged to contribute ideas for improvement, fostering a culture of innovation and teamwork. Lean manufacturing also emphasizes the importance of value from the customer's perspective. Companies focus on producing goods that meet customer needs and expectations, ensuring that each step in the production process adds value rather than unnecessary complexity. As you might imagine, implementing lean manufacturing requires a shift in organizational culture. Resistance to change and difficulty in sustaining improvements can get in the way. That said, companies that successfully adopt lean practices experience increased efficiency, reduced costs and higher customer satisfaction.
 
@@ -357,6 +377,7 @@ D
 ### Listen and Choose a Response – Questions 1-3
 
 1. Can you walk me through setting up the experiment?
+image: canon-listening-image-woman-red-blouse.png
 audio: canon-cr-282-audio.mp3
 A. Meet me in the lab at 6:30.
 B. It's about a five-minute walk from campus.
@@ -367,6 +388,7 @@ A
 [/ANSWER]
 
 2. If we finish the reading early, we can relax tonight.
+image: canon-listening-image-man-blazer-and-tie.png
 audio: canon-cr-288-audio.mp3
 A. Our vacation was very relaxing, thank you.
 B. I read about that in an article today.
@@ -377,6 +399,7 @@ C
 [/ANSWER]
 
 3. I wonder what the professor meant in this comment.
+image: canon-listening-image-man-green-polo-pockets.png
 audio: canon-cr-287-audio.mp3
 A. Yes, I think that's what she meant.
 B. Wasn't the professor aware of the schedule change?
@@ -389,6 +412,7 @@ D
 ### Listen to a Conversation – Questions 4-5
 
 audio: canon-cn-102-audio.mp3
+image: canon-listening-image-pair-students-standing-grey-top.png
 
 I didn't know the library hosted board game nights. It doesn't. Friday's event is a playtest, sponsored by Silverton Studios, a board game developer. What's a playtest? It's when designers try out newly developed games to see what works. They tweak the game based on playtest results before marketing it. And university students are good playtest subjects. I think so. We're trained to be critical thinkers. We're likely to notice what's confusing about a game or its rules, and say so. But what's in it for us? Silverton Studios gives each participant a gift card.
 
@@ -413,6 +437,7 @@ C
 ### Listen to a Conversation – Questions 6-7
 
 audio: canon-cn-101-audio.mp3
+image: canon-listening-image-pair-walking-and-talking.png
 
 Do you want to come to the basketball game tonight against Summit Tech? I have an extra ticket. That sounds fun, but I'll be in the library. My roommate needs help studying for tomorrow's sociology exam. Oh, well, you're probably better off in the library anyway. How come? The college has already lost its first three games of the season. Summit Tech is playing at a really high level, and I'm not optimistic about this one. Well, I sure hope you're wrong. Thanks, and I hope your roommate crushes it tomorrow.
 
@@ -437,6 +462,7 @@ B
 ### Listen to a Talk in a Geography Class – Questions 8-11
 
 audio: canon-tk-106-audio.mp3
+image: canon-listening-image-woman-purple-cardigan-scarf.png
 
 One tool that's useful in many fields is a geographic information system, or GIS. GIS is a computer system that can collect and store lots of data about specific locations. GIS software can also analyze and display data. You're probably familiar with GPS, which also uses location data. GPS is used for navigation and positioning, and it relies on hardware like satellites, right? Our phones use it. We use GPS on our phones to get directions to places. On the other hand, GIS is software-based and is used for making decisions. Picture a trucking company delivering furniture. They'd use GPS to track where trucks are and where they're headed. The company might use GIS, though, to analyze the amount of fuel the trucks use on particular routes. They'd analyze traffic patterns, elevation changes, things like that, to make decisions about shipping routes. Geographers can use GIS to study the interactions between humans and the environment. Say some farms start using a new fertilizer. GIS can analyze the location of those farms, including nearby streams. GIS can then analyze rainfall patterns in those locations. By combining and analyzing all these data, GIS helps researchers predict where the fertilizer is likely to wind up polluting a stream. Quite useful. GIS software can also create maps of important buildings and sites in historic districts of cities. Then assess for things like how development nearby would impact the historic district. This aids with conservation and managing these important locations.
 
@@ -479,6 +505,7 @@ A
 ### Listen to a Talk on an Ecology Podcast – Questions 12-15
 
 audio: canon-tk-105-audio.mp3
+image: canon-listening-image-woman-blonde-cardigan.png
 
 The Galapagos Islands, a popular tourist attraction located approximately 1,000 kilometers off mainland Ecuador, have long been home to many interesting species of animals, including giant tortoises. Historically, these reptiles could be found on many different Galapagos islands. But in some of these locations, they've gone extinct, due in part to human activities. To deal with this situation, conservationists employed a strategy called Animal Translocation to move tortoises from one island to another. So why did conservationists do this? The main reason was to promote ecosystem recovery on affected islands. One place tortoises went extinct was on Santa Fe Island. When these reptiles died out, the island was without its main ecosystem engineer. This affected the island in many ways, including causing plant diversity to decline. To help the ecosystem recover, conservationists have released more than 400 tortoises from Espanola Island onto Santa Fe Island. This was done to help restore natural processes like seed dispersal and vegetation control. The goal is to reach about 4,000 individuals to match historical densities. And there are signs that this project is having success. For example, a type of cactus that many animals on the island rely on for food has shown improved reproduction and growth since the tortoises returned. This is no doubt because tortoises eat this cactus's fruit and spread seeds in their nutrient-rich droppings. This finding is encouraging, but we can't declare the project a victory yet.
 

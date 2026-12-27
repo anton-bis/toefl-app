@@ -5,6 +5,7 @@
 ### Listen and Choose a Response – Questions 1-12
 
 1. Would you mind opening the window?
+image: canon-listening-image-man-red-tshirt.png
 audio: canon-cr-370-audio.mp3
 A. Not at all.
 B. I was there yesterday.
@@ -15,6 +16,7 @@ A
 [/ANSWER]
 
 2. Who can help me lead the focus group?
+image: canon-listening-image-man-red-tshirt.png
 audio: canon-cr-368-audio.mp3
 A. Either the first or the second.
 B. The next day.
@@ -25,6 +27,7 @@ C
 [/ANSWER]
 
 3. How do you turn off the alarm?
+image: canon-listening-image-man-maroon-sweater-glasses.png
 audio: canon-cr-363-audio.mp3
 A. It's cold in here.
 B. It's automatic.
@@ -35,6 +38,7 @@ B
 [/ANSWER]
 
 4. Mr brown has agreed to host the webinar again.
+image: canon-listening-image-woman-red-blouse.png
 audio: canon-cr-366-audio.mp3
 A. The deadline was moved to Friday.
 B. Well I guess we know what to expect.
@@ -45,6 +49,7 @@ B
 [/ANSWER]
 
 5. How about joining us for dinner tonight?
+image: canon-listening-image-woman-purple-top-arms-crossed.png
 audio: canon-cr-362-audio.mp3
 A. It's at six thirty p m.
 B. It was a great meal.
@@ -55,6 +60,7 @@ D
 [/ANSWER]
 
 6. We'd love it if you brought your guitar tomorrow.
+image: canon-listening-image-man-white-shirt.png
 audio: canon-cr-367-audio.mp3
 A. I was worried about that too.
 B. I do enjoy listening to the radio.
@@ -65,6 +71,7 @@ D
 [/ANSWER]
 
 7. Isn't the movie theater open today?
+image: canon-listening-image-man-blue-jacket.png
 audio: canon-cr-364-audio.mp3
 A. There are many good actors in that play.
 B. I'm renovating my kitchen.
@@ -75,6 +82,7 @@ C
 [/ANSWER]
 
 8. Would you prefer the printed or digital version?
+image: canon-listening-image-man-shirt-and-tie.png
 audio: canon-cr-371-audio.mp3
 A. Whatever's more convenient.
 B. I believe it was in black and white.
@@ -85,6 +93,7 @@ A
 [/ANSWER]
 
 9. Did you really skip the conference?
+image: canon-listening-image-woman-mint-shirt-glasses.png
 audio: canon-cr-360-audio.mp3
 A. There's nowhere else I have to be next week.
 B. I just had too manythings I needed to do at home.
@@ -95,6 +104,7 @@ B
 [/ANSWER]
 
 10. Isn't the pool open today?
+image: canon-listening-image-man-purple-polo-glasses.png
 audio: canon-cr-365-audio.mp3
 A. It was even farther yesterday.
 B. We have a replacement.
@@ -105,6 +115,7 @@ C
 [/ANSWER]
 
 11. Do you know where Tom parked his car?
+image: canon-listening-image-woman-yellow-top-hands-on-hips.png
 audio: canon-cr-361-audio.mp3
 A. Yes he placed the order.
 B. He usually takes the bus.
@@ -115,6 +126,7 @@ B
 [/ANSWER]
 
 12. Can you email me the report?
+image: canon-listening-image-woman-light-blue-shirt.png
 audio: canon-cr-359-audio.mp3
 A. It was due yesterday.
 B. The Finance team is co writing it.
@@ -127,6 +139,7 @@ C
 ### Listen to a Conversation – Questions 13-14
 
 audio: canon-cn-134-audio.mp3
+image: canon-listening-image-pair-talking-pink-top.png
 
 Woman: I see that the leaves in the backyard still haven't been raked. Weren't you planning to do that?
 Man: I've been working on a lecture for my English class all morning. Maybe tomorrow.
@@ -154,6 +167,7 @@ D
 ### Listen to a Conversation – Questions 15-16
 
 audio: canon-cn-130-audio.mp3
+image: canon-listening-image-pair-walking-green-shirt.png
 
 Man: I need to buy a birthday gift for my sister. She loves reading, but I'm not sure which book to get her.
 Woman: Why don't you get her the latest mystery novel? She's really into that genre.
@@ -182,6 +196,7 @@ C
 ### Listen to a Conversation – Questions 17-18
 
 audio: canon-cn-131-audio.mp3
+image: canon-listening-image-pair-walking-and-talking.png
 
 Man: Did you hear about the new fitness class at the gym? It's an intense cardio class called Cardio Blast.
 Woman: Yes, I did. I'm thinking of joining. Have you tried it yet?
@@ -209,6 +224,7 @@ C
 ### Listen to an Announcement at a university club meeting – Questions 19-20
 
 audio: canon-an-075-audio.mp3
+image: canon-listening-image-man-pink-shirt-glasses.png
 
 Man: welcome everyone! Today we'll be discussing the details for our annual fundraising event. This year we'll be hosting a charity bake sale next Friday in the student center. All proceeds will go to local food banks. We hope you all can participate and make a difference!
 
@@ -233,6 +249,7 @@ D
 ### Listen to an Announcement at a university club meeting – Questions 21-22
 
 audio: canon-an-076-audio.mp3
+image: canon-listening-image-woman-purple-cardigan-scarf.png
 
 Man: welcome everyone, today I'm pleased to announce that our club has arranged a guest speaker for next week's meeting. Dr Rivera will be discussing the impacts of climate change on ocean ecosystems. The lecture will be held in room 105 at five PM on Tuesday. Please mark your calendars
 
@@ -257,6 +274,7 @@ D
 ### Listen to an Announcement at a campus event – Questions 23-24
 
 audio: canon-an-077-audio.mp3
+image: canon-listening-image-woman-green-polo-hands-on-hips.png
 
 Man: good afternoon everyone! We are excited to announce that the university's annual technology expo will be held next Thursday from nine AM to three PM in the convention center. Come and see the latest innovations from our engineering and computer science students
 
@@ -281,6 +299,7 @@ C
 ### Listen to an Announcement at a university event – Questions 25-26
 
 audio: canon-an-074-audio.mp3
+image: canon-listening-image-man-mint-shirt-glasses.png
 
 Man: attention everyone! We are excited to announce that the university's annual book fair will be held next Friday from 10 am to four PM in the student center. There will be author signings, book sales, and workshops. We look forward to seeing you there!
 
@@ -305,6 +324,7 @@ B
 ### Listen to a Talk in a history class – Questions 27-30
 
 audio: canon-tk-182-audio.mp3
+image: canon-listening-image-woman-pink-cardigan-smiling.png
 
 Professor: the magna carta, also known as the great charter, was signed in 1215 by king John of England. It was a pivotal document that limited the power of the monarchy and laid the groundwork for constitutional law. The magna carta introduced several fundamental legal principles, including the idea that the king must govern according to the law and that all free men have the right to a fair trial. One of its most famous clauses states that no person shall be deprived of life, liberty or property without due process of law. This principle has become a cornerstone of legal systems around the world. While the magna carta was initially intended to address the grievances of rebellious barons, its influence has extended far since then. Over the centuries, it has inspired numerous legal documents, including the United States constitution and the universal declaration of human rights. Its legacy continues to be felt in discussions about individual rights and the rule of law. Let's now talk about some of the specifics of this historic document
 
@@ -349,6 +369,7 @@ D
 ### Listen and Choose a Response – Questions 1-3
 
 1. Are you going to the lecture tomorrow?
+image: canon-listening-image-woman-purple-top-arms-crossed.png
 audio: canon-cr-358-audio.mp3
 A. I have a project I need to finish.
 B. Yes two times a week.
@@ -359,6 +380,7 @@ C
 [/ANSWER]
 
 2. Would you rather have your coffee inside or outside?
+image: canon-listening-image-woman-grey-blouse-skirt.png
 audio: canon-cr-372-audio.mp3
 A. It looks a bit windy out there don't you think?
 B. Yes coffee sounds nice.
@@ -369,6 +391,7 @@ A
 [/ANSWER]
 
 3. Who will present the quarterly report?
+image: canon-listening-image-woman-orange-top-black-skirt.png
 audio: canon-cr-369-audio.mp3
 A. Ms Zhou has always done it in the past.
 B. The last quarter ended in March.
@@ -381,6 +404,7 @@ A
 ### Listen to a Conversation – Questions 4-5
 
 audio: canon-cn-132-audio.mp3
+image: canon-listening-image-pair-students-standing-grey-top.png
 
 Man: Hey Susan, are you planning to hit the gym later today?
 Woman: I am, but only after I wrap up the quarterly report. It's taking longer than expected, so I'll probably head over in the evening.
@@ -409,6 +433,7 @@ C
 ### Listen to a Conversation – Questions 6-7
 
 audio: canon-cn-133-audio.mp3
+image: canon-listening-image-pair-talking-maroon-and-grey.png
 
 Woman: So they updated the meeting agenda for tomorrow.
 Man: Yes, I saw the email. Apparently the guest speaker from the product strategy team had to cancel last minute.
@@ -438,6 +463,7 @@ A
 ### Listen to a Talk in a history class – Questions 8-11
 
 audio: canon-tk-184-audio.mp3
+image: canon-listening-image-woman-blonde-cardigan.png
 
 Professor: the silk road is an ancient trade route that connected the east and west. The silk road was not a single path, but a network of trade routes that spanned thousands of miles going through the modern day countries of China and India and further into Europe. It played a crucial role in the development of the civilizations it connected. It facilitated not only trade but also cultural exchange and the spread of ideas. Merchants on the silk road traded a wide variety of goods from silken spices to precious metals and artwork. The route was named after the lucrative trade in silk fabric, which was one of the most sought after commodities from China. However, it's important to note that the exchange was not limited to physical goods. It also included knowledge, technology and religion. For example, Buddhism spread from India to China partly through interactions along the silk road. The cities along the route, such as Samarkand and Baghdad, became prosperous centers of commerce and learning. They were melting pots of different cultures, languages and traditions. Next, we'll explore the impact of the silk road on the economic development of Europe
 
@@ -480,6 +506,7 @@ C
 ### Listen to a Talk in a history class – Questions 12-15
 
 audio: canon-tk-183-audio.mp3
+image: canon-listening-image-man-blazer-and-tie.png
 
 Professor: Petra is an ancient city located in present day Jordan. It was established as early as 312 BC as the capital city of Nabataean kingdom. Nabataean were skilled traders and Petra became a major trading hub because of its strategic location along caravan routes that linked the east and west. Petra architecture is unique because much of it was carved directly into the rose red cliffs of the region. The most famous structure in the city is known as the Treasury, but it is actually a tomb. The city also featured a complex system to manage water, including dams, cisterns and water channels that allowed it to thrive in the arid region. These advanced water engineering structures were crucial for the survival of its inhabitants, given the low amount of moisture that was available naturally. In addition to its architectural and engineering feats, Petra is significant for its cultural exchanges. As atrading center, it facilitated the exchange of goods, ideas and customs between diverse peoples. This blend of cultures is evident in the various architectural styles seen in the city, which include influences from Greek, Roman and indigenous Nabataean designs. Next, we will explore how archaeologists rediscovered Petra in the 19th century.
 

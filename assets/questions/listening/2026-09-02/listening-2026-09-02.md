@@ -5,6 +5,7 @@
 ### Listen and Choose a Response – Questions 1-12
 
 1. Can you give me more information about the seminar?
+image: canon-listening-image-woman-mint-shirt-glasses.png
 audio: canon-cr-306-audio.mp3
 A. Sure, it will be held in the Administration Building.
 B. That movie was great.
@@ -15,6 +16,7 @@ A
 [/ANSWER]
 
 2. Would you prefer a window seat or an aisle seat for our flight to the graduate student conference?
+image: canon-listening-image-woman-green-polo-hands-on-hips.png
 audio: canon-cr-320-audio.mp3
 A. Yes, I would.
 B. I'd like to be able to see outside.
@@ -25,6 +27,7 @@ B
 [/ANSWER]
 
 3. What's your favorite sport to watch?
+image: canon-listening-image-woman-yellow-top-hands-on-hips.png
 audio: canon-cr-316-audio.mp3
 A. I saw that the tournament times were changed.
 B. I like to see any home games at the campus stadium.
@@ -35,6 +38,7 @@ B
 [/ANSWER]
 
 4. What did you think of the university basketball game last Tuesday?
+image: canon-listening-image-man-pink-shirt-glasses.png
 audio: canon-cr-315-audio.mp3
 A. My basketball skills are quite weak.
 B. It was very competitive.
@@ -45,6 +49,7 @@ B
 [/ANSWER]
 
 5. Why did the quad open later than usual?
+image: canon-listening-image-man-purple-polo-glasses.png
 audio: canon-cr-317-audio.mp3
 A. Because of storm damage.
 B. That's one possible solution.
@@ -55,6 +60,7 @@ A
 [/ANSWER]
 
 6. How can I apply for the internship program?
+image: canon-listening-image-woman-purple-top-arms-crossed.png
 audio: canon-cr-309-audio.mp3
 A. Internships are valuable.
 B. The program has been around for many years.
@@ -65,6 +71,7 @@ D
 [/ANSWER]
 
 7. Why did you choose this science course?
+image: canon-listening-image-man-shirt-and-tie.png
 audio: canon-cr-318-audio.mp3
 A. I just submitted the science lab report.
 B. That's a good idea.
@@ -75,6 +82,7 @@ D
 [/ANSWER]
 
 8. Why did you miss the last biology assignment?
+image: canon-listening-image-man-blue-jacket.png
 audio: canon-cr-319-audio.mp3
 A. I forgot about it.
 B. No, it was due last week.
@@ -85,6 +93,7 @@ A
 [/ANSWER]
 
 9. Should we have dinner in the cafeteria?
+image: canon-listening-image-man-white-shirt.png
 audio: canon-cr-311-audio.mp3
 A. Let's decide later.
 B. We'll ask the waiter for a menu.
@@ -95,6 +104,7 @@ A
 [/ANSWER]
 
 10. I saw you at the football stadium.
+image: canon-listening-image-man-red-tshirt.png
 audio: canon-cr-310-audio.mp3
 A. I usually eat dinner at 6 p.M.
 B. It was my first time there.
@@ -105,6 +115,7 @@ B
 [/ANSWER]
 
 11. The Nature Hike starts at 7A. M.
+image: canon-listening-image-man-mint-shirt-glasses.png
 audio: canon-cr-312-audio.mp3
 A. We should leave our dorm early to get there on time.
 B. There is a park near the campus.
@@ -115,6 +126,7 @@ A
 [/ANSWER]
 
 12. The park is hosting a free yoga class today.
+image: canon-listening-image-woman-mint-shirt-glasses.png
 audio: canon-cr-313-audio.mp3
 A. Yes, she was a gracious hostess.
 B. Oh, I wonder if they'll supply the exercise mats.
@@ -127,6 +139,7 @@ B
 ### Listen to a Conversation – Questions 13-14
 
 audio: canon-cn-110-audio.mp3
+image: canon-listening-image-pair-walking-green-shirt.png
 
 Are you having any luck with your apartment search? Not yet, and I really need to find something soon. Well, I might have a lead for you. A friend of mine has been transferred to Ita work. It's just a nine month gig, but he's looking for someone to live in the house and take care of it while he's away. I mentioned your name, and it's yours if you want it. Really? That sounds amazing. There's just one catch, though. The house comes with two dogs. Even better, I love dogs.
 
@@ -151,6 +164,7 @@ D
 ### Listen to a Conversation – Questions 15-16
 
 audio: canon-cn-113-audio.mp3
+image: canon-listening-image-pair-talking-pink-top.png
 
 Have you booked your travel to the literature conference yet? Yes, I bought a plane ticket and leave Thursday morning. You're not leaving until Thursday morning? That's the first day of the conference. I thought it started on Friday. Did it change? No, that's always been the schedule. The first session starts at 9, immediately after the opening breakfast. That I knew. I'm presenting then. I'll have to change my flight. It'll be expensive, but it beats missing my presentation.
 
@@ -175,6 +189,7 @@ A
 ### Listen to a Conversation – Questions 17-18
 
 audio: canon-cn-112-audio.mp3
+image: canon-listening-image-pair-talking-maroon-and-grey.png
 
 My computer keeps freezing whenever I try to open a large file. Have you tried restarting it? Yes, but it didn't help. I'm worried it might be a hardware issue. Maybe it's time for a memory upgrade. That could solve the problem. You might be right. I'll take it to a technician to check. Good idea. I'll help you.
 
@@ -199,6 +214,7 @@ C
 ### Listen to an Announcement – Questions 19-20
 
 audio: canon-an-064-audio.mp3
+image: canon-listening-image-man-red-tshirt.png
 
 Next Monday the help desk will move to the bookstore from its current location in the science center And will now be open on Sundays in addition to weekdays Since we are moving to a larger space on campus. We can now accommodate additional walk-in clients Reservations are no longer necessary Please remember to check your email for a survey after you use our services your comments lead to changes like our Sunday hours
 
@@ -223,6 +239,7 @@ D
 ### Listen to an Announcement – Questions 21-22
 
 audio: canon-an-021-audio.mp3
+image: canon-listening-image-woman-pink-cardigan-smiling.png
 
 I want to remind you all that we will have a paper due every Friday. The paper should be a response to the week's reading and should be at least two pages long. Papers should be uploaded to the class portal on Fridays by 5 p.m. I will grade them and send you feedback by the end of the weekend. Late papers will be marked down by one letter grade each day unless you speak with me ahead of time and receive an extension.
 
@@ -247,6 +264,7 @@ B
 ### Listen to an Announcement – Questions 23-24
 
 audio: canon-an-063-audio.mp3
+image: canon-listening-image-man-pink-shirt-glasses.png
 
 Next week, we'll have a special workshop on how to effectively complete your upcoming research paper. It'll take place next Tuesday at noon in room 204. We'll cover topics such as finding trustworthy sources, organizing your ideas, and properly formatting your paper. Joining me will be investigative journalist Marcus Reed, who once uncovered a major academic fraud scandal. Mr. Reed will share insights on source credibility and how to spot misinformation. This will be a unique opportunity to sharpen your research.
 
@@ -271,6 +289,7 @@ C
 ### Listen to a Talk in a Social Sciences Class – Questions 25-28
 
 audio: canon-tk-131-audio.mp3
+image: canon-listening-image-woman-orange-top-black-skirt.png
 
 Let's talk about how ideas and values are transmitted across national borders Leading to interconnected and interdependent world This process known as cultural globalization has been going on for millennia But it has been accelerated by advancements in communication technology and transportation Certainly one of the most visible aspects of cultural globalization is the spread of popular culture movies music fashion and food from one part of the world Often become popular in other regions American films for instance are watched all over the world and American fast food chains are found in numerous countries as well This diffusion of culture can lead to greater cultural understanding and exchange Bring a sense of global community However, it also raises concerns about the erosion of local cultures and identities The dominance of Western culture in particular can overshadow indigenous traditions and practices Leading to worldwide cultural Homogenization this can result in the loss of cultural diversity as unique customs and languages may fade away There's also the issue of cultural appropriation Cultural appropriation occurs when elements of one culture are taken and used by another often without understanding or respect on the other hand Cultural globalization can empower local cultures by providing platforms for them to reach a global audience Social media for example allows artists and creators from diverse backgrounds to share their work with people worldwide understanding cultural globalization involves recognizing Both its benefits and its drawbacks and finding ways to preserve cultural diversity While embracing global interconnectedness
 
@@ -313,6 +332,7 @@ C
 ### Listen to a Talk on a Marine Biology Podcast – Questions 29-32
 
 audio: canon-tk-132-audio.mp3
+image: canon-listening-image-woman-purple-top-arms-crossed.png
 
 There are many species out there that we wouldn't expect to see flying. Mammals, reptiles, one fascinating creature is the flying squid. Now, squid have fins, arms, tentacles, and gills for breathing. Their main body, the mantle, is basically a tube of muscle that water goes inside of while they swim. When this mantle clamps shut, it pumps the water out, which propels the squid through water quite quickly. It's like a little jetpack. And flying squid are able to propel themselves right up through the ocean's surface and into the air above. Another unexpected flying creature is the flying squirrel, which can simply glide, sometimes quickly and for long distances, between tree branches. However, unlike the flying squirrel, flying squid not only glide, but can actually propel themselves upward. And, well, a flying squid can accelerate as fast as a car, getting up to 100 kilometers per hour in about a second. Then the squid extends its tentacles and arms, and it has membranes between them that spread out and help the squid glide for several seconds, a bit like temporary wings. A squid in flight is likely to be fleeing from an underwater predator or a ship. There are some alternative theories that one is that it's a migration strategy since moving through the air takes less energy and time than moving through water.
 
@@ -357,6 +377,7 @@ D
 ### Listen and Choose a Response – Questions 1-3
 
 1. What did you think of the presentation?
+image: canon-listening-image-woman-red-blouse.png
 audio: canon-cr-314-audio.mp3
 A. It was so well organized and pertinent!
 B. Modern art has always fascinated me.
@@ -367,6 +388,7 @@ A
 [/ANSWER]
 
 2. Could you review these questions?
+image: canon-listening-image-man-blazer-and-tie.png
 audio: canon-cr-307-audio.mp3
 A. Let me take a look at them now.
 B. In ever know what to ask.
@@ -377,6 +399,7 @@ A
 [/ANSWER]
 
 3. Do you know when the library closes?
+image: canon-listening-image-man-green-polo-pockets.png
 audio: canon-cr-308-audio.mp3
 A. I think it's open until midnight.
 B. Yes, the library is very quiet.
@@ -389,6 +412,7 @@ A
 ### Listen to a Conversation – Questions 4-5
 
 audio: canon-cn-111-audio.mp3
+image: canon-listening-image-pair-students-standing-grey-top.png
 
 What did you think of the safety orientation for our chemistry lab? Honestly, there are so many policies and procedures. I can't say I was expecting that. It's a lot of stuff to remember. I know. Like the example the professor gave about how someone mislabeled a bottle and it caused a delay with an experiment. Right, I don't want that to be me. Same. At least our first actual lab isn't scheduled until two weeks from now. Plus, the professor published the entire safety manual on his website. I'll be downloading it tonight and referring to it often.
 
@@ -413,6 +437,7 @@ A
 ### Listen to a Conversation – Questions 6-7
 
 audio: canon-cn-114-audio.mp3
+image: canon-listening-image-pair-walking-and-talking.png
 
 I heard they won't have single-use plastic bottles in vending machines anywhere on campus starting next week. Right. Something about water refill stations at different locations around campus instead. But what if people don't remember to bring their reusable bottles? It'll just become a matter of habit, I guess. Plus, the dining halls will still have free water available all the time. Ah, that's true. I guess I need to get myself a new reusable bottle then. My current one is cracked.
 
@@ -437,6 +462,7 @@ B
 ### Listen to a Talk in a Physics Class – Questions 8-11
 
 audio: canon-tk-133-audio.mp3
+image: canon-listening-image-woman-purple-cardigan-scarf.png
 
 Imagine a time when the only lights available were flickering candles or oil lamps. Now fast forward to today where life is illuminated by the glow of energy shunt LED lights. So what makes these tiny light emitting diodes so revolutionary? Well the first practical visible spectrum LED was developed in 1962. It was a breakthrough that altered the landscape of lighting technology and set us on a path toward reduced energy consumption. LEDs, that's short for light emitting diodes, are a type of solid state lighting. They use a semiconductor to convert electricity directly into light. Unlike traditional incandescent bulbs which waste a lot of energy as heat, LEDs are incredibly efficient. That's their biggest benefit. They use about 75% less energy than incandescent bulbs and last 25 times longer. So that lowers electricity bills and also significantly reduces the carbon footprint. But the impact of LEDs goes beyond energy savings. They've enabled new lighting designs that were previously unimaginable. That's because they're small size which allows LEDs to be integrated into flexible strips, smart bulbs and even clothing. So virtually endless possibilities in architecture, art and everyday consumer products. And they're still developing. With ongoing research we could see such intriguing possibilities as LEDs that can purify the air. Improve your mood through human centric lighting. Or even transmit data in a system known as Li-Fi. A kind of wireless communication using light from LEDs.
 
@@ -479,6 +505,7 @@ D
 ### Listen to a Talk in an Archaeology Class – Questions 12-15
 
 audio: canon-tk-134-audio.mp3
+image: canon-listening-image-woman-blonde-cardigan.png
 
 as Poverty Point located in what today is Louisiana in the United States. Imagine a bustling community of people building something so innovative that it would still intrigue us thousands of years later. Poverty Point is a testament to the advanced engineering skills of pre-Columbian societies in North America. Now, what makes this site so remarkable? The builders created massive earthen mounds. Some arranged in concentric half circles. They made six rows of raised earth stretching across 1.2 kilometers. These mound formations aren't just random. What I find truly fascinating is that they show a level of planning and design that required significant understanding of geometry. Now these structures were made without metal tools, wheels, or the help of animals like horses or ox. Instead, builders used simple tools like baskets in their own hands, moving huge amounts of soil. This was no small feat. The scale of collaboration and community effort required speaks volumes about their society's organization. Moreover, the site's location wasn't chosen randomly. It sits near the Mississippi River. Artifacts found at Poverty Point, like stones and minerals, can be traced back to sources as far as the Appalachian Mountains and the Great Lakes. This demonstrates an impressive range of trade connections. Living so close to the Mississippi River, men's people were not isolated, but were part of a vast network. In essence, Poverty Point defies our assumptions about ancient societies in North America.
 

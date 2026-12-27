@@ -5,6 +5,7 @@
 ### Listen and Choose a Response – Questions 1-8
 
 1. Woman: Is the gym open right now?
+image: canon-listening-image-woman-mint-shirt-glasses.png
 audio: canon-cr-490-audio.mp3
 A. I think so.
 B. He is tired.
@@ -15,6 +16,7 @@ A
 [/ANSWER]
 
 2. Woman: Could you help me review this report?
+image: canon-listening-image-man-maroon-sweater-glasses.png
 audio: canon-cr-486-audio.mp3
 A. It's on the table.
 B. Not right now.
@@ -25,6 +27,7 @@ B
 [/ANSWER]
 
 3. Man: Could you please forward me the email?
+image: canon-listening-image-man-blue-jacket.png
 audio: canon-cr-479-audio.mp3
 A. Yes, in the computer.
 B. I had the same complaint.
@@ -35,6 +38,7 @@ D
 [/ANSWER]
 
 4. Man: It's quite chilly outside, isn't it?
+image: canon-listening-image-woman-orange-top-black-skirt.png
 audio: canon-cr-481-audio.mp3
 A. Last night, I think.
 B. Perhaps soon.
@@ -45,6 +49,7 @@ D
 [/ANSWER]
 
 5. Woman: Did you finalize the proposal?
+image: canon-listening-image-man-blazer-and-tie.png
 audio: canon-cr-487-audio.mp3
 A. Sure, I'm free.
 B. That's a good choice.
@@ -55,6 +60,7 @@ C
 [/ANSWER]
 
 6. Man: Is the meeting at ten a.m.?
+image: canon-listening-image-man-green-polo-pockets.png
 audio: canon-cr-480-audio.mp3
 A. This evening is fine.
 B. Sure, let's talk soon.
@@ -65,6 +71,7 @@ D
 [/ANSWER]
 
 7. Man: Where is the nearest pharmacy?
+image: canon-listening-image-woman-purple-cardigan-scarf.png
 audio: canon-cr-484-audio.mp3
 A. They are open late.
 B. The shipment arrived this morning.
@@ -75,6 +82,7 @@ C
 [/ANSWER]
 
 8. Man: Which room is the meeting in?
+image: canon-listening-image-woman-pink-cardigan-smiling.png
 audio: canon-cr-485-audio.mp3
 A. The same one as last week.
 B. A lot of people can't make it.
@@ -87,6 +95,7 @@ A
 ### Listen to a Conversation – Apartment Search
 
 audio: canon-cn-162-audio.mp3
+image: canon-listening-image-pair-walking-and-talking.png
 
 Woman: My lease is up at the end of the month.
 Man: Have you started looking for a new apartment to rent yet?
@@ -115,6 +124,7 @@ D
 ### Listen to a Conversation – Computer Issue
 
 audio: canon-cn-163-audio.mp3
+image: canon-listening-image-pair-students-standing-grey-top.png
 
 Man: Did you manage to fix the issue with your computer?
 Woman: I did. It turned out to be a software problem.
@@ -144,6 +154,7 @@ B
 ### Listen to an Announcement – Conference Schedule Change
 
 audio: canon-an-094-audio.mp3
+image: canon-listening-image-woman-purple-top-arms-crossed.png
 
 Woman: Please note that we will not be meeting on Friday. I just received a last-minute invitation to present at a conference this weekend, and I'll be flying on Friday. I know that you were going to start your presentations then. Julie and Max, we'll just move you to Monday, and those scheduled for Monday will move to Wednesday, and so on. This will actually give everyone a few extra days to work on your presentations.
 
@@ -168,6 +179,7 @@ D
 ### Listen to a Talk on a Psychology Podcast – Placebo Effect
 
 audio: canon-tk-205-audio.mp3
+image: canon-listening-image-man-red-tshirt.png
 
 Woman: The placebo effect occurs when people experience real health improvements after receiving a treatment with no medical value — like a sugar pill — simply because they believe it's real. Clinical trials use various placebos, including creams, gels, or even fake devices. It's important that these are designed to closely resemble actual treatments. This ensures that participants can't tell whether they're receiving the real treatment or the placebo, which in turn keeps the study fair and the results scientifically reliable.
 The placebo effect highlights the powerful connection between mind and body. It's influenced by factors such as patient expectations, how the treatment is delivered, and the provider's credibility. In fact, a recent study found that when people expect relief, their brains respond as if real medicine has been given. This expectation alone can trigger specific brain activity, activating a pathway that links regions involved in thought, emotion, and movement. When these areas work together, they create a kind of bridge, connecting mind and body — mental belief and physical response.
@@ -214,6 +226,7 @@ B
 ### Listen and Choose a Response – Questions 1-8
 
 1. Woman: How do you turn on the projector?
+image: canon-listening-image-man-pink-shirt-glasses.png
 audio: canon-cr-489-audio.mp3
 A. The images are a little fuzzy.
 B. I think it might be broken.
@@ -224,6 +237,7 @@ B
 [/ANSWER]
 
 2. Woman: Should we meet today or tomorrow?
+image: canon-listening-image-woman-light-blue-shirt.png
 audio: canon-cr-492-audio.mp3
 A. I'm available either day.
 B. I will forward it to the team.
@@ -234,6 +248,7 @@ A
 [/ANSWER]
 
 3. Man: When is the next train to London?
+image: canon-listening-image-woman-yellow-top-hands-on-hips.png
 audio: canon-cr-482-audio.mp3
 A. Later this evening.
 B. Not too far from here.
@@ -244,6 +259,7 @@ A
 [/ANSWER]
 
 4. Woman: Why did you leave early?
+image: canon-listening-image-man-pink-shirt-glasses.png
 audio: canon-cr-493-audio.mp3
 A. I'll add it to the agenda.
 B. I wasn't interested in the second half.
@@ -254,6 +270,7 @@ B
 [/ANSWER]
 
 5. Woman: Do you prefer tea or coffee?
+image: canon-listening-image-woman-grey-blouse-skirt.png
 audio: canon-cr-488-audio.mp3
 A. With milk, please.
 B. On Thursday.
@@ -264,6 +281,7 @@ D
 [/ANSWER]
 
 6. Man: Could you assist with the presentation?
+image: canon-listening-image-woman-blonde-cardigan.png
 audio: canon-cr-478-audio.mp3
 A. Here's your receipt.
 B. At the library.
@@ -274,6 +292,7 @@ D
 [/ANSWER]
 
 7. Man: Where did you leave the keys?
+image: canon-listening-image-woman-purple-top-arms-crossed.png
 audio: canon-cr-483-audio.mp3
 A. At five p.m.
 B. In the drawer.
@@ -284,6 +303,7 @@ B
 [/ANSWER]
 
 8. Woman: It's really noisy in the lobby, isn't it?
+image: canon-listening-image-man-red-tshirt.png
 audio: canon-cr-491-audio.mp3
 A. Yes, I turned mine down.
 B. I haven't been able to work with them yet.
@@ -296,6 +316,7 @@ D
 ### Listen to a Conversation – Dinner Party
 
 audio: canon-cn-164-audio.mp3
+image: canon-listening-image-pair-talking-pink-top.png
 
 Man: What main dish should we prepare for our dinner party this weekend?
 Woman: The steak we ate at your parents' place last week was fabulous. We could do something similar.
@@ -324,6 +345,7 @@ A
 ### Listen to an Announcement – Spring Music Extravaganza
 
 audio: canon-an-095-audio.mp3
+image: canon-listening-image-woman-red-blouse.png
 
 Man: Tickets for this year's spring music extravaganza at Gladstone Auditorium are now available for purchase online and at the student union box office. As always, the event will feature a lineup of your fellow students performing music from various genres, including rock, jazz, and country. This year features a special guest performer, internationally renowned cellist Ben Bernal, who graduated from our university twenty years ago. Tickets are expected to sell out quickly, so make sure to get yours today.
 
@@ -348,6 +370,7 @@ B
 ### Listen to a Talk in an Environmental Science Class – Carbon Footprint
 
 audio: canon-tk-204-audio.mp3
+image: canon-listening-image-man-mint-shirt-glasses.png
 
 Man: Today, we're discussing the concept of the carbon footprint and its implications for environmental sustainability. A carbon footprint measures the total amount of greenhouse gases produced directly and indirectly by human activities, usually expressed in equivalent tons of carbon dioxide. This includes emissions from activities such as driving a car, using electricity, and manufacturing goods.
 The importance of understanding our carbon footprint lies in its impact on global warming and climate change. Greenhouse gases trap heat in the atmosphere, leading to rising global temperatures, melting ice caps, and more extreme weather events. By measuring our carbon footprint, we can identify the main sources of emissions and take steps to reduce them.

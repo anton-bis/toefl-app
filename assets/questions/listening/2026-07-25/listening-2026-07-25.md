@@ -5,6 +5,7 @@
 ### Listen and Choose a Response - Questions 1-6
 
 1. Choose the best response.
+image: canon-listening-image-woman-mint-shirt-glasses.png
 audio: canon-cr-259-audio.mp3
 A. Dance class is a lot of fun.
 B. Just give me a few minutes to rest first.
@@ -15,6 +16,7 @@ C
 [/ANSWER]
 
 2. Choose the best response.
+image: canon-listening-image-woman-green-polo-hands-on-hips.png
 audio: canon-cr-260-audio.mp3
 A. They have great chemistry as friends.
 B. The laboratory building is across campus.
@@ -25,6 +27,7 @@ D
 [/ANSWER]
 
 3. Choose the best response.
+image: canon-listening-image-woman-yellow-top-hands-on-hips.png
 audio: canon-cr-261-audio.mp3
 A. The price has gone down.
 B. Dancing can be great exercise.
@@ -35,6 +38,7 @@ C
 [/ANSWER]
 
 4. Choose the best response.
+image: canon-listening-image-man-pink-shirt-glasses.png
 audio: canon-cr-262-audio.mp3
 A. Our grades will be posted tomorrow.
 B. The dorm supervisor is authorized to sign for it.
@@ -45,6 +49,7 @@ D
 [/ANSWER]
 
 5. Choose the best response.
+image: canon-listening-image-man-purple-polo-glasses.png
 audio: canon-cr-263-audio.mp3
 A. Neither, thank you.
 B. They have left already.
@@ -55,6 +60,7 @@ A
 [/ANSWER]
 
 6. Choose the best response.
+image: canon-listening-image-woman-purple-top-arms-crossed.png
 audio: canon-cr-264-audio.mp3
 A. It opens next Monday.
 B. I received a link to the registration site.
@@ -67,6 +73,7 @@ B
 ### Listen to a Conversation - Questions 7-8
 
 audio: canon-cn-023-audio.mp3
+image: canon-listening-image-pair-walking-green-shirt.png
 
 Man: Hi. I need to return this sweater. I bought it yesterday, but it is too small for me.
 Woman: Sure. Do you have the receipt?
@@ -97,6 +104,7 @@ C
 ### Listen to a Conversation - Questions 9-12
 
 audio: canon-cn-019-audio.mp3
+image: canon-listening-image-pair-talking-pink-top.png
 
 I am really struggling in my biology class. The material just does not make sense to me. I am not sure what to do. My roommate is a biology major, and she has worked at the tutoring center for about a year. Really? That could be useful. I can put you in touch with her. And what about your other classes this semester? I do not have any issues in the other ones. I really like my archaeology class. The professor is actually leading a program in Egypt this summer. If only I had some extra money lying around.
 
@@ -139,6 +147,7 @@ B
 ### Listen to a Conversation - Questions 13-16
 
 audio: canon-cn-022-audio.mp3
+image: canon-listening-image-pair-talking-maroon-and-grey.png
 
 Man: Have you heard about the new business competition? Students have the chance to present business plans to a committee, and the winner will get funding to actually start their business.
 Woman: Oh, cool. Do you have any good ideas?
@@ -186,6 +195,7 @@ A
 ### Listen to an Announcement - Questions 17-18
 
 audio: canon-an-017-audio.mp3
+image: canon-listening-image-man-shirt-and-tie.png
 
 Hi, everyone. Unfortunately, there has been an issue with the university system update last week, and your papers from last week did not get saved in the system. I have been working with the IT department, and they have resolved the issue. But I will need you all to re-upload your last assignments so I can grade them. I apologize for this. I will be keeping a close eye on the portal in case this happens again.
 
@@ -210,6 +220,7 @@ A
 ### Listen to an Announcement - Questions 19-20
 
 audio: canon-an-016-audio.mp3
+image: canon-listening-image-man-blue-jacket.png
 
 Announcer: Students, due to maintenance issues from the storm last weekend, the main library will be closed this weekend for repairs. Our smaller library at the north end of campus will not be affected, and additional librarians will be on-site to assist students. We are also designating the main computer lab as a quiet space this weekend. As always, you can access our collection of online resources through the library website.
 
@@ -234,6 +245,7 @@ B
 ### Listen to an Announcement - Questions 21-24
 
 audio: canon-an-015-audio.mp3
+image: canon-listening-image-man-white-shirt.png
 
 Announcer: Good evening, students. The annual campus film festival is being held next weekend. This event will feature a variety of films from different genres, including documentaries, comedies, and dramas. We will also feature several films by local filmmakers, including one by a fellow student. Screenings take place in the university auditorium from Friday to Sunday, starting at noon each day. There will also be Q-and-A sessions with the filmmakers after selected screenings. We hope you will join us for a weekend of great films and engaging discussions.
 
@@ -276,6 +288,7 @@ C
 ### Listen to a Talk in an Art History Class - Questions 25-28
 
 audio: canon-tk-026-audio.mp3
+image: canon-listening-image-man-red-tshirt.png
 
 Professor: Today we are exploring the luminous world of stained glass. When you think of stained glass, you probably think of windows in churches, but it is found outside of churches as well. In fact, it used to brighten many homes across the United States.
 Professor: In the late nineteenth and early twentieth centuries, stained glass windows became a beloved feature in domestic architecture thanks to the Arts and Crafts movement. The Arts and Crafts movement celebrated craftsmanship and natural beauty, and stained glass fit the bill perfectly.
@@ -321,6 +334,7 @@ D
 ### Listen to a Talk in a Creative Writing Class - Questions 29-32
 
 audio: canon-tk-027-audio.mp3
+image: canon-listening-image-man-mint-shirt-glasses.png
 
 Have you ever stared at a blank page trying to come up with an idea of what to write about? Waiting for inspiration? Storytelling dice are a simple way to break through that creative block. I am talking about dice similar to ones you roll in some common board games to generate random numbers. But instead of numbers, each die is covered with pictorial symbols, like a tree, a key, or a lightning bolt. A typical set could have nine six-sided dice. The magic lies in their unpredictability. You might roll a dragon, a locked door, and a storm. Suddenly, you are weaving a tale of hidden realms and daring escapes. Storytelling dice are not just for writers. They can also serve as icebreakers at social gatherings. Imagine this. The party feels a little stiff, so you pull out the dice and say, everyone roll three. Someone gets a dragon, a ladder, and a smiley face. Another rolls a spaceship, shoes, and a storm cloud. Soon, people are laughing these random images into a wild story. It is silly, spontaneous, and gets everyone talking. But now, let us get back to creative writing and talk about a short story that a previous student wrote last semester. While reading the story, try to guess what three images she rolled that inspired her to write it.
 
@@ -365,6 +379,7 @@ D
 ### Listen and Choose a Response - Questions 1-3
 
 1. Choose the best response.
+image: canon-listening-image-woman-mint-shirt-glasses.png
 audio: canon-cr-265-audio.mp3
 A. We managed to finish the project despite the tight deadline.
 B. This is the city's largest newspaper.
@@ -375,6 +390,7 @@ D
 [/ANSWER]
 
 2. Choose the best response.
+image: canon-listening-image-man-red-tshirt.png
 audio: canon-cr-266-audio.mp3
 A. It's within the hour.
 B. It connects through London.
@@ -385,6 +401,7 @@ B
 [/ANSWER]
 
 3. Choose the best response.
+image: canon-listening-image-woman-pink-cardigan-smiling.png
 audio: canon-cr-267-audio.mp3
 A. Either time is fine with me.
 B. You can bring a friend if you want.
@@ -397,6 +414,7 @@ C
 ### Listen to a Conversation - Questions 4-5
 
 audio: canon-cn-020-audio.mp3
+image: canon-listening-image-pair-students-standing-grey-top.png
 
 Are you still working at the campus bookstore? I am, but honestly, it is frustrating. After I pay my rent and buy groceries, I barely have enough left for anything else. Have you thought about looking for something different? Yeah, I have. But I do not have a car, so it would need to be something on campus or nearby. I should put you in touch with my friend Paul. He works part-time in the admissions office. It is just administrative stuff, filing and data entry, but it pays decently and he likes it.
 
@@ -421,6 +439,7 @@ B
 ### Listen to a Conversation - Questions 6-7
 
 audio: canon-cn-021-audio.mp3
+image: canon-listening-image-pair-walking-and-talking.png
 
 I have been looking for a job on campus, but nothing is working out. That sounds frustrating, but there are so many options. Have you considered the library or the student union? Yes, but they are not hiring. I even tried the tutoring center, but they want prior experience. I cannot count the number of times I have helped my roommate with biology, but I guess that is not official experience. Maybe you could volunteer first to build that experience? In theory, that sounds great, but I need to make money now. I went to the bookstore yesterday and spent way more than I had expected.
 
@@ -445,6 +464,7 @@ B
 ### Listen to a Talk in a Biology Class - Questions 8-11
 
 audio: canon-tk-025-audio.mp3
+image: canon-listening-image-man-pink-shirt-glasses.png
 
 Professor: Frogs are not just their croaks and leaps; they are key players in ecosystems, acting as both predators and prey. But scientists have been sounding the alarm. Frog populations are shrinking fast across the globe.
 Professor: One major reason is chemical pollution. Pesticides and other pollutants often end up in the water where frogs live and breed. These chemicals interfere with their reproductive systems, leading to fewer eggs and developmental issues in tadpoles. Over time, this can cause entire populations to collapse.
@@ -490,6 +510,7 @@ B
 ### Listen to a Talk in an Art History Class - Questions 12-15
 
 audio: canon-tk-024-audio.mp3
+image: canon-listening-image-woman-orange-top-black-skirt.png
 
 If you have ever looked at a Picasso painting and thought, wait, is that a face or a guitar, you have already encountered the magic of Cubism. This revolutionary movement shook up the art scene in the early 20th century. It was not just a new style, it was a complete reimagining of how we see and represent reality. Artists like Pablo Picasso and Georges Brach broke away from the traditional rules of perspective and instead chose to depict objects from multiple angles at once. Imagine seeing every side of a coffee cup, top, bottom, and side, all in a single image. That is the kind of visual remix Cubism brought to the canvas. At first, people did not know what to make of it. Critics called it chaotic, even nonsensical. But over time, Cubism proved to be a game changer, influencing not just painting and sculpture, but also music, literature, and architecture. It encouraged creators to rethink structure, narrative, and form, and to reconsider how we think about representation and abstraction. It also paved the way for other art movements like modernism, which embraced abstraction and conceptual depth in somewhat different ways.
 

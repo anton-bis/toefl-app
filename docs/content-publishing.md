@@ -51,6 +51,19 @@ and Task 6 (Lonesome George, 8→10 blanks). Later reading tasks in that module 
 Do not rewrite the baseline or add an exception just to make the check pass; review the product
 change first, then update the mapping and verifier together.
 
+Listening illustrations use a shared bank pool rather than per-item image fields. The owner's
+`听力/images/_说明.md` defines that contract: consumers choose images from `_manifest.json` and
+keep their own assignment. For the desktop sets, `scripts/question-bank-listening-images.json`
+records the reviewed assignment of all 1,288 listening image locations across 58 sets to the 27
+canonical pool files. Slots are `m<module>.t<task>.task` for task-level illustrations (inherited by
+their questions) and `m<module>.t<task>.q<number>` for individual listen-response questions.
+
+`content:sync-bank` materializes those assignments as `image:` fields pointing at deterministic
+`canon-listening-image-<pool-name>.png` files. The pool image is copied into each set where it is
+used, so publishing includes the actual PNGs instead of relying on an external URL or random
+selection at runtime. Keep the assignment file and canonical pool filenames aligned; do not add
+per-item image fields to the canonical bank to compensate for a missing consumer mapping.
+
 The two-step workflow replaces `assets/questions/**` source text, but keeps existing UI, set ids, and
 study progress. After verification, run the normal lint/test/build checks, commit only the tracked
 Markdown and sync code, then publish through the existing `content:publish` path when the owner asks

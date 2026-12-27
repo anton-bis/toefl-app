@@ -5,6 +5,7 @@
 ### Listen and Choose a Response - Questions 1-12
 
 1. Did you find the lecture interesting?
+image: canon-listening-image-woman-mint-shirt-glasses.png
 audio: canon-cr-224-audio.mp3
 A. That classroom is in the administration building.
 B. No, interest rates have gone up.
@@ -15,6 +16,7 @@ D
 [/ANSWER]
 
 2. I don't know how many people will join us tonight for this group.
+image: canon-listening-image-woman-green-polo-hands-on-hips.png
 audio: canon-cr-226-audio.mp3
 A. The membership dues.
 B. The auditorium on the second floor.
@@ -25,6 +27,7 @@ D
 [/ANSWER]
 
 3. Who will be giving the lecture?
+image: canon-listening-image-woman-yellow-top-hands-on-hips.png
 audio: canon-cr-232-audio.mp3
 A. It's a requirement for the class.
 B. It starts in twenty minutes.
@@ -35,6 +38,7 @@ D
 [/ANSWER]
 
 4. Peter said he would look for supplies.
+image: canon-listening-image-man-pink-shirt-glasses.png
 audio: canon-cr-227-audio.mp3
 A. What size did you buy?
 B. It was a good looking design.
@@ -45,6 +49,7 @@ C
 [/ANSWER]
 
 5. Why is your desk so cluttered?
+image: canon-listening-image-man-purple-polo-glasses.png
 audio: canon-cr-233-audio.mp3
 A. I've been there once.
 B. I've been too busy to organize it.
@@ -55,6 +60,7 @@ B
 [/ANSWER]
 
 6. Maybe the power went out for this whole area.
+image: canon-listening-image-woman-purple-top-arms-crossed.png
 audio: canon-cr-032-audio.mp3
 A. It's a device that runs on solar power.
 B. Yes, they usually go out to eat.
@@ -65,6 +71,7 @@ D
 [/ANSWER]
 
 7. Which bus goes from campus to center?
+image: canon-listening-image-man-shirt-and-tie.png
 audio: canon-cr-230-audio.mp3
 A. He works at a call center.
 B. Here's a bus token.
@@ -75,6 +82,7 @@ C
 [/ANSWER]
 
 8. When is our return flight after the intramural championships?
+image: canon-listening-image-man-blue-jacket.png
 audio: canon-cr-229-audio.mp3
 A. It's within the hour.
 B. It connects through London.
@@ -85,6 +93,7 @@ A
 [/ANSWER]
 
 9. Who will be at the student leadership?
+image: canon-listening-image-man-white-shirt.png
 audio: canon-cr-231-audio.mp3
 A. All student leaders.
 B. Everyone must register online.
@@ -95,6 +104,7 @@ A
 [/ANSWER]
 
 10. Can you turn down the volume?
+image: canon-listening-image-man-red-tshirt.png
 audio: canon-cr-222-audio.mp3
 A. Yes, I think it is.
 B. Avery noisy concert.
@@ -105,6 +115,7 @@ C
 [/ANSWER]
 
 11. Why haven't you finished your math homework?
+image: canon-listening-image-man-mint-shirt-glasses.png
 audio: canon-cr-035-audio.mp3
 A. I need help.
 B. Please clean your desk.
@@ -115,6 +126,7 @@ A
 [/ANSWER]
 
 12. This is our student club registration.
+image: canon-listening-image-woman-mint-shirt-glasses.png
 audio: canon-cr-228-audio.mp3
 A. My order was placed yesterday.
 B. Let's check in the main office.
@@ -127,6 +139,7 @@ B
 ### Listen to a Conversation - Questions 13-14
 
 audio: canon-cn-084-audio.mp3
+image: canon-listening-image-pair-walking-green-shirt.png
 
 I'm planning a trip to Europe next month. Great. Make sure to book your accommodations in advance and check for any travel restrictions. That's helpful. What about transportation within cities? When I visited Los Angeles in the United States last year, I had a lot of trouble getting around. Europe is different. Public transportation in most cities there is plentiful and cheap.
 
@@ -151,6 +164,7 @@ D
 ### Listen to a Conversation - Questions 15-16
 
 audio: canon-cn-086-audio.mp3
+image: canon-listening-image-pair-talking-pink-top.png
 
 Any fun plans for the weekend, Matt? Yeah, my cousin's getting married this weekend, actually. I need a new suit for the wedding, so I'm going to go look today after class. You should check out that new boutique on Elm Street. They have a great selection, and they offer custom tailoring. That sounds perfect. How are the prices? Pretty reasonable, I think. My brother needed a suit for job interviews, and that's where he went.
 
@@ -175,6 +189,7 @@ A
 ### Listen to a Conversation - Questions 17-18
 
 audio: canon-cn-085-audio.mp3
+image: canon-listening-image-pair-talking-maroon-and-grey.png
 
 Have you heard about the concert that the University Orchestra is putting on in the park? I know you're a big fan of classical music. I am, and I'm already going with a group of friends. You should come with us. Thanks. I'd love to. So how much are your tickets? You only have to pay if you sit in the seats up close near the stage. We're all going to bring blankets and just sit on the grass a little farther back. Good idea. I'll bring a blanket, too.
 
@@ -199,6 +214,7 @@ D
 ### Listen to an Announcement - Questions 19-20
 
 audio: canon-an-047-audio.mp3
+image: canon-listening-image-man-red-tshirt.png
 
 Are you someone who loves writing research papers? Do you find yourself often reading something and thinking this could use some work? Become a peer writing mentor. An information session will be held next Tuesday at 7pm in the campus centre. Year after year, graduating students say the writing mentor program was the biggest factor in their academic success. This is a great opportunity to meet new people, make a positive impact and gain valuable experience. See you on Tuesday.
 
@@ -223,6 +239,7 @@ C
 ### Listen to an Announcement - Questions 21-22
 
 audio: canon-an-046-audio.mp3
+image: canon-listening-image-woman-pink-cardigan-smiling.png
 
 Thank you for touring this special collection of paintings we recently acquired from a donor. We're going to begin with late 18th century works in the hallway on your left. We'll then proceed to early 19th century in the next room and finish with the modern art collection on the next floor. But first, I'll pass out a detailed map of the collection which includes some artist information on the back.
 
@@ -247,6 +264,7 @@ D
 ### Listen to an Announcement - Questions 23-24
 
 audio: canon-an-048-audio.mp3
+image: canon-listening-image-man-pink-shirt-glasses.png
 
 Hello, students. Please come to the annual student fair this Friday and Saturday. The event lasts from 10am until 7pm each day. There will be booths showcasing various cultures and international street cuisine plus stage performances of traditional music from around the world. Please present your student ID for free entry. Tickets for non-students are available at the gate for $5. We hope you'll stay all day each day for a fun and educational experience. Contact the event organisers with any questions.
 
@@ -271,6 +289,7 @@ B
 ### Listen to a Talk in a Physics Class - Questions 25-28
 
 audio: canon-tk-093-audio.mp3
+image: canon-listening-image-woman-orange-top-black-skirt.png
 
 We've been talking about the law of inertia. An object moving in a straight line will continue to move in a straight line unless it is acted upon by another force. So what does this mean in the real world? Let's look at something many people do all the time. Riding a bicycle. Think about riding along in a straight line. Once the bike is moving, inertia will keep it going in a straight line. But we don't just ride in straight lines, do we? We turn at corners and steer around things that are in our way. So how do you get the bicycle not to go straight? Easy, right? Don't you just need to turn the front wheel in the direction you want to turn? In fact, if you only turn the front wheel, you're likely to be up on the pavement. The wheel will turn, but because of inertia, your body and the rest of the bike will want to keep moving straight ahead. So how does a cyclist avoid this? The key is to lean in. Weight needs to shift in the direction of the turn so that the force of gravity can work against the force of inertia. Professional cyclists who move at high speeds need to hit a sweet spot. They must lean more to keep their bicycles from sliding out of turns, but not too much. At this point, gravity will bring both rider and bicycle down to the ground.
 
@@ -313,6 +332,7 @@ C
 ### Listen to a Talk in an Art History Class - Questions 29-32
 
 audio: canon-tk-091-audio.mp3
+image: canon-listening-image-woman-purple-top-arms-crossed.png
 
 If you've ever looked at a Picasso painting and thought, wait, is that a face or a guitar? You've already encountered the magic of cubism. This revolutionary movement shook up the art scene in the early 20th century. It wasn't just a new style. It was a complete reimagining of how we see and represent reality. Artists like Pablo Picasso and George Brach broke away from the rules of perspective and instead chose to depict objects from multiple angles at once. Imagine seeing every side of a coffee cup. Top, bottom and side, all in a single image. How this coffee cup is depicted. That's the kind of visual remix cubism brought to the canvas. At first, people didn't know what to make of it. Critics called it chaotic, even nonsensical. But over time, cubism proved to be a game-changing, influencing not just painting and sculpture, but also music, literature and architecture. It encouraged creators to rethink structure, narrative and form and to reconsider how we think about representation and abstraction. And it paved the way for other art movements, like modernism. Modernism also embraced abstraction and conceptual depth, though in somewhat different ways.
 
@@ -357,6 +377,7 @@ C
 ### Listen and Choose a Response - Questions 1-3
 
 1. You borrowed a computer lab, didn't you?
+image: canon-listening-image-woman-red-blouse.png
 audio: canon-cr-234-audio.mp3
 A. No, it's on the other side.
 B. Yes, and it works really well.
@@ -367,6 +388,7 @@ B
 [/ANSWER]
 
 2. Did the campus concert meet your expectations?
+image: canon-listening-image-man-blazer-and-tie.png
 audio: canon-cr-223-audio.mp3
 A. We grabbed dinner before the concert.
 B. I will see my friends there.
@@ -377,6 +399,7 @@ C
 [/ANSWER]
 
 3. How did you hear about the discounts on running shoes at the university bookstore?
+image: canon-listening-image-man-green-polo-pockets.png
 audio: canon-cr-225-audio.mp3
 A. I'm not sure how much the shoes cost.
 B. I've never won a running race in my life.
@@ -389,6 +412,7 @@ C
 ### Listen to a Conversation - Questions 4-5
 
 audio: canon-cn-083-audio.mp3
+image: canon-listening-image-pair-students-standing-grey-top.png
 
 My parents are visiting the city this weekend. I'll show them the new art museum and the botanical gardens. Nice! I'm still trying to decide where to take them for dinner. How about that new seafood restaurant? Their food is really fresh. Whatever the local fishers catch that day. Wow. And the view is spectacular, especially at sunset. Fabulous! My parents love fish and they'd enjoy the scenery. The thing is, it's super popular and gets rather packed with people. You might want to make a reservation.
 
@@ -413,6 +437,7 @@ C
 ### Listen to a Conversation - Questions 6-7
 
 audio: canon-cn-082-audio.mp3
+image: canon-listening-image-pair-walking-and-talking.png
 
 You went on the art history trip to Italy over spring break, right? How was it? It was great! We visited so many amazing churches and art museums. Professor Douglas from the Art History Department led the group. He's great but, well, a few times we heard lectures from Italian professors. It was so cool to hear about art history from a local. I wish there had been more of that. I'm thinking about doing the programme next year. Well, don't wait until the last minute. There's quite a bit involved in the application process.
 
@@ -437,6 +462,7 @@ A
 ### Listen to a Talk in a Psychology Class - Questions 8-11
 
 audio: canon-tk-094-audio.mp3
+image: canon-listening-image-woman-purple-cardigan-scarf.png
 
 Have you ever wondered why certain songs evoke strong emotions or memories? This phenomenon is rooted in the music psychology, which examines how music impacts our feelings, thoughts and behaviours. Research indicates that music can trigger a range of emotional responses through its rhythm, melody and lyrics. For example, upbeat songs often make us feel happy and energetic. On the other hand, slow melancholic tunes can evoke sadness or nostalgia. But why does this happen? One theory suggests music stimulates the brain's reward system. That is, it releases a chemical called dopamine. Dopamine is a neurotransmitter associated with pleasure and motivation. In addition, music is often intertwined with personal experiences. Hearing a song that played during a significant life event can bring back vivid memories and the emotions associated with them. I should point out, though, that individual responses to music can vary greatly. Idiosyncratic factors that play a role in how we perceive and react to different types of music include cultural background, personality and the context in which we hear the song. Now, this effect that music has on emotional well-being is the basis for music therapy, which has been useful in treating a variety of psychological conditions like stress or anxiety. By leveraging music's emotional power, music therapy can help patients reduce stress and improve their overall well-being. More research is needed, but our growing understanding of music psychology points to its even greater benefits for mental health and emotional regulation in the future.
 
@@ -479,6 +505,7 @@ A
 ### Listen to a Talk in a History Class - Questions 12-15
 
 audio: canon-tk-092-audio.mp3
+image: canon-listening-image-woman-blonde-cardigan.png
 
 Before we say any more about textile production, let's talk about the historical indigo trade. Indigo is a natural blue dye coming from the leaves of indigo fara plants. Today you see it most often in blue jeans. Indigo was a staple export for hundreds of years. There was a time when only rice was more valuable. The English began importing it during the early 1600s from India and British colonists started growing it in North America about a century later. Natural indigo nearly vanished from industrial use by the early 20th century after German chemists invented a synthetic indigo. Of course, this was cheaper and more efficient in scale production. And for decades, the natural stuff survived only in niche applications and local traditions. Today, indigo is back as a viable commercial crop in places like Bangladesh and the US. This is partly thanks to the fashion industry's efforts to be more environmentally sustainable and many now see natural indigo as a symbol of ethical consumption. Its value as a commodity also lies in its versatility. It's also used in cosmetics and food coloring. Farmers find it to be low maintenance with high reductions. One hectare can yield thousands of kilograms of leaves. The economic incentive is clear. Minimal input, high output, and growing international interest. That said, the traditional fermentation techniques for extracting the dye are extremely labor intensive, which makes natural indigo expensive. And some producers claiming natural methods still rely on harsh chemicals, which undermines the dye's eco-friendly reputation.
 

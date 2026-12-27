@@ -5,6 +5,7 @@
 ### Listen and Choose a Response – Questions 1-8
 
 1. Woman: How can I access my account?
+image: canon-listening-image-woman-purple-top-arms-crossed.png
 audio: canon-cr-343-audio.mp3
 A. You should try taking the bus.
 B. I usually call Support.
@@ -15,6 +16,7 @@ B
 [/ANSWER]
 
 2. Man: When will you have time to finish the report?
+image: canon-listening-image-woman-purple-cardigan-scarf.png
 audio: canon-cr-338-audio.mp3
 A. No need to cancel it.
 B. No, it's the beginning.
@@ -25,6 +27,7 @@ C
 [/ANSWER]
 
 3. Woman: Why was the history class canceled?
+image: canon-listening-image-man-red-tshirt.png
 audio: canon-cr-346-audio.mp3
 A. The teacher is not feeling well.
 B. I have other classes.
@@ -35,6 +38,7 @@ A
 [/ANSWER]
 
 4. Man: Would you like to try the appetizer special?
+image: canon-listening-image-man-pink-shirt-glasses.png
 audio: canon-cr-340-audio.mp3
 A. I brought a warm coat.
 B. No, that bus already left.
@@ -45,6 +49,7 @@ C
 [/ANSWER]
 
 5. Woman: Have you made progress on the report?
+image: canon-listening-image-woman-grey-blouse-skirt.png
 audio: canon-cr-342-audio.mp3
 A. They ended yesterday.
 B. No, not yet.
@@ -55,6 +60,7 @@ B
 [/ANSWER]
 
 6. Man: When is the deadline for the project?
+image: canon-listening-image-woman-mint-shirt-glasses.png
 audio: canon-cr-337-audio.mp3
 A. Your plans were delayed.
 B. I can't miss my train.
@@ -65,6 +71,7 @@ D
 [/ANSWER]
 
 7. Woman: How do I extend my hotel reservation?
+image: canon-listening-image-woman-green-polo-hands-on-hips.png
 audio: canon-cr-344-audio.mp3
 A. Maybe one more day.
 B. I think that's right.
@@ -75,6 +82,7 @@ C
 [/ANSWER]
 
 8. Man: How can I update my user profile?
+image: canon-listening-image-woman-purple-top-arms-crossed.png
 audio: canon-cr-336-audio.mp3
 A. First, go to Settings.
 B. You can submit it tomorrow.
@@ -87,6 +95,7 @@ A
 ### Listen to a Conversation – Questions 9-10
 
 audio: canon-cn-125-audio.mp3
+image: canon-listening-image-pair-walking-green-shirt.png
 
 Woman: Hey, did you end up making it to Janet's concert last night?
 Man: I was planning to go, but I got completely sidetracked helping my cousin move into her new apartment. It took way longer than expected.
@@ -115,6 +124,7 @@ D
 ### Listen to a Conversation – Questions 11-12
 
 audio: canon-cn-124-audio.mp3
+image: canon-listening-image-pair-walking-and-talking.png
 
 Woman: Are you still planning to go to the exercise class this evening?
 Man: Yes, I am, but I realized my old mat is completely worn out. I'll need to pick up a new one before I go.
@@ -144,6 +154,7 @@ A
 ### Listen to an Announcement at a university event – Questions 13-14
 
 audio: canon-an-071-audio.mp3
+image: canon-listening-image-man-maroon-sweater-glasses.png
 
 Man: Attention everyone! We are thrilled to announce that the university's annual charity auction will be held next Saturday at six PM in the main hall. All proceeds will go to local charities. We hope to see you there and appreciate your support!
 
@@ -168,6 +179,7 @@ B
 ### Listen to an Announcement at a university club meeting – Questions 15-16
 
 audio: canon-an-070-audio.mp3
+image: canon-listening-image-woman-blonde-cardigan.png
 
 Man: Welcome everyone! Just a reminder that our club's annual hiking trip will be this Saturday. We will meet at eight AM at the student center and head out to the trails together. Make sure to bring water, snacks and comfortable shoes.
 
@@ -192,6 +204,7 @@ C
 ### Listen to a Talk in a sociology class – Questions 17-20
 
 audio: canon-tk-176-audio.mp3
+image: canon-listening-image-woman-red-blouse.png
 
 Professor: Cultural relativism is the idea that a person's beliefs and activities should be understood based on that person's own culture, rather than be judged against the criteria of another culture. This concept contrasts with ethnocentrism, which is the practice of evaluating other cultures according to the standards of one's own culture.
 Cultural relativism encourages us to view cultural practices in their own context. For example, while arranged marriages may seem outdated to some, they are a norm in many cultures and often serve important social functions. Practicing cultural relativism allows sociologists and anthropologists to gain a deeper understanding of how cultural practices shape societies.
@@ -238,6 +251,7 @@ A
 ### Listen and Choose a Response – Questions 1-3
 
 1. Woman: Can you help me with this assignment?
+image: canon-listening-image-woman-yellow-top-hands-on-hips.png
 audio: canon-cr-341-audio.mp3
 A. Sure, I can.
 B. Yes, I did.
@@ -248,6 +262,7 @@ A
 [/ANSWER]
 
 2. Man: Who is coming to the meeting?
+image: canon-listening-image-man-blazer-and-tie.png
 audio: canon-cr-339-audio.mp3
 A. Anyone who wishes to.
 B. Ms. Smith changed the meeting room.
@@ -258,6 +273,7 @@ A
 [/ANSWER]
 
 3. Woman: Where is the nearest subway station?
+image: canon-listening-image-woman-light-blue-shirt.png
 audio: canon-cr-345-audio.mp3
 A. It's across from the park.
 B. It opens at five a.m.
@@ -270,6 +286,7 @@ A
 ### Listen to a Conversation – Questions 4-5
 
 audio: canon-cn-122-audio.mp3
+image: canon-listening-image-pair-talking-long-blue-skirt.png
 
 Man: Are you interested in going to the book fair this Saturday?
 Woman: Absolutely! I love discovering new authors. What time does it start?
@@ -298,6 +315,7 @@ B
 ### Listen to a Conversation – Questions 6-7
 
 audio: canon-cn-123-audio.mp3
+image: canon-listening-image-pair-talking-pink-top.png
 
 Woman: Are you going to the craft fair this weekend?
 Man: Yes, I love looking at handmade items and unique crafts.
@@ -326,6 +344,7 @@ B
 ### Listen to a Talk on a science podcast – Questions 8-11
 
 audio: canon-tk-177-audio.mp3
+image: canon-listening-image-woman-orange-top-black-skirt.png
 
 Podcast Host: Today's topic is the intriguing behavior of honeybees and their communication methods within the hive. Honeybees are known for their complex social structure and efficiency in gathering resources. One of the most fascinating aspects of their behavior is the waggle dance. This dance is used by worker bees to convey information about the location of food sources to other members of the hive.
 When a bee discovers a rich source of nectar, it returns to the hive and performs the waggle dance on the vertical surface of the honeycomb. The dance involves a figure eight movement and a waggle phase during which the bee vibrates its body. The duration and angle of the waggle phase relative to the hive's vertical axis communicate the distance and direction of the food source.
@@ -371,6 +390,7 @@ B
 ### Listen to a Talk in a music class – Questions 12-15
 
 audio: canon-tk-178-audio.mp3
+image: canon-listening-image-woman-mint-shirt-glasses.png
 
 Professor: You are probably all familiar with jazz music. Its history begins in the southern United States. It originated in the early 20th century in the city of New Orleans, blending elements of different kinds of music like African rhythms, blues and ragtime.
 One of the key characteristics of jazz is its emphasis on improvisation. Musicians often create spontaneous melodies and harmonies, making each performance unique. This contrasts with classical music, where compositions are typically played as written. Jazz musicians also use syncopation, which involves shifting the normal accents in the rhythm to create an unexpected and exciting sound.

@@ -5,6 +5,7 @@
 ### Listen and Choose a Response – Questions 1-8
 
 1. Man: Does the building have a parking garage?
+image: canon-listening-image-man-white-shirt.png
 audio: canon-cr-495-audio.mp3
 A. No, I haven't received it yet.
 B. Yes, it's just around the corner.
@@ -15,6 +16,7 @@ B
 [/ANSWER]
 
 2. Woman: Didn't you book a trip to Australia?
+image: canon-listening-image-woman-yellow-top-hands-on-hips.png
 audio: canon-cr-502-audio.mp3
 A. No, the airport is on the right.
 B. Yes, I loved that book!
@@ -25,6 +27,7 @@ D
 [/ANSWER]
 
 3. Woman: Who's conducting the safety training?
+image: canon-listening-image-man-blazer-and-tie.png
 audio: canon-cr-506-audio.mp3
 A. Elizabeth would be the person to ask.
 B. We'll be gathering in the main conference room.
@@ -35,6 +38,7 @@ A
 [/ANSWER]
 
 4. Man: Can I purchase this shirt in a different size?
+image: canon-listening-image-man-blue-jacket.png
 audio: canon-cr-494-audio.mp3
 A. Are you looking for the same color?
 B. Yes, we stock a variety of styles of pants.
@@ -45,6 +49,7 @@ A
 [/ANSWER]
 
 5. Man: Why did Sharon relocate to Belfast?
+image: canon-listening-image-man-shirt-and-tie.png
 audio: canon-cr-500-audio.mp3
 A. The suitcases can be stored overhead.
 B. Because I have a doctor's appointment.
@@ -55,6 +60,7 @@ D
 [/ANSWER]
 
 6. Woman: How much do these watches cost?
+image: canon-listening-image-man-green-polo-pockets.png
 audio: canon-cr-504-audio.mp3
 A. Did you watch the game yesterday?
 B. They start at a hundred dollars.
@@ -65,6 +71,7 @@ B
 [/ANSWER]
 
 7. Woman: Where can I buy a charger for my phone?
+image: canon-listening-image-woman-orange-top-black-skirt.png
 audio: canon-cr-505-audio.mp3
 A. Battery recycling is available on Saturdays.
 B. The cost of those phones just went up.
@@ -75,6 +82,7 @@ C
 [/ANSWER]
 
 8. Man: What streaming services do you like to watch shows on?
+image: canon-listening-image-woman-mint-shirt-glasses.png
 audio: canon-cr-499-audio.mp3
 A. I don't have a cleaning service.
 B. I'm too busy to watch anything right now.
@@ -87,6 +95,7 @@ B
 ### Listen to a Conversation – Questions 9-10
 
 audio: canon-cn-166-audio.mp3
+image: canon-listening-image-pair-walking-and-talking.png
 
 Woman: Have you decided which gym to join?
 Man: I'm torn between the NanoFitness Gym near my house and the Downtown Trainers gym near my work.
@@ -114,6 +123,7 @@ D
 ### Listen to a Conversation – Questions 11-12
 
 audio: canon-cn-165-audio.mp3
+image: canon-listening-image-pair-walking-green-shirt.png
 
 Man: Did you manage to fix your computer?
 Woman: No, it's still acting up. I think I need professional help.
@@ -141,6 +151,7 @@ D
 ### Listen to an Announcement on the campus radio station – Questions 13-14
 
 audio: canon-an-097-audio.mp3
+image: canon-listening-image-man-red-tshirt.png
 
 Man: Hello everyone. We are excited to invite you to the annual science fair next Friday at 3 p.m. in the fields of biology, physics, and chemistry. In addition, there will be lectures on scientific topics aimed at a general audience. Don't miss it!
 
@@ -165,6 +176,7 @@ A
 ### Listen to a Talk in an anthropology class – Questions 15-18
 
 audio: canon-tk-207-audio.mp3
+image: canon-listening-image-woman-light-blue-shirt.png
 
 Professor: The potlatch is a ceremonial event among Indigenous peoples of the Pacific Northwest coast of North America. A potlatch involves the host giving away their possessions, including food, blankets, and even money, to guests. This practice serves multiple social functions, like redistributing wealth, reinforcing social bonds, and asserting status. Potlatches are often held to mark significant occasions, like weddings and such, and they involve feasting, dancing, and storytelling. The lavishness of a potlatch can elevate the host's status by demonstrating wealth and generosity. One fascinating aspect of the potlatch is its role in the social and economic structures of the communities that practice it. By redistributing wealth, potlatches ensure that resources circulate within the community, preventing the concentration of wealth in the hands of a few individuals. This practice strengthens community ties and fosters mutual support. For people who don't understand the function of potlatches, they may appear to be a waste of resources. Potlatches were even prohibited by the Canadian government in the late-nineteenth century because of this perceived wastefulness. The ban was lifted in the mid-twentieth century, and today, potlatches continue to be an important cultural practice. Let's now examine how Indigenous communities have revived this practice.
 
@@ -209,6 +221,7 @@ A
 ### Listen and Choose a Response – Questions 1-8
 
 1. Man: Don't you have class right now?
+image: canon-listening-image-man-red-tshirt.png
 audio: canon-cr-497-audio.mp3
 A. My professor is out this week.
 B. The syllabus was just posted.
@@ -219,6 +232,7 @@ A
 [/ANSWER]
 
 2. Woman: Have you met our new neighbor?
+image: canon-listening-image-woman-grey-blouse-skirt.png
 audio: canon-cr-503-audio.mp3
 A. It's a quiet neighborhood.
 B. I haven't yet.
@@ -229,6 +243,7 @@ B
 [/ANSWER]
 
 3. Woman: Why does my computer keep shutting down?
+image: canon-listening-image-man-pink-shirt-glasses.png
 audio: canon-cr-507-audio.mp3
 A. Sure, you can borrow my charging cord.
 B. The door should remain shut and locked.
@@ -239,6 +254,7 @@ D
 [/ANSWER]
 
 4. Man: Why didn't Andy come to the business dinner?
+image: canon-listening-image-woman-green-polo-hands-on-hips.png
 audio: canon-cr-501-audio.mp3
 A. I just met his assistant.
 B. The cafeteria closes at 2 o'clock.
@@ -249,6 +265,7 @@ C
 [/ANSWER]
 
 5. Man: Should we repaint the classrooms in that building?
+image: canon-listening-image-woman-mint-shirt-glasses.png
 audio: canon-cr-498-audio.mp3
 A. They usually study together.
 B. The library is past the cafeteria.
@@ -259,6 +276,7 @@ C
 [/ANSWER]
 
 6. Woman: Would you mind making copies of the syllabus for me?
+image: canon-listening-image-woman-purple-cardigan-scarf.png
 audio: canon-cr-508-audio.mp3
 A. I'll put them on your desk.
 B. Yes, I'll pass along the message.
@@ -269,6 +287,7 @@ A
 [/ANSWER]
 
 7. Woman: You managed to get to the concert, didn't you?
+image: canon-listening-image-woman-pink-cardigan-smiling.png
 audio: canon-cr-509-audio.mp3
 A. I was able to make it to the trade show.
 B. I do not play any instruments.
@@ -279,6 +298,7 @@ D
 [/ANSWER]
 
 8. Man: Does the restaurant use organic vegetables?
+image: canon-listening-image-woman-purple-top-arms-crossed.png
 audio: canon-cr-496-audio.mp3
 A. The menu features two fish entrées.
 B. It depends on the season.
@@ -291,6 +311,7 @@ B
 ### Listen to a Conversation – Questions 9-10
 
 audio: canon-cn-167-audio.mp3
+image: canon-listening-image-pair-students-standing-grey-top.png
 
 Woman: Did you finish setting up the new online store?
 Man: Almost. There's just a few more product descriptions to write.
@@ -319,6 +340,7 @@ D
 ### Listen to an Announcement in a classroom – Questions 11-12
 
 audio: canon-an-096-audio.mp3
+image: canon-listening-image-man-pink-shirt-glasses.png
 
 Man: Attention everyone. Several students have added this class in recent weeks, and as you can see, it is a bit crowded in here. So starting next week, our class will meet in Room 204 instead of Room 105. Room 204 is in the same building, but one floor up in the east wing. Please remember the change and arrive on time.
 
@@ -343,6 +365,7 @@ D
 ### Listen to a Talk in an economics class – Questions 13-16
 
 audio: canon-tk-206-audio.mp3
+image: canon-listening-image-woman-blonde-cardigan.png
 
 Professor: Today, we are going to talk about the concept of the gig economy. The gig economy is a labor market characterized by short-term contracts or freelance work, as opposed to permanent jobs. It has gained significant traction in recent years because of technological advancements and the rise of digital platforms like ride-sharing apps and freelance websites. In a gig economy, workers typically take on multiple short-term jobs or projects, and they often do so through online platforms that connect them directly with clients. This can offer greater flexibility compared to traditional employment, as workers can choose when and where they wanna work. Companies benefit from the gig economy by reducing overhead costs associated with full-time employees, like for office space. This allows them to vary their workforce according to demand, which can be particularly useful during peak seasons or for specific projects. On the other hand, gig workers may face difficulties in securing consistent work and may have to juggle multiple gigs to make a living. Next, we will discuss potential regulatory responses to protect gig workers and after that, the implications of the gig economy on traditional labor markets.
 

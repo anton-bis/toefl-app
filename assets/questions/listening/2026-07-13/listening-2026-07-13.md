@@ -5,6 +5,7 @@
 ### Listen and Choose a Response - Questions 1-12
 
 1. Choose the best response.
+image: canon-listening-image-woman-mint-shirt-glasses.png
 audio: canon-cr-207-audio.mp3
 A. We usually walk at a moderate pace.
 B. Yes, the seats are filling up quickly.
@@ -15,6 +16,7 @@ D
 [/ANSWER]
 
 2. Choose the best response.
+image: canon-listening-image-woman-green-polo-hands-on-hips.png
 audio: canon-cr-208-audio.mp3
 A. The results have been projected.
 B. I need to check the project timeline.
@@ -25,6 +27,7 @@ B
 [/ANSWER]
 
 3. Choose the best response.
+image: canon-listening-image-woman-yellow-top-hands-on-hips.png
 audio: canon-cr-209-audio.mp3
 A. It was so great to be outdoors yesterday.
 B. Does the campus music festival last all weekend?
@@ -35,6 +38,7 @@ C
 [/ANSWER]
 
 4. Choose the best response.
+image: canon-listening-image-man-pink-shirt-glasses.png
 audio: canon-cr-210-audio.mp3
 A. It started last Monday at noon.
 B. The seminar is about environmental science.
@@ -45,6 +49,7 @@ C
 [/ANSWER]
 
 5. Choose the best response.
+image: canon-listening-image-man-purple-polo-glasses.png
 audio: canon-cr-211-audio.mp3
 A. The university lunch hall is closed.
 B. Yes, I found the weather yesterday to be beautiful.
@@ -55,6 +60,7 @@ C
 [/ANSWER]
 
 6. Choose the best response.
+image: canon-listening-image-woman-purple-top-arms-crossed.png
 audio: canon-cr-212-audio.mp3
 A. I would love to study there.
 B. It's a great place to get everything.
@@ -65,6 +71,7 @@ D
 [/ANSWER]
 
 7. Choose the best response.
+image: canon-listening-image-man-shirt-and-tie.png
 audio: canon-cr-213-audio.mp3
 A. I watched a movie last night.
 B. He plays the guitar well.
@@ -75,6 +82,7 @@ C
 [/ANSWER]
 
 8. Choose the best response.
+image: canon-listening-image-man-blue-jacket.png
 audio: canon-cr-214-audio.mp3
 A. Not yet, but I'll check them later.
 B. Actually, we have a good chance of winning.
@@ -85,6 +93,7 @@ A
 [/ANSWER]
 
 9. Choose the best response.
+image: canon-listening-image-man-white-shirt.png
 audio: canon-cr-215-audio.mp3
 A. I'll need to review the agenda.
 B. We meet often.
@@ -95,6 +104,7 @@ A
 [/ANSWER]
 
 10. Choose the best response.
+image: canon-listening-image-man-red-tshirt.png
 audio: canon-cr-216-audio.mp3
 A. We should leave our dorm early to get there on time.
 B. There is a park near the campus.
@@ -105,6 +115,7 @@ A
 [/ANSWER]
 
 11. Choose the best response.
+image: canon-listening-image-man-mint-shirt-glasses.png
 audio: canon-cr-217-audio.mp3
 A. It's on the third floor.
 B. The train departs every day at 5 p.m.
@@ -115,6 +126,7 @@ C
 [/ANSWER]
 
 12. Choose the best response.
+image: canon-listening-image-woman-mint-shirt-glasses.png
 audio: canon-cr-218-audio.mp3
 A. Yes, the arguments were so logical.
 B. I don't know why today's lecture is postponed.
@@ -127,6 +139,7 @@ A
 ### Listen to a Conversation - Questions 13-14
 
 audio: canon-cn-078-audio.mp3
+image: canon-listening-image-pair-walking-green-shirt.png
 
 Woman: I heard that you're auditioning for the university's spring play. Are you excited?
 Man: Yeah, but I'm also nervous. It's my first audition, and I don't want to mess it up.
@@ -156,6 +169,7 @@ A
 ### Listen to a Conversation - Questions 15-16
 
 audio: canon-cn-080-audio.mp3
+image: canon-listening-image-pair-talking-pink-top.png
 
 Woman: I heard you're organizing a charity run next month. How are the preparations going?
 Man: Pretty well, but we're still looking for more volunteers to help out on the day of the event.
@@ -185,6 +199,7 @@ D
 ### Listen to a Conversation - Questions 17-18
 
 audio: canon-cn-081-audio.mp3
+image: canon-listening-image-pair-talking-maroon-and-grey.png
 
 Woman: Have you visited that new health food store near the train station?
 Man: Yeah, I stopped by yesterday after work. I was really impressed.
@@ -215,6 +230,7 @@ C
 ### Listen to an Announcement - Questions 19-20
 
 audio: canon-an-044-audio.mp3
+image: canon-listening-image-man-red-tshirt.png
 
 Speaker: Good evening, students. We want to provide you with information regarding the upcoming Community Service Awards ceremony. The event will take place next Friday at 6 p.m. in the University Auditorium and will recognize students who have spent time giving back to the community. This year, we will introduce two new categories to recognize outstanding environmental service and outstanding service in public education. We encourage all students to attend and support their peers. Community service is an important part of the university experience.
 
@@ -239,6 +255,7 @@ C
 ### Listen to an Announcement - Questions 21-22
 
 audio: canon-an-045-audio.mp3
+image: canon-listening-image-woman-pink-cardigan-smiling.png
 
 Speaker: Hey everyone, we've got some important updates to our lab safety protocols that you need to know about. Starting next week, there will be a mandatory training session for lab users. This is to make sure everyone is up to speed with the new safety measures and can work safely. Only those of you who first trained last semester or before need to attend. The rest of you have already received updated procedures. The training will take place next Thursday at 3 p.m. in lab room 204. If you have any questions or need more details, please drop by my office or send me an email.
 
@@ -263,6 +280,7 @@ A
 ### Listen to an Announcement - Questions 23-24
 
 audio: canon-an-043-audio.mp3
+image: canon-listening-image-man-pink-shirt-glasses.png
 
 Professor: I want to remind you all that we will have a paper due every Friday. The paper should be a response to the week's reading and should be at least two pages long. Papers should be uploaded to the class portal on Fridays by 5 p.m. I will grade them and send you feedback by the end of the weekend. Late papers will be marked down by one letter grade each day unless you speak with me ahead of time and receive an extension.
 
@@ -287,6 +305,7 @@ B
 ### Listen to a Talk in a Physics Class - Questions 25-28
 
 audio: canon-tk-087-audio.mp3
+image: canon-listening-image-woman-orange-top-black-skirt.png
 
 Professor: Imagine a time when the only lights available were flickering candles or oil lamps. Now fast forward to today, when life is illuminated by the glow of energy-efficient LED lights. So what makes these tiny light-emitting diodes so revolutionary? The first practical visible-spectrum LED was developed in 1962. It was a breakthrough that altered the landscape of lighting technology and set us on a path toward reduced energy consumption. LEDs, short for light-emitting diodes, are a type of solid-state lighting. They use a semiconductor to convert electricity directly into light. Unlike traditional incandescent bulbs, which waste a lot of energy as heat, LEDs are incredibly efficient. Their biggest benefit is that they use about seventy-five percent less energy than incandescent bulbs and last twenty-five times longer. That lowers electricity bills and also significantly reduces the carbon footprint. But the impact of LEDs goes beyond energy savings. They have enabled new designs that were previously unimaginable because of their small size, allowing LEDs to be integrated into flexible strips, smart bulbs, and even clothing. They also create possibilities in architecture, art, and everyday consumer products. With ongoing research, we could see LEDs that purify the air, improve mood through human-centric lighting, or even transform communication through Li-Fi, a wireless system that uses light from LEDs.
 
@@ -329,6 +348,7 @@ D
 ### Listen to a Talk in a Psychology Class - Questions 29-32
 
 audio: canon-tk-088-audio.mp3
+image: canon-listening-image-woman-purple-top-arms-crossed.png
 
 Professor: Positive reinforcement is a powerful concept in psychology and behavior training. It means giving a reward after someone performs an action you want them to do again. The basic idea is that when a behavior leads to a positive outcome, it is more likely to be repeated. This principle applies to both humans and animals, but the way it works can differ. Animals need to receive rewards immediately after the desired behavior. For example, if a dog sits and gets a treat right away, it learns that sitting leads to something good. If the reward comes too late, the connection is lost. Humans, however, can understand delayed rewards. They may work hard today because they are aiming for a future goal, like earning a degree, or they may feel motivated by praise even if the reward is not tangible or instant. But rewards must be used carefully. If a parent gives a child candy to stop whining, the child may learn that whining gets rewarded. It is like watering weeds instead of flowers; you are encouraging the wrong behavior. If rewards are given too frequently, they can reduce a person's internal motivation, making the person rely more on external incentives. So while positive reinforcement is effective, it works best when applied thoughtfully and with clear intent.
 
@@ -373,6 +393,7 @@ B
 ### Listen and Choose a Response - Questions 1-3
 
 1. Choose the best response.
+image: canon-listening-image-woman-red-blouse.png
 audio: canon-cr-219-audio.mp3
 A. No problem, I'll get two of each.
 B. No, I haven't shared the news yet.
@@ -383,6 +404,7 @@ A
 [/ANSWER]
 
 2. Choose the best response.
+image: canon-listening-image-man-blazer-and-tie.png
 audio: canon-cr-220-audio.mp3
 A. Sure, I'll go over your lines with you.
 B. Yes, I'll pick up the materials.
@@ -393,6 +415,7 @@ C
 [/ANSWER]
 
 3. Choose the best response.
+image: canon-listening-image-man-green-polo-pockets.png
 audio: canon-cr-221-audio.mp3
 A. I'll have some time right after lunch.
 B. Yes, others were waiting to borrow it.
@@ -405,6 +428,7 @@ A
 ### Listen to a Conversation - Questions 4-5
 
 audio: canon-cn-077-audio.mp3
+image: canon-listening-image-pair-students-standing-grey-top.png
 
 Man: Ann, could you help my friend out? She's visiting from overseas and has a flight at five thirty tomorrow morning. She's worried about getting to the airport on time.
 Woman: Oh, you asked the right person. My husband flies out of that airport to Denver every Monday at dawn. He always takes the light rail there. It is cheap, reliable, and it runs early.
@@ -433,6 +457,7 @@ C
 ### Listen to a Conversation - Questions 6-7
 
 audio: canon-cn-079-audio.mp3
+image: canon-listening-image-pair-walking-and-talking.png
 
 Woman: How was the career fair you went to yesterday?
 Man: It was good. I spoke with representatives from a few different advertising agencies that sounded cool, but it was in the Lawton Room in the Student Union, and they really had us packed in there.
@@ -461,6 +486,7 @@ B
 ### Listen to a Talk in a Marketing Class - Questions 8-11
 
 audio: canon-tk-090-audio.mp3
+image: canon-listening-image-woman-purple-cardigan-scarf.png
 
 Professor: Today, we are diving into the dynamic and often unpredictable world of viral marketing. Viral marketing is a strategy that has redefined how brands connect with audiences in the digital age. It harnesses the power of social networks, relying on individuals to share content that resonates, entertains, or provokes thought. When executed effectively, a viral campaign can generate massive exposure and amplify visibility at a fraction of the cost of traditional advertising. What makes viral marketing striking is its potential for exponential reach. A single post, video, or meme can cascade through online communities, crossing geographic and demographic boundaries in mere hours. But this strategy is far from foolproof. One of the biggest challenges is unpredictability. There is no guaranteed formula for what will go viral; what resonates with one audience may be ignored by another. Content that is edgy or controversial may be more likely to go viral, but it can also spark backlash and damage a company's reputation. Another risk is loss of control. Once content goes viral, it is no longer in the hands of the brand. Memes, remixes, and commentary can distort the original message in ways that conflict with the brand's values or goals. Despite these risks, viral marketing remains an invaluable tool, particularly for startups and emerging brands seeking rapid traction. Next, let's talk about case studies of effective viral marketing campaigns.
 
@@ -503,6 +529,7 @@ A
 ### Listen to a Talk on a Business Podcast - Questions 12-15
 
 audio: canon-tk-089-audio.mp3
+image: canon-listening-image-woman-blonde-cardigan.png
 
 Host: You probably know what entrepreneurs are: people who identify a need in the market and create their own businesses. Today we are going to focus on people who combine that entrepreneurial spirit with social impact. I am talking about social entrepreneurs. These are individuals who seek to solve societal problems through innovative and sustainable business solutions. Unlike traditional entrepreneurs, their primary goal is not simply to make money; they also strive to create positive change in society. One key feature of social entrepreneurship is a focus on addressing gaps in the market that affect underserved communities. This can include anything from providing affordable health care and education to developing environmentally friendly technologies. Social entrepreneurs often work in sectors where social needs are most pressing, such as poverty, health, and the environment. They do this by leveraging business strategies to create scalable and sustainable solutions. As you can imagine, social entrepreneurship can be challenging. Balancing profitability with social goals can be complex and demanding. Measuring the social impact of an initiative is also a difficult undertaking: what exactly should be measured? These ventures often require significant resources and support to get off the ground. Despite these obstacles, social entrepreneurship can lead to innovative solutions that traditional businesses might overlook and foster a more inclusive and equitable society.
 

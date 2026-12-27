@@ -5,6 +5,7 @@
 ### Listen and Choose a Response – Questions 1-8
 
 1. Man: Is the library open now?
+image: canon-listening-image-man-maroon-sweater-glasses.png
 audio: canon-cr-465-audio.mp3
 A. Yes, until nine p.m.
 B. Maybe last week.
@@ -15,6 +16,7 @@ A
 [/ANSWER]
 
 2. Woman: Could you help me organize these files?
+image: canon-listening-image-man-pink-shirt-glasses.png
 audio: canon-cr-471-audio.mp3
 A. Sure, I can.
 B. The calendar is current.
@@ -25,6 +27,7 @@ A
 [/ANSWER]
 
 3. Man: It looks like you didn't finish the slides for the presentation.
+image: canon-listening-image-man-mint-shirt-glasses.png
 audio: canon-cr-466-audio.mp3
 A. Yes, I agree with the manager.
 B. The concert was fantastic.
@@ -35,6 +38,7 @@ C
 [/ANSWER]
 
 4. Woman: It's quite warm, isn't it?
+image: canon-listening-image-man-red-tshirt.png
 audio: canon-cr-474-audio.mp3
 A. I haven't had a chance to check the schedule.
 B. It's not in the budget for this year.
@@ -45,6 +49,7 @@ D
 [/ANSWER]
 
 5. Man: Will you be able to meet the deadline for your research paper?
+image: canon-listening-image-woman-orange-top-black-skirt.png
 audio: canon-cr-469-audio.mp3
 A. Sure, I'll call them tomorrow.
 B. Sorry to hear that.
@@ -55,6 +60,7 @@ C
 [/ANSWER]
 
 6. Woman: When is your job interview?
+image: canon-listening-image-woman-mint-shirt-glasses.png
 audio: canon-cr-476-audio.mp3
 A. It will be in the conference room.
 B. It's been rescheduled to Monday morning.
@@ -65,6 +71,7 @@ B
 [/ANSWER]
 
 7. Man: I'm having trouble resetting my password.
+image: canon-listening-image-woman-light-blue-shirt.png
 audio: canon-cr-463-audio.mp3
 A. Let me find the instructions for you.
 B. I can't attend tonight.
@@ -75,6 +82,7 @@ A
 [/ANSWER]
 
 8. Woman: I can't find the invoice for last month's catering order.
+image: canon-listening-image-woman-red-blouse.png
 audio: canon-cr-473-audio.mp3
 A. Did you check the file folder?
 B. Two copies of the billing statement.
@@ -87,6 +95,7 @@ A
 ### Listen to a Conversation – Car Trouble
 
 audio: canon-cn-159-audio.mp3
+image: canon-listening-image-pair-talking-maroon-and-grey.png
 
 Man: I've been having trouble with my car lately. It makes a weird sound every time I start it.
 Woman: That's annoying. Have you taken it to get checked out?
@@ -116,6 +125,7 @@ D
 ### Listen to a Conversation – Ski Trip
 
 audio: canon-cn-161-audio.mp3
+image: canon-listening-image-pair-students-standing-grey-top.png
 
 Woman: I heard you're planning a trip to Sky-High Ski Resort this winter. Have you booked everything yet?
 Man: Well, I've booked the cabin to stay, but I still need to reserve skis and ski boots.
@@ -146,6 +156,7 @@ B
 ### Listen to an Announcement – Office Hours Change
 
 audio: canon-an-093-audio.mp3
+image: canon-listening-image-man-white-shirt.png
 
 Woman: I want to let everyone know that my office hours will be changing. Starting next week, I will be available on Mondays and Wednesdays from 2 to 4 p.m., instead of the current 1 to 3 p.m. If you have an urgent need to meet with me and these times don't work for you, please email me and I can schedule an appointment. Keep in mind that office hours are a great opportunity to discuss any questions or concerns you have about the course material.
 
@@ -170,6 +181,7 @@ C
 ### Listen to a Talk in a Linguistics Class – Language Acquisition
 
 audio: canon-tk-203-audio.mp3
+image: canon-listening-image-man-shirt-and-tie.png
 
 Man: Let's talk a little about language acquisition, which is the process by which humans learn to understand and use language. There are two main types of language acquisition: first language acquisition and second language acquisition.
 First language acquisition occurs naturally and with relative ease during early childhood, through interaction with family and the surrounding environment. Children are able to pick up their native language quickly due to their innate linguistic capabilities, a concept supported by the linguist Noam Chomsky's theory of Universal Grammar. Universal Grammar suggests that the ability to acquire language is innate to humans and that all human languages share a common underlying structure.
@@ -217,6 +229,7 @@ B
 ### Listen and Choose a Response – Questions 1-8
 
 1. Man: Would you mind closing the window?
+image: canon-listening-image-man-red-tshirt.png
 audio: canon-cr-470-audio.mp3
 A. Sure, I'll call tomorrow.
 B. Check under the table.
@@ -227,6 +240,7 @@ C
 [/ANSWER]
 
 2. Woman: The seminar meets at eight thirty a.m. on Wednesdays.
+image: canon-listening-image-woman-pink-cardigan-smiling.png
 audio: canon-cr-475-audio.mp3
 A. Nearly 90 minutes.
 B. Thank you for reminding me.
@@ -237,6 +251,7 @@ B
 [/ANSWER]
 
 3. Man: Have you created the syllabus for the art history course?
+image: canon-listening-image-woman-purple-cardigan-scarf.png
 audio: canon-cr-462-audio.mp3
 A. Sure, I'll check them.
 B. No, the artwork is being shipped.
@@ -247,6 +262,7 @@ C
 [/ANSWER]
 
 4. Woman: Where can I find the cafeteria?
+image: canon-listening-image-woman-grey-blouse-skirt.png
 audio: canon-cr-477-audio.mp3
 A. On the ground floor.
 B. A bigger lobby.
@@ -257,6 +273,7 @@ A
 [/ANSWER]
 
 5. Man: Who will summarize our team's research findings?
+image: canon-listening-image-man-green-polo-pockets.png
 audio: canon-cr-468-audio.mp3
 A. Jacob already found his.
 B. No more than 1,000 words.
@@ -267,6 +284,7 @@ C
 [/ANSWER]
 
 6. Woman: How do you use this software?
+image: canon-listening-image-woman-purple-top-arms-crossed.png
 audio: canon-cr-472-audio.mp3
 A. Follow the tutorial.
 B. Purchase a computer.
@@ -277,6 +295,7 @@ A
 [/ANSWER]
 
 7. Man: Is the café open now?
+image: canon-listening-image-woman-yellow-top-hands-on-hips.png
 audio: canon-cr-464-audio.mp3
 A. Around back.
 B. Coffee and tea.
@@ -287,6 +306,7 @@ C
 [/ANSWER]
 
 8. Man: Let's schedule an extra study-group meeting.
+image: canon-listening-image-man-purple-polo-glasses.png
 audio: canon-cr-467-audio.mp3
 A. Doesn't the librarian know?
 B. Longer than expected.
@@ -299,6 +319,7 @@ D
 ### Listen to a Conversation – New Gym
 
 audio: canon-cn-160-audio.mp3
+image: canon-listening-image-pair-talking-pink-top.png
 
 Man: I've been eyeing the new gym downtown …
 Woman: Have you checked their facilities?
@@ -329,6 +350,7 @@ C
 ### Listen to an Announcement – Update Contact Information
 
 audio: canon-an-092-audio.mp3
+image: canon-listening-image-man-blazer-and-tie.png
 
 Man: Due to some recent changes in university policy, we need everyone to update their contact information in the student portal. Doing so will ensure that you receive important notifications, including about class cancellations and emergency alerts. Please complete the update by the end of this week. Don't take a chance on missing out on critical information.
 
@@ -353,6 +375,7 @@ A
 ### Listen to a Talk in an Environmental Science Class – Ecological Footprint
 
 audio: canon-tk-202-audio.mp3
+image: canon-listening-image-woman-blonde-cardigan.png
 
 Woman: Today we're discussing the notion of the ecological footprint, something that measures the impact of human activities on the environment, in terms of the amount of natural resources we consume and the waste we generate.
 The ecological footprint is often expressed in terms of number of global hectares. This number represents the total area of biologically productive land or water needed in order to support human activity. It considers various factors, including carbon emissions, food consumption, water usage, and land development.

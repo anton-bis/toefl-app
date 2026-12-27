@@ -18,6 +18,11 @@ export const BASELINE_PATH = path.join(
   'scripts',
   'question-bank-sync-baseline.json'
 );
+export const LISTENING_IMAGE_ASSIGNMENTS_PATH = path.join(
+  ROOT_DIRECTORY,
+  'scripts',
+  'question-bank-listening-images.json'
+);
 export const SECTIONS = Object.freeze(['reading', 'writing', 'speaking', 'listening']);
 
 /**
@@ -109,6 +114,40 @@ function loadMapping(rootDirectory) {
     'mapping must be based on the 2038-item canonical bank index'
   );
   return mapping;
+}
+
+function loadListeningImageAssignments(rootDirectory, bankDirectory) {
+  const assignments = readJson(
+    path.join(rootDirectory, 'scripts', 'question-bank-listening-images.json')
+  );
+  ensure(assignments.schemaVersion === 1, 'unsupported listening image assignment schemaVersion');
+  ensure(
+    assignments.sets && typeof assignments.sets === 'object' && !Array.isArray(assignments.sets),
+    'listening image assignments have no sets'
+  );
+  const manifest = readJson(path.join(bankDirectory, '听力', 'images', '_manifest.json'));
+  ensure(
+    Array.isArray(manifest.files) && manifest.files.length === 27,
+    `expected 27 canonical listening pool images, got ${manifest.files?.length}`
+  );
+  const poolFiles = new Set(manifest.files.map(image => image.file));
+  let count = 0;
+  for (const [set, slots] of Object.entries(assignments.sets)) {
+    ensure(
+      slots && typeof slots === 'object' && !Array.isArray(slots),
+      `${set}: listening image assignments must be an object`
+    );
+    for (const [slot, poolFile] of Object.entries(slots)) {
+      ensure(
+        typeof poolFile === 'string' && poolFiles.has(poolFile),
+        `${set} ${slot}: listening image ${poolFile} is not in the canonical pool`
+      );
+      count += 1;
+    }
+  }
+  ensure(count === assignments.assignmentCount, 'listening image assignment count differs');
+  ensure(count === 1288, `expected 1288 listening image slots, got ${count}`);
+  return assignments.sets;
 }
 
 function createCanonicalLoader(bankDirectory, mapping) {
@@ -319,12 +358,65 @@ function contentLines(value) {
     .filter(Boolean);
 }
 
+export function listeningImageSlotKey(moduleNumber, taskNumber, questionNumber = null) {
+  ensure(
+    Number.isInteger(moduleNumber) &&
+      moduleNumber > 0 &&
+      Number.isInteger(taskNumber) &&
+      taskNumber > 0,
+    'listening image slot needs positive module and task numbers'
+  );
+  if (questionNumber === null) return `m${moduleNumber}.t${taskNumber}.task`;
+  ensure(
+    Number.isInteger(questionNumber) && questionNumber > 0,
+    'invalid listening question number'
+  );
+  return `m${moduleNumber}.t${taskNumber}.q${questionNumber}`;
+}
+
+export function listeningImageAssetName(poolFile) {
+  ensure(
+    typeof poolFile === 'string' &&
+      poolFile === path.basename(poolFile) &&
+      extensionOf(poolFile) === '.png',
+    `invalid listening pool image: ${poolFile}`
+  );
+  return `${localFileName('listening-image', path.basename(poolFile, '.png'))}.png`;
+}
+
+function addListeningImage(document, mediaMap, poolFile) {
+  listeningImageAssetName(poolFile);
+  const sourcePath = path.join(document.bankDirectory, '听力', 'images', poolFile);
+  return addMedia(
+    document,
+    mediaMap,
+    document.rootDirectory,
+    sourcePath,
+    'listening-image',
+    path.basename(poolFile, '.png')
+  );
+}
+
 function renderListening(document, mappingSection, loadCanonical, mediaMap) {
   assertSameKeys(
     expectedListeningKeys(document.oldDoc),
     mappingSection,
     `${document.set} listening`
   );
+  const imageAssignments = document.listeningImageAssignments;
+  ensure(
+    imageAssignments && typeof imageAssignments === 'object',
+    `${document.set} listening: recovered image assignments are missing`
+  );
+  const assignedSlots = new Set();
+  const imageFor = (moduleNumber, taskNumber, questionNumber = null) => {
+    const slot = listeningImageSlotKey(moduleNumber, taskNumber, questionNumber);
+    ensure(!assignedSlots.has(slot), `${document.set} listening ${slot}: duplicate image slot`);
+    const poolFile = imageAssignments[slot];
+    ensure(typeof poolFile === 'string', `${document.set} listening ${slot}: image is unassigned`);
+    assignedSlots.add(slot);
+    return addListeningImage(document, mediaMap, poolFile);
+  };
   const modules = [];
   for (const module of document.oldDoc.modules) {
     const tasks = [];
@@ -357,7 +449,9 @@ function renderListening(document, mappingSection, loadCanonical, mediaMap) {
             canonical.id,
             'audio'
           );
+          const image = imageFor(module.number, task.number, legacyQuestion.number);
           lines.push(`${legacyQuestion.number}. ${contentQuestion.prompt}`);
+          lines.push(`image: ${image}`);
           lines.push(`audio: ${audio}`);
           lines.push(...contentQuestion.options.map(option => `${option.label}. ${option.text}`));
           lines.push('[ANSWER]', contentQuestion.answer, '[/ANSWER]', '');
@@ -384,7 +478,8 @@ function renderListening(document, mappingSection, loadCanonical, mediaMap) {
           canonical.id,
           'audio'
         );
-        lines.push(`audio: ${audio}`, '');
+        const image = imageFor(module.number, task.number);
+        lines.push(`audio: ${audio}`, `image: ${image}`, '');
         const transcript = contentLines(canonical.content.transcript);
         ensure(transcript.length > 0, `${canonical.id}: listening transcript is empty`);
         lines.push(...transcript, '');
@@ -399,6 +494,10 @@ function renderListening(document, mappingSection, loadCanonical, mediaMap) {
     }
     modules.push([`## Module ${module.number}`, '', tasks.join('\n\n')].join('\n'));
   }
+  ensure(
+    assignedSlots.size === Object.keys(imageAssignments).length,
+    `${document.set} listening: recovered image assignments contain unused slots`
+  );
   return [`# listening-${document.set}`, '', modules.join('\n\n'), ''].join('\n');
 }
 
@@ -665,6 +764,7 @@ export function buildSyncPlan({
     Object.keys(mapping.sets).length === 58,
     `mapping must contain 58 sets, got ${Object.keys(mapping.sets).length}`
   );
+  const listeningImages = loadListeningImageAssignments(rootDir, bankDir);
   const canonicalLoader = createCanonicalLoader(bankDir, mapping);
   const documents = [];
   for (const [set, mappedSections] of Object.entries(mapping.sets)) {
@@ -692,6 +792,9 @@ export function buildSyncPlan({
         oldDoc,
         originalMarkdown
       };
+      if (section === 'listening') {
+        document.listeningImageAssignments = listeningImages[set];
+      }
       const mediaMap = new Map();
       let newMarkdown;
       if (section === 'reading') {
@@ -1005,6 +1108,7 @@ function verifyListeningContent(document, mappingSection, loadCanonical) {
         `${document.set} listening ${key}: mapping length differs from ${task.questions.length} questions`
       );
       if (task.type === 'listen-response') {
+        ensure(task.image == null, `${document.set} listening ${key}: unexpected task-level image`);
         for (const [index, question] of task.questions.entries()) {
           const canonical = loadCanonical(canonicalIds[index]);
           const context = `${document.set} listening ${key} question ${index + 1} (${canonical.id})`;
@@ -1048,9 +1152,14 @@ function verifyListeningContent(document, mappingSection, loadCanonical) {
             question.media?.file === expectedMedia,
             `${context}: media.file ${question.media?.file} should be ${expectedMedia}`
           );
+          const expectedImage = listeningImageAssetName(
+            document.listeningImageAssignments[
+              listeningImageSlotKey(module.number, task.number, question.number)
+            ]
+          );
           ensure(
-            !question.image,
-            `${context}: regenerated listen-response should not retain old images`
+            question.image === expectedImage,
+            `${context}: question image ${question.image} should be ${expectedImage}`
           );
         }
       } else {
@@ -1070,7 +1179,13 @@ function verifyListeningContent(document, mappingSection, loadCanonical) {
             normalizeContentText(canonical.content.transcript),
           `${context}: task transcript differs`
         );
-        ensure(!task.image, `${context}: regenerated listening task should not retain old images`);
+        const expectedImage = listeningImageAssetName(
+          document.listeningImageAssignments[listeningImageSlotKey(module.number, task.number)]
+        );
+        ensure(
+          task.image === expectedImage,
+          `${context}: task image ${task.image} should be ${expectedImage}`
+        );
         ensure(
           task.subtitle == null,
           `${context}: regenerated listening task unexpectedly has a subtitle`
@@ -1101,8 +1216,8 @@ function verifyListeningContent(document, mappingSection, loadCanonical) {
             `${context} question ${index + 1}: media.file ${question.media?.file} should be ${expectedMedia}`
           );
           ensure(
-            !question.image,
-            `${context} question ${index + 1}: regenerated question should not retain old images`
+            question.image === expectedImage,
+            `${context} question ${index + 1}: question image ${question.image} should inherit ${expectedImage}`
           );
         }
       }

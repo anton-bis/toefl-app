@@ -5,6 +5,7 @@
 ### Listen and Choose a Response – Questions 1-8
 
 1. Man: Who can fix the printer?
+image: canon-listening-image-woman-yellow-top-hands-on-hips.png
 audio: canon-cr-451-audio.mp3
 A. Mike can.
 B. Sarah said so.
@@ -15,6 +16,7 @@ A
 [/ANSWER]
 
 2. Woman: Please update the expense report.
+image: canon-listening-image-woman-purple-cardigan-scarf.png
 audio: canon-cr-457-audio.mp3
 A. I hope so.
 B. Yesterday, I think.
@@ -25,6 +27,7 @@ D
 [/ANSWER]
 
 3. Man: Would you mind turning down the music?
+image: canon-listening-image-man-purple-polo-glasses.png
 audio: canon-cr-452-audio.mp3
 A. Sure, I'll do it.
 B. I just found mine.
@@ -35,6 +38,7 @@ A
 [/ANSWER]
 
 4. Woman: It's quite hot, isn't it?
+image: canon-listening-image-woman-mint-shirt-glasses.png
 audio: canon-cr-456-audio.mp3
 A. Over the weekend, I think.
 B. It should cool down tomorrow.
@@ -45,6 +49,7 @@ B
 [/ANSWER]
 
 5. Woman: Why did you leave early?
+image: canon-listening-image-man-pink-shirt-glasses.png
 audio: canon-cr-460-audio.mp3
 A. I think that it could be nice.
 B. Yes, the trees are beautiful.
@@ -55,6 +60,7 @@ C
 [/ANSWER]
 
 6. Man: When is the next train to Paris?
+image: canon-listening-image-man-maroon-sweater-glasses.png
 audio: canon-cr-450-audio.mp3
 A. At the main station downtown.
 B. Probably with breakfast.
@@ -65,6 +71,7 @@ C
 [/ANSWER]
 
 7. Man: Would you prefer to fly to the conference or take the train?
+image: canon-listening-image-woman-orange-top-black-skirt.png
 audio: canon-cr-453-audio.mp3
 A. Both locations have closed.
 B. The new one should be better.
@@ -75,6 +82,7 @@ C
 [/ANSWER]
 
 8. Man: Are you planning to attend the dance performance?
+image: canon-listening-image-man-shirt-and-tie.png
 audio: canon-cr-446-audio.mp3
 A. They had two rehearsals.
 B. Maybe once in a while.
@@ -87,6 +95,7 @@ C
 ### Listen to a Conversation – Company Picnic
 
 audio: canon-cn-157-audio.mp3
+image: canon-listening-image-pair-students-standing-grey-top.png
 
 Man: I just got an email saying that the company picnic at Emerald Park has been rescheduled.
 Woman: Oh, really? How come?
@@ -116,6 +125,7 @@ B
 ### Listen to a Conversation – Choosing a Laptop
 
 audio: canon-cn-156-audio.mp3
+image: canon-listening-image-pair-talking-maroon-and-grey.png
 
 Man: I'm having trouble deciding which laptop to buy. There are so many options out there.
 Woman: Have you narrowed it down at all?
@@ -144,6 +154,7 @@ A
 ### Listen to an Announcement – Research Paper
 
 audio: canon-an-091-audio.mp3
+image: canon-listening-image-woman-purple-top-arms-crossed.png
 
 Man: Before we get started, don't forget that the first draft of your research paper is due on Monday. This draft should include your thesis statement, main arguments, and a preliminary list of sources. It's only a draft, so it's okay if it's not perfect. The goal is to get feedback and refine your ideas. Please submit your draft electronically via the course portal by midnight on Monday.
 
@@ -168,6 +179,7 @@ D
 ### Listen to a Talk in a Neuroscience Class – Neuroplasticity
 
 audio: canon-tk-201-audio.mp3
+image: canon-listening-image-woman-blonde-cardigan.png
 
 Man: Today we're exploring neuroplasticity, which means the brain's ability to reorganize itself by forming new neural connections throughout life. Neuroplasticity allows the brain to adapt in response to learning, experience, and other stimulation. This remarkable capacity for change is crucial for cognitive development and skill acquisition. There are two main types of neuroplasticity: structural and functional.
 Structural neuroplasticity involves changes in the physical structure of the brain, such as the growth of new neurons or the strengthening of synapses. Functional neuroplasticity, on the other hand, refers to changes in the brain's activity patterns, allowing different areas to take over functions previously managed by underperforming regions. For example, if a region responsible for language processing becomes less active, nearby or even distant areas may increase their activity to support language functions.
@@ -215,6 +227,7 @@ C
 ### Listen and Choose a Response – Questions 1-8
 
 1. Woman: Which bus goes to the airport?
+image: canon-listening-image-man-red-tshirt.png
 audio: canon-cr-459-audio.mp3
 A. Bus number 30.
 B. Jake might do it.
@@ -225,6 +238,7 @@ A
 [/ANSWER]
 
 2. Woman: Why is the gym closed?
+image: canon-listening-image-man-blue-jacket.png
 audio: canon-cr-461-audio.mp3
 A. Yesterday's storm caused damage.
 B. Be sure to shut down the equipment.
@@ -235,6 +249,7 @@ A
 [/ANSWER]
 
 3. Man: Could you proofread this document?
+image: canon-listening-image-man-red-tshirt.png
 audio: canon-cr-447-audio.mp3
 A. I should have time tomorrow.
 B. Every weekend over the past few months.
@@ -245,6 +260,7 @@ A
 [/ANSWER]
 
 4. Man: Do you mind if I take the aisle seat?
+image: canon-listening-image-man-blazer-and-tie.png
 audio: canon-cr-448-audio.mp3
 A. Everyone is seated.
 B. Not for me, thank you.
@@ -255,6 +271,7 @@ D
 [/ANSWER]
 
 5. Woman: Did you repair your bicycle yourself?
+image: canon-listening-image-woman-red-blouse.png
 audio: canon-cr-454-audio.mp3
 A. That brand has a good reputation.
 B. I took it to a professional.
@@ -265,6 +282,7 @@ B
 [/ANSWER]
 
 6. Woman: This café just opened for business, didn't it?
+image: canon-listening-image-woman-mint-shirt-glasses.png
 audio: canon-cr-458-audio.mp3
 A. Sure, right away.
 B. On the right.
@@ -275,6 +293,7 @@ D
 [/ANSWER]
 
 7. Man: How do you feel about the new marketing strategy?
+image: canon-listening-image-woman-pink-cardigan-smiling.png
 audio: canon-cr-449-audio.mp3
 A. I remember it well.
 B. I'm still thinking about it.
@@ -285,6 +304,7 @@ B
 [/ANSWER]
 
 8. Woman: Do we need to postpone the software training session?
+image: canon-listening-image-woman-green-polo-hands-on-hips.png
 audio: canon-cr-455-audio.mp3
 A. A compatibility issue.
 B. It's already been rescheduled.
@@ -297,6 +317,7 @@ B
 ### Listen to a Conversation – Presentation Preparation
 
 audio: canon-cn-158-audio.mp3
+image: canon-listening-image-pair-walking-green-shirt.png
 
 Woman: Are you all set for your presentation tomorrow?
 Man: Almost. I still need to finalize my slides and add a couple more visuals to make it engaging.
@@ -326,6 +347,7 @@ A
 ### Listen to an Announcement – Campus Composting
 
 audio: canon-an-090-audio.mp3
+image: canon-listening-image-woman-purple-top-arms-crossed.png
 
 Man: Environmentally minded students will be happy to know that compost collection bins have been placed next to every paper and plastic recycling receptacle in the student center food court. Now, any uneaten food can be placed into a compost bin. The contents of the bins are collected daily by agriculture students who are transforming our food waste into plant food through the process of composting. Please do your part to keep our campus sustainable through recycling and composting.
 
@@ -350,6 +372,7 @@ C
 ### Listen to a Talk in a Chemistry Class – Catalysts
 
 audio: canon-tk-200-audio.mp3
+image: canon-listening-image-man-white-shirt.png
 
 Woman: Today, I want to talk about a fascinating topic in chemistry: catalysts — substances that speed up chemical reactions without being used up. Think of them as helpful assistants that make reactions happen faster and more efficiently, while staying unchanged. This means they don't become part of the final product, so they can be reused again and again in multiple reactions.
 Catalysts are everywhere. In our bodies, enzymes act as natural catalysts, helping with digestion and metabolism. In industry, they're essential for making plastics, medicines, and fuels. What makes catalysts powerful is that they lower the energy needed for a reaction to happen. Imagine baking a cake: the recipe says to heat the oven to 400°F, but someone gives you a special pan that lets it bake perfectly at 300°F. That pan is like a catalyst — it helps the ingredients become a cake, a product, using less energy.

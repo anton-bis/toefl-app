@@ -5,6 +5,7 @@
 ### Listen to a Talk on a Physics Podcast – Questions 1-4
 
 audio: canon-tk-146-audio.mp3
+image: canon-listening-image-woman-mint-shirt-glasses.png
 
 Have you ever wondered why ice floats on water? It's a curious phenomenon that has puzzled scientists for centuries. Normally solids are denser than liquids, because their molecules are packed more closely together. But water has a unique molecular structure, and it behaves differently. As water molecules cool and form ice, they arrange themselves in a crystalline structure that occupies more space than when they are in liquid form. This arrangement causes ice to be less dense than liquid water, enabling it to float. But why is this important beyond just curiosity? Well, imagine a world where ice sank. Lakes and ponds would freeze from the bottom up, and this could have a huge impact on aquatic ecosystems. Aquatic life relies on ice forming at the surface, which creates an insulating layer that prevents the entire body of water from freezing. This insulation is vital for the survival of fish and other animals during harsh winters. Even if the top layer is frozen, they can survive in the water underneath. Floating ice, especially in polar regions, also reflects a significant amount of sunlight back into space. This helps regulate global temperatures. If ice sank, it wouldn't remain on the surface to reflect sunlight. It would disappear beneath the water, allowing more solar energy to be absorbed by the darker ocean or lake surfaces. This would lead to warmer water temperatures, accelerating global warming and disrupting climate patterns worldwide.
 
@@ -47,6 +48,7 @@ D
 ### Listen to a Talk in an Art History Class – Questions 1-4
 
 audio: canon-tk-009-audio.mp3
+image: canon-listening-image-woman-green-polo-hands-on-hips.png
 
 Before we begin, here's a little background. Leonardo da Vinci was an Italian artist and inventor who lived during the Renaissance, a period of renewed interest in science, art, and human knowledge. He is best known for painting such as the Mona Lisa, but he also studied anatomy, engineering, and mechanics, often combining these interests in his work. And today we'll talk about one of his lesser known works, his design of a robot. In 1495, Leonardo designed what we now call Leonardo's robot, or the mechanical knight. So, to be clear, this was long before the term robot entered our vocabulary. Leonardo was fascinated with human anatomy, not really surprising for a painter. And this fascination directly influenced his robotic design, a synthesis of his varied interests. Leonardo sketched an intricate human-like robot that would mimic human actions. The knight was meant to be wearing armour and was designed to move its arms, raise its visor, and even hug a person. This knight might not have been built during Leonardo's lifetime, but the designs highlight mechanical understanding that was remarkable for the period. They reveal an in-depth understanding of gears, pulleys, principles of weight distribution. These sketches made by Leonardo were actually rediscovered in the 1950s by a Leonardo scholar. This scholar studied these sketches, but it wasn't until 2002 that the most complete physical reconstruction of the robot was made. This robot was able to walk and wave, an incredible feat considering how long ago Leonardo created his sketches.
 
@@ -89,6 +91,7 @@ D
 ### Listen to a Talk on a Science Podcast – Questions 1-4
 
 audio: canon-tk-139-audio.mp3
+image: canon-listening-image-woman-yellow-top-hands-on-hips.png
 
 Let's talk a bit about bird migration. Migratory birds travel vast distances between their breeding and wintering grounds, often covering thousands of miles. These journeys are driven by the need to find suitable habitats with adequate food supplies and favorable climate conditions. One of the most remarkable aspects of migration is a bird's ability to navigate accurately over such long distances. Birds use a variety of navigational cues, such as the position of the sun, stars, and, incredibly, earth's magnetic field. Certain bird species have a special protein in their eyes that allows them to see magnetic fields, and this helps them stay on course. Migratory birds play key roles in ecosystems by dispersing seeds and controlling pests, so their decline can cause imbalances throughout food webs. Of course, a migration over hundreds or even thousands of miles will be fraught with risk. Obvious dangers include harsh weather conditions, predators, and the risk of exhaustion and starvation. Less obviously, human activities also pose significant threats to migratory birds. Habitat destruction, pollution, and climate change have led to a decline in many migratory bird populations. At night, light pollution can disorient birds that navigate by the stars, causing them to become lost or collide with buildings. Protecting key habitats and reducing light pollution are a few of the steps that can help safeguard migrating birds. Solutions include bird-friendly building design and programs that encourage turning off unnecessary lights during peak migration seasons.
 
@@ -131,6 +134,7 @@ B
 ### Listen to a Talk in an Art History Class – Questions 1-4
 
 audio: canon-tk-045-audio.mp3
+image: canon-listening-image-man-pink-shirt-glasses.png
 
 Listen to a talk in an art history class if you've ever looked at a Picasso painting and thought wait Is that a face or a guitar? You've already encountered the magic of Cubism This revolutionary movement shook up the art scene in the early 20th century It wasn't just a new style It was a complete reimagining of how we see and represent reality Artists like Pablo Picasso and George Braque broke away from the traditional rules of perspective and Instead chose to depict objects from multiple angles at once Imagine seeing every side of a coffee cup Top bottom and side all in a single image How this coffee cup is depicted? That's the kind of visual remix Cubism brought to the canvas At first people didn't know what to make of it critics called it chaotic even nonsensical But over time Cubism proved to be a game-changer Influencing not just painting and sculpture, but also music literature and architecture it encouraged creators to rethink structure narrative and form and to reconsider how we think about representation and abstraction and it paved the way for other art movements like modernism Modernism also embraced abstraction and conceptual depth though in somewhat different ways
 
@@ -173,6 +177,7 @@ C
 ### Listen to a Talk in a Psychology Class – Questions 1-4
 
 audio: canon-tk-144-audio.mp3
+image: canon-listening-image-man-purple-polo-glasses.png
 
 The concept of flow is a fascinating area of study in psychology. It refers to a state of complete immersion and engagement in an activity. It is characterized by a sense of losing oneself in an activity, where time seems to disappear and everything feels effortless. This state is often associated with high levels of performance and satisfaction. Flow occurs when a person's skill level is perfectly matched to the challenge at hand, creating a balance that leads to deep focus and enjoyment. Athletes often experience flow during peak performance moments, where they are fully absorbed in the game and executing actions seamlessly. Artists also report flow states when they are deeply engaged in the creative process. There are several key components to achieving flow. First, the activity must have clear goals and immediate feedback, allowing individuals to understand their progress and adjust their actions accordingly. Second, the person must be fully focused on the activity, minimizing distractions and interruptions. Third, there must be a sense of control over the activity, with the individual feeling capable of meeting the challenges presented. Flow has numerous benefits, including increased productivity, enhanced creativity and improved well-being. People who regularly experience flow are often happier and more fulfilled, as they spend time engaged in activities that are meaningful and enjoyable. However, achieving flow is not easy. It requires finding activities that match one's skill level to the appropriate level of challenge. Matching an activity with the requisite skill level can be challenging.
 
@@ -215,6 +220,7 @@ B
 ### Listen to a Talk in an Art History Class – Questions 1-4
 
 audio: canon-tk-047-audio.mp3
+image: canon-listening-image-woman-purple-top-arms-crossed.png
 
 When we think of the Renaissance, we often picture grand paintings and sculptures, but a lesser known art form also flourished during this period. Tapestry weaving. Tapestries were not only decorative pieces, but also served practical purposes, such as insulating the pulled stone walls of castles. Artists of the era used tapestries to depict intricate scenes from mythology, religion, and daily life, often incorporating vibrant colors and rich textures. An advantage of tapestries was their portability. Unlike frescoes, which were fixed to walls, tapestries could be rolled up and transported from one location to another, allowing their owners to display their wealth wherever they went. This portability also had a downside, however. Tapestries were susceptible to damage during transit. Even today, museums face challenges preserving these unique artworks due to their fragile nature. The creation of a tapestry was a labor-intensive process, requiring collaboration between designers, weavers, and dyers. Unlike paintings, which could be completed by a single artist, tapestries were team efforts, and it was common for a designer's sketches to be translated by skilled weavers into woven masterpieces. The intricate craftsmanship required to produce these artworks offers a glimpse into the collaborative spirit of the Renaissance era.
 
@@ -257,6 +263,7 @@ B
 ### Listen to a Talk in a Biology Class – Questions 1-4
 
 audio: canon-tk-034-audio.mp3
+image: canon-listening-image-man-shirt-and-tie.png
 
 Professor: I once saw a video of a lionfish with its intimidating long spikes. Then it suddenly turned into a snake. Well, it turns out I was actually watching a mimic octopus.
 Professor: The mimic octopus lives in relatively shallow ocean water, and it is the first animal known to show dynamic mimicry, which means it can shift quickly between multiple imitations.
@@ -305,6 +312,7 @@ C
 ### Listen to a Talk on a Music Podcast – Questions 1-4
 
 audio: canon-tk-141-audio.mp3
+image: canon-listening-image-man-blue-jacket.png
 
 Have you ever wondered how music influences our eating habits? Well, it turns out the kind of music playing in the background when we dine can significantly shape our culinary experience. Recent research has demonstrated that fast music, music with a rapid tempo, can make us eat more quickly while slower tunes encourage us to savor our meals. And you know, my doctor's been telling me eating slowly is good for digestion and health. It's important to chew the food well. Anyway, music isn't just about speed. It's about taste perception as well. For instance, a study found that high-pitched music can enhance the sweetness of a dish, while a lower pitch might accentuate its bitterness. Restaurants have started to take note of these findings and are curating playlists to improve their patrons' dining experiences. This auditory seasoning, as some call it, is becoming an essential part of the ambiance. Now, some argue that this manipulation can detract from the authenticity of the food experience. It can make diners more susceptible to overeating or misjudging the quality of their meal. This isn't just theory. Take the example of a high-end restaurant that experimented with soundscapes. By playing ocean sounds, they found that diners rated seafood dishes more favorably, feeling as if they were right by the sea. While this kind of thing might revolutionize dining, some diners may prefer a more genuine taste experience, free from any auditory influence.
 
@@ -347,6 +355,7 @@ C
 ### Listen to a Talk in an Archaeology Class – Questions 1-4
 
 audio: canon-tk-145-audio.mp3
+image: canon-listening-image-man-white-shirt.png
 
 When you think of archaeological fieldwork, you might picture people using tools to dig through dirt and uncover a variety of artefacts, like pottery and jewellery. You might think of a site like Ephesus, an ancient city located in western Turkey. By the way, some say that's the largest excavated site on earth. Ephesus includes massive remains from different time periods, including Roman, Greek and Byzantine periods, which are different civilizations spanning millennia. For example, at Ephesus, there are ruins of ancient Greek temples and Roman theatres. Other archaeological sites, though, are more difficult to reach. There's an entire subfield of archaeology that focuses on these sites. It's called underwater archaeology. Underwater archaeology is the study of human history through sites and artefacts found beneath the water's surface. This includes shipwrecks, submerged settlements, harbours and ports. Researchers have found all kinds of artefacts at underwater sites, including tools, pottery, coins and other objects. Because water can slow decay, especially of organic materials like wood or textiles, underwater sites often provide exceptionally well-preserved evidence of past human activity. One notable underwater site is the Uluburun shipwreck off the coast of Turkey, dating to about 3,000 years ago. Uluburun was discovered in 1982. Specialised diving and excavation techniques were used at this site. And archaeologists recovered cargo, including copper ingots and luxury goods. These artefacts shed light on ancient networks. They suggest that highly complex, multi-regional trade routes connecting Central Asia to Europe and Africa existed far earlier than we expected.
 
@@ -389,6 +398,7 @@ C
 ### Listen to a Talk in a Business Class – Questions 1-4
 
 audio: canon-tk-142-audio.mp3
+image: canon-listening-image-man-red-tshirt.png
 
 Why do some companies thrive while others with similar resources falter? Organizational agility might hold the key. Organizational agility is a company's ability to quickly adapt to market changes by making fast decisions, being flexible and responsive to customer needs and being able to reconfigure internal structures when needed. Take an example you're probably familiar with, a streaming media company that began as a DVT rental service. It successfully pivoted to online streaming just as internet speeds improved and later moved into producing original content. These shifts were strategic and fast. They allowed the company to stay ahead of consumer expectations and industry trends. Agility also means responding to customer demands. A well-known clothing retailer, for instance, designed its supply chain to move new styles from concept to store in just a few weeks. If a celebrity wears a bold new look, this retailer can have a similar item on shelves while competitors are still in the design phase. That kind of responsiveness keeps the brand relevant. Agility comes with hurdles like cultural resistance. In one case, a large industrial firm tried to adopt agile practices across its divisions. This meant forming cross-functional teams, groups made up of people from different departments like engineering, marketing and operations who would collaborate on shared goals. But many employees had spent decades in rigid hierarchies with clearly defined roles. Cross-functional teams felt chaotic and unfamiliar. This industrial firm had to invest in training to help employees understand that agility wasn't about abandoning structure, but about building smarter, more responsive systems.
 
@@ -431,6 +441,7 @@ A
 ### Listen to a Talk in a Literature Class – Questions 1-4
 
 audio: canon-tk-006-audio.mp3
+image: canon-listening-image-man-mint-shirt-glasses.png
 
 A common theme in literature is isolation, and that's what we'll explore today. Isolation can be a powerful motif reflecting the psychological effects of being separated from society. One of the most classic examples of isolation in literature is Mary Shelley's Frankenstein. In this novel, Victor Frankenstein's grotesque creation, The Creature, experiences profound isolation due to his monstrous appearance and the fear he instills in people. This isolation leads to anger and a desire for revenge, thus highlighting the detrimental effects of being ostracized. Another notable example is The Catcher in the Rye by JD Salinger. The protagonist, Holden Caulfield, feels disconnected from the world around him, and he struggles with alienation and loneliness. This social isolation is what drives Holden's actions and internal conflicts throughout the book. Yet another example of isolation in literature and one that ends badly is Herman Melville's Moby Dick. In this novel, Captain Ahab's obsessive, vengeful quest for the White Whale leads to his isolation. This obsession distances him from his crew as well as his humanity, and it propels him in his ship toward a destructive end. However, the portrayal of isolation in literature is not always negative. In Charlotte Bronte's Jane Eyre, the titular character experiences isolation at various points in her life, such as when she is sent to live with her unkind relatives, and later when she experiences loneliness at a boarding school. But Jane is resilient in the face of isolation, becoming strong and independent.
 
@@ -473,6 +484,7 @@ D
 ### Listen to a Talk on a History Podcast – Questions 1-4
 
 audio: canon-tk-143-audio.mp3
+image: canon-listening-image-woman-mint-shirt-glasses.png
 
 The Western Roman Empire, which flourished for about the first five centuries of the first millennium, is often celebrated for its engineering marvels. But one of its lesser known achievements is its contribution to urban planning. Roman towns were laid out with remarkable precision, often following a grid system which was quite advanced for its time. Streets intersected at right angles, dividing the city into organized blocks that made navigation easier and promoted efficient trade, communication, and administration. At the heart of every Roman city was the Forum, a multifunctional space that served as the civic, commercial, and social hub. It was the heart of public life, where citizens gathered for various activities ranging from political discussions to socializing. Surrounding it were carefully zoned areas, residential quarters, marketplaces, temples, and public buildings, each with a designated place in the urban fabric. This early form of zoning helped maintain order and efficiency. Romans also prioritized infrastructure. Roads were paved and well-drained, and public amenities like baths, latrines, and fountains were strategically placed to serve dense populations. Their cities were designed not just for grandeur but for functionality. Though that balance wasn't always perfect in poorer districts, overcrowded housing led to sanitation problems and fire hazards, revealing the limits of even the most advanced planning. Still, Roman urban design laid the groundwork for modern city planning. Concepts like grid layouts, centralized public spaces, and functional zoning traced their roots to these ancient innovations. The legacy of Roman urbanism lives on in many cities today.
 
@@ -515,6 +527,7 @@ A
 ### Listen to a Talk in a Biology Class – Questions 1-4
 
 audio: canon-tk-140-audio.mp3
+image: canon-listening-image-man-red-tshirt.png
 
 Earlier we talked about the horseshoe crab and how compounds from the horseshoe crab's blood have been critical for detecting bacterial contamination in medical products and in the manufacture of pharmaceuticals. Today, let's look at the blue-ringed octopus. This small creature, a little bigger than a ping-pong ball, carries one of the most potent venoms in the ocean. Tetrodotoxin Tetrodotoxin works by blocking sodium channels in nerve cells. Think of sodium channels as gates that allow electrical signals to travel along nerves. When tetrodotoxin shuts those gates, nerve impulses stop. Muscles can't contract and the prey becomes completely paralyzed. For the octopus, it's an elegant hunting strategy. It injects the venom into small crustaceans or fish and within moments they're immobilized. Now, someone always asks when I talk about this subject, what happens if the octopus injects itself with its own venom by accident? You know, with those eight arms? Well, the answer is they're unaffected by it. And by the way, octopuses aren't alone in this respect. For example, spiders are also protected from the toxins they produce. As it happens, both the blue-ringed octopus and spiders have evolved sodium channels with structural differences that prevent the toxin from working. They can carry their deadly compounds without risk to themselves. Getting back to the octopus and its venom, tetrodotoxin's ability to block nerve signals has huge medical potential. Researchers are exploring it for applications like pain management and also for treating certain neurological conditions.
 
@@ -557,6 +570,7 @@ B
 ### Listen to a Talk in an Art History Class – Questions 1-4
 
 audio: canon-tk-019-audio.mp3
+image: canon-listening-image-woman-pink-cardigan-smiling.png
 
 Listen to a talk in an art history class Jacob Lawrence was an African-American painter born in 1917 his paintings celebrated African-American culture and history Lawrence painted well-known black figures like Harriet Tubman Harriet Tubman had been an important African-American social activist before the painter's time Lawrence also painted everyday people and their struggles For example the migration series Lawrence frequently made series of paintings the migration series is 60 panels with captions that chronicle the great migration When many African-American families made the difficult move from the rural United States South up to northern cities in the early 1900s in the painting Lawrence used bold colors and strong diagonal shapes To create a sense of motion which is representative of many of his paintings He was only in his mid-20s when he completed the 60 panels quite an accomplishment for such a young artist Lawrence purposely used a style that appeared somewhat simple Unfortunately, this led to some critics saying his work such as the migration series was childlike or even crude However, you can see a very polished style in his even earlier works Which showed he was perfectly capable of a painting style that would satisfy snooty critics He chose to paint the way he did because he found this style more powerful and convincing
 
@@ -599,6 +613,7 @@ C
 ### Listen to an Announcement – Questions 1-2
 
 audio: canon-an-065-audio.mp3
+image: canon-listening-image-man-pink-shirt-glasses.png
 
 Attention residents, we have a few important reminders for you. First, please remember that quiet hours run from 11 p.m. to 8 a.m. daily. We've recently received several complaints about noise during this period. So while everyone should know the policy, we wanted to provide a gentle reminder. Also, we have experienced an increase in broken laundry machines lately, meaning even longer waits for an open machine. Please remember to empty your pockets and shake out everything before placing it in the wash.
 

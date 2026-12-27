@@ -5,6 +5,7 @@
 ### Listen and Choose a Response – Questions 1-12
 
 1. [AI 补题] Do you know when the job fair is? *（AI 补题）*
+image: canon-listening-image-woman-green-polo-hands-on-hips.png
 audio: canon-cr-052-audio.mp3
 A. I believe it's next week.
 B. Yes, I have time.
@@ -15,6 +16,7 @@ A
 [/ANSWER]
 
 2. [AI 补题] When is our group meeting? *（AI 补题）*
+image: canon-listening-image-woman-mint-shirt-glasses.png
 audio: canon-cr-058-audio.mp3
 A. Later on this afternoon.
 B. The study room is booked.
@@ -25,6 +27,7 @@ A
 [/ANSWER]
 
 3. [AI 补题] What did you think of the seminar? *（AI 补题）*
+image: canon-listening-image-man-purple-polo-glasses.png
 audio: canon-cr-056-audio.mp3
 A. The daycare on campus is wonderful.
 B. A lot of folks attended virtually.
@@ -35,6 +38,7 @@ C
 [/ANSWER]
 
 4. How can I enrol in the online course?
+image: canon-listening-image-woman-grey-blouse-skirt.png
 audio: canon-cr-062-audio.mp3
 A. There should be a link in the email.
 B. There are many computer engineering classes.
@@ -45,6 +49,7 @@ A
 [/ANSWER]
 
 5. [AI 补题] The concert starts at nine tonight. *（AI 补题）*
+image: canon-listening-image-woman-light-blue-shirt.png
 audio: canon-cr-055-audio.mp3
 A. Yes, I was the featured speaker.
 B. My biology class started at three p.m.
@@ -55,6 +60,7 @@ D
 [/ANSWER]
 
 6. [AI 补题] Are you going to the guest lecture on Friday? *（AI 补题）*
+image: canon-listening-image-woman-red-blouse.png
 audio: canon-cr-051-audio.mp3
 A. Yesterday.
 B. No, she searched for the answer online.
@@ -65,6 +71,7 @@ C
 [/ANSWER]
 
 7. [AI 补题] Where is the new student bookstore located? *（AI 补题）*
+image: canon-listening-image-woman-yellow-top-hands-on-hips.png
 audio: canon-cr-060-audio.mp3
 A. No, I already bought it.
 B. On the west campus.
@@ -75,6 +82,7 @@ B
 [/ANSWER]
 
 8. [AI 补题] What time does the orientation start? *（AI 补题）*
+image: canon-listening-image-man-blue-jacket.png
 audio: canon-cr-057-audio.mp3
 A. It was a very informative session.
 B. It'll start promptly at noon.
@@ -85,6 +93,7 @@ B
 [/ANSWER]
 
 9. [AI 补题] Why do you like your new apartment? *（AI 补题）*
+image: canon-listening-image-man-pink-shirt-glasses.png
 audio: canon-cr-061-audio.mp3
 A. It's close to my university.
 B. Yes, that's true.
@@ -95,6 +104,7 @@ A
 [/ANSWER]
 
 10. [AI 补题] Where do you usually practice with the team? *（AI 补题）*
+image: canon-listening-image-man-mint-shirt-glasses.png
 audio: canon-cr-059-audio.mp3
 A. We practice all the time there.
 B. Does that store have good sales?
@@ -105,6 +115,7 @@ A
 [/ANSWER]
 
 11. [AI 补题] I heard the campus cafe closed. Where did it go? *（AI 补题）*
+image: canon-listening-image-man-green-polo-pockets.png
 audio: canon-cr-053-audio.mp3
 A. I need to work over the weekend.
 B. It comes with a side of fries.
@@ -115,6 +126,7 @@ C
 [/ANSWER]
 
 12. [AI 补题] I'm thinking about taking a psychology course next semester. *（AI 补题）*
+image: canon-listening-image-man-shirt-and-tie.png
 audio: canon-cr-054-audio.mp3
 A. I would love to study there.
 B. It's a great place to get everything.
@@ -127,6 +139,7 @@ D
 ### Listen to a Conversation – Questions 13-14
 
 audio: canon-cn-013-audio.mp3
+image: canon-listening-image-pair-walking-and-talking.png
 
 Man: I'm off to lunch. I think I'll try out that new sushi restaurant.
 Woman: Really? I was there just last night. The sushi was incredibly fresh and tasty.
@@ -156,6 +169,7 @@ B
 ### Listen to a Conversation – Questions 15-16
 
 audio: canon-cn-011-audio.mp3
+image: canon-listening-image-pair-talking-long-blue-skirt.png
 
 Man: So, have you finished the gardening book? My roommate wants it next.
 Woman: I have, but I'm afraid I've misplaced it.
@@ -186,6 +200,7 @@ A
 ### Listen to a Conversation – Questions 17-18
 
 audio: canon-cn-012-audio.mp3
+image: canon-listening-image-pair-students-standing-grey-top.png
 
 Man: Have you booked the tickets for the sculpture garden yet?
 Woman: I'm working on it now. I'm trying to find out if there's a day when admission is free.
@@ -215,6 +230,7 @@ C
 ### Listen to an Announcement in a university dormitory – Questions 19-20
 
 audio: canon-an-010-audio.mp3
+image: canon-listening-image-woman-purple-top-arms-crossed.png
 
 Man: Attention, residents. Based on communications with the custodial staff, we felt it was necessary to provide a refresher on the dormitory policies for trash and recycling. Please be mindful of the separate bins for paper, plastic, glass, and trash, and don't forget to sort everything before you dispose of it. Cardboard boxes should be broken down and placed against the wall. Lastly, please be mindful of materials that cannot be recycled. Lists of the most common items have been posted on each floor.
 
@@ -239,6 +255,7 @@ B
 ### Listen to an Announcement in a classroom – Questions 21-22
 
 audio: canon-an-001-audio.mp3
+image: canon-listening-image-woman-blonde-cardigan.png
 
 Man: I have some updates regarding the schedule for your upcoming assignments. The deadline for your research paper has been extended to next Friday, giving you an extra week to incorporate my feedback on your outline. Additionally, the date for your group presentations has been moved to the following Monday to allow you more time to practice. These changes are intended to help reduce stress during a busy part of the semester. If you have questions, visit me during office hours or send me an email.
 
@@ -263,6 +280,7 @@ A
 ### Listen to an Announcement on the university radio station – Questions 23-24
 
 audio: canon-an-011-audio.mp3
+image: canon-listening-image-woman-purple-top-arms-crossed.png
 
 Man: Attention, students. Some notes for the upcoming essay contest. The theme for this year is innovation and technology, and your essays should be between fifteen hundred and two thousand words. Submit your entries by email by next Friday. If you need inspiration, you can read last year's winners, written about the theme art in nature, on the university website.
 
@@ -287,6 +305,7 @@ D
 ### Listen to a Talk in a music class – Questions 25-28
 
 audio: canon-tk-018-audio.mp3
+image: canon-listening-image-woman-pink-cardigan-smiling.png
 
 Professor: Have you ever listened to a piece of music and felt like you were transported somewhere else, maybe walking through a Brazilian street market, or climbing a misty mountain trail in China? That's the magic of musical borrowing, a practice where artists blend elements from different global traditions to create something fresh and emotionally resonant. Take bossa nova, for example. It's a genre that merges the laid back swing of United States jazz music with the rhythmic pulse of Brazilian samba. When you listen to bossa nova, it feels both familiar and new at the same time. But successful musical borrowing isn't just about mixing sounds, it's about respect. When artists draw from other cultures, they need to understand the traditions behind the music. Composer Tan Dun nails this in his score for the film Crouching Tiger, Hidden Dragon. He blends Chinese instruments like the erhu and the pipa with western orchestration. And not just superficially. The erhu's haunting tones and the pipa's intricate rhythms reflect centuries of Chinese musical storytelling. Tan Dun doesn't just borrow, he honors the culture, letting its emotional depth shine through. Of course, fusion isn't always seamless. Sometimes the mix feels forced, or the original meaning gets lost. But when it works, when the traditions truly speak to each other, it's proof that music can be a universal language, capable of bridging worlds and telling stories that transcend borders.
 
@@ -329,6 +348,7 @@ A
 ### Listen to a Talk in a marine biology class – Questions 29-32
 
 audio: canon-tk-001-audio.mp3
+image: canon-listening-image-man-red-tshirt.png
 
 Professor: Let's talk a little about sea otters and their importance to their own and indeed other ecosystems. We'll start with a few basic facts. The sea otter is a marine mammal often found along the coastal waters of the northern Pacific. It lacks the blubber of other marine mammals, like whales or seals. But it stays warm in icy waters thanks to its fur, which is the densest of any animal's. It also has unusually large lungs, two and a half times larger than those of similarly sized land mammals, and this helps it stay buoyant and dive efficiently. Sea otters have a loose flap of skin under each forearm that functions like a pocket, which they use for storing food and tools. That's right, tools. Sea otters are one of the few animals that use tools, using clam shells for digging and rocks to open clam shells. Now, wonderful as they may be, why care about sea otters? Because sea otters eat sea urchins, and sea urchins eat kelp. Kelp is a large seaweed that can grow up to thirty meters tall, providing food and shelter for a range of marine life. Kelp forests support a greater variety of marine life than almost any other ocean habitat. Kelp also grows very densely and acts as a natural buffer, protecting shorelines from storm damage. Finally, kelp forests are like rain forests in that they absorb and store carbon dioxide through photosynthesis, mitigating climate change and reducing ocean acidification.
 
@@ -373,6 +393,7 @@ B
 ### Listen and Choose a Response – Questions 1-3
 
 1. Where can I buy a ticket to the choir concert?
+image: canon-listening-image-man-blazer-and-tie.png
 audio: canon-cr-187-audio.mp3
 A. At the music building.
 B. I think she will like it.
@@ -383,6 +404,7 @@ A
 [/ANSWER]
 
 2. [AI 补题] Don't be late for dinner tonight. *（AI 补题）*
+image: canon-listening-image-woman-purple-cardigan-scarf.png
 audio: canon-cr-185-audio.mp3
 A. The show was great.
 B. Thanks, we've already been shopping.
@@ -393,6 +415,7 @@ D
 [/ANSWER]
 
 3. [AI 补题] How often do you go to the campus concerts? *（AI 补题）*
+image: canon-listening-image-man-maroon-sweater-glasses.png
 audio: canon-cr-186-audio.mp3
 A. I go twice a month!
 B. They often do.
@@ -405,6 +428,7 @@ A
 ### Listen to a Conversation – Questions 4-5
 
 audio: canon-cn-070-audio.mp3
+image: canon-listening-image-pair-walking-green-shirt.png
 
 Woman: I saw your photo of a mother duck with her chicks in the student magazine. That was amazing.
 Man: Oh, thanks. I was lucky to get that close to them.
@@ -434,6 +458,7 @@ A
 ### Listen to a Conversation – Questions 6-7
 
 audio: canon-cn-069-audio.mp3
+image: canon-listening-image-pair-talking-pink-top.png
 
 Man: I saw your photos from the Louvre Museum. Was it as amazing as people say?
 Woman: Yes, but honestly, it was overwhelming. We only had a few hours, and there's just too much to see in one visit.
@@ -463,6 +488,7 @@ D
 ### Listen to a Talk in an anthropology class – Questions 8-11
 
 audio: canon-tk-078-audio.mp3
+image: canon-listening-image-woman-orange-top-black-skirt.png
 
 Professor: Previously, we discussed the significance of pottery to ancient cultures, including pottery as an art form and pottery's crucial role in trade. Today, we'll focus on the development of pottery over time. One breakthrough was the invention of the potter's wheel around 3500 B.C.E. in Mesopotamia. Before this, pottery was shaped mostly by hand, which was slow and produced less uniform results. The potter's wheel allowed artisans to spin and shape the clay more quickly and evenly, making it possible to create symmetrical vessels with greater precision and speed. Firing technology also advanced. Early pots were fired in open pits, which limited temperature control, resulting in uneven or fragile pots. So kilns were developed, enclosed ovens that could reach higher and more consistent temperatures. These allowed for stronger, more durable pottery. Another advance was the updraft kiln, which directed heat upwards. By adjusting the airflow, potters could control how much oxygen reached the fire. This helped them produce pottery with specific colors, like red or black, depending on how the clay reacted to the firing atmosphere. Then, in ancient China, potters developed kilns that could reach very high temperatures. This allowed them to create stoneware and eventually porcelain. Porcelain is made from a special mix of fine clay and minerals, and must be fired at temperatures above twelve hundred degrees Celsius. The result is a smooth, white ceramic that is strong, lightweight, and slightly translucent. Porcelain was a major breakthrough because it was more durable and versatile than earlier pottery.
 
@@ -505,6 +531,7 @@ B
 ### Listen to a Talk in a literature class – Questions 12-15
 
 audio: canon-tk-079-audio.mp3
+image: canon-listening-image-man-red-tshirt.png
 
 Professor: A common theme in literature is isolation, and that's what we'll explore today. Isolation can be a powerful motif, reflecting the psychological effects of being separated from society. One of the most classic examples of isolation in literature is Mary Shelley's Frankenstein. In this novel, Victor Frankenstein's grotesque creation, the creature, experiences profound isolation due to his monstrous appearance and the fear he instills in people. This isolation leads to anger and a desire for revenge, thus highlighting the detrimental effects of being ostracized. Another notable example is The Catcher in the Rye by J.D. Salinger. The protagonist, Holden Caulfield, feels disconnected from the world around him, and he struggles with alienation and loneliness. This social isolation is what drives Holden's actions and internal conflicts throughout the book. Yet another example of isolation in literature, and one that ends badly, is Herman Melville's Moby Dick. In this novel, Captain Ahab's obsessive, vengeful quest for the white whale leads to his isolation. This obsession distances him from his crew as well as his humanity, and it propels him and his ship toward a destructive end. However, the portrayal of isolation in literature is not always negative. In Charlotte Bronte's Jane Eyre, the titular character experiences isolation at various points in her life, such as when she is sent to live with her unkind relatives, and later when she experiences loneliness at a boarding school. But Jane is resilient in the face of isolation, becoming strong and independent.
 

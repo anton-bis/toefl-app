@@ -5,6 +5,7 @@
 ### Listen to a Talk in a Business Class – Questions 1-4
 
 audio: canon-tk-041-audio.mp3
+image: canon-listening-image-woman-mint-shirt-glasses.png
 
 Today we're discussing the concept of dark stores. That is, retail centers that resemble warehouses and are usually located near city centers. Unlike traditional storefronts, they are not designed for walk-in customers, but function as fulfillment hubs optimized for rapid online delivery. The rise of dark stores has been fueled by the growing demand for online shopping, especially in urban areas where space is limited and rent is high. The main appeal of dark stores lies in their efficiency. By eliminating the traditional storefront, businesses can reduce overhead costs and pass savings on to consumers through lower prices. Their proximity to dense urban areas also allows for faster delivery times, meeting the expectations of customers who value speed and convenience. For instance, a company might deliver groceries in under an hour, giving it a major competitive advantage over traditional supermarkets. However, dark stores are not without drawbacks. Their expansion can contribute to the decline of traditional retail spaces, creating economic challenges for local businesses. Employment is another concern. While these centers generate jobs and logistics and delivery, they may reduce the number of customer-facing roles available in physical stores. Looking ahead, many experts predict that dark stores will continue to reshape the retail landscape. Some may adopt advanced automation, further reducing the need for human labor and potentially redefining the shopping experience itself. As with other technological shifts, the key challenge will be balancing efficiency with the broader social and economic implications of these changes.
 
@@ -47,6 +48,7 @@ C
 ### Listen to a Talk in a Social Sciences Class – Questions 1-4
 
 audio: canon-tk-040-audio.mp3
+image: canon-listening-image-woman-green-polo-hands-on-hips.png
 
 Have you ever wondered why certain urban neighborhoods flourish while others stagnate? A fascinating theory, known as the creative class, offers one explanation. Coined by sociologist Richard Florida, this concept suggests that cities with a high concentration of creative professionals, including artists, scientists, and entrepreneurs, tend to experience more significant economic growth and revitalization. The idea is that these individuals drive innovation and attract others like them, creating a vibrant dynamic atmosphere. However, it's important to note that such a transformation isn't without its drawbacks. When these creative hubs thrive economically, it can inadvertently lead to gentrification. That is, it can cause rising property values and living costs. This often displaces long-standing residents who can no longer afford to live in their own neighborhoods. This process can erode the unique cultural fabric that made the area attractive in the first place. Despite this, cities continue to pursue the creative class strategy. They invest in cultural infrastructure, like galleries and performance spaces, to lure creative professionals. Yet, critics argue that this focus on attracting the creative class might overshadow the needs of other community members, particularly those in lower income brackets. It's a delicate balancing act that cities must navigate carefully, fostering economic vitality while ensuring inclusivity and equity. So, next time you stroll through a bustling urban district filled with lively cafes and art installations, consider the multifaceted dynamics at play that underpin its success.
 
@@ -89,6 +91,7 @@ B
 ### Listen to a Talk in a Biology Class – Questions 1-4
 
 audio: canon-tk-130-audio.mp3
+image: canon-listening-image-woman-yellow-top-hands-on-hips.png
 
 Imagine an animal so well protected that even a hungry tiger walks away frustrated. Meet the Indian Pangolin, a nocturnal mammal covered in overlapping scales that act like a suit of armor. These scales are made of keratin, the same protein found in human fingernails. They're a powerful defense mechanism. When it encounters an enemy, the Pangolin performs volvation, curling into a tight ball, providing itself with an impenetrable shield. This remarkable use of volvation makes Pangolins exceptional among mammals. Few other creatures can achieve such a complete protective posture. Pangolins also have strong claws for digging and a long sticky tongue that can extend up to 25 centimeters, perfect for capturing ants and termites. They lack teeth, so instead of chewing, they grind their food in their stomach. Their stomach is lined with keratin plates, similar to their outer scales. These plates are extremely hard and work together with the contractions of the stomach to crush and grind captured prey. Now, although the Indian Pangolin's armor deters most predators, tigers, leopards and hyenas occasionally manage to pry them open. Still, the greatest threat to the Indian Pangolin is illegal hunting for scales and meat, which along with habitat destruction have pushed it toward endangered status. Why does this matter? Well, Pangolins are ecological guardians. By consuming millions of insects, they prevent pest outbreaks that could harm crops and forests. Their digging also helps air get into the soil, improving plant health. Losing Pangolins would disrupt these processes, creating ripple effects across various ecosystems.
 
@@ -131,6 +134,7 @@ D
 ### Listen to a Talk in a Chemistry Class – Questions 1-4
 
 audio: canon-tk-044-audio.mp3
+image: canon-listening-image-man-pink-shirt-glasses.png
 
 Back in 1938, a chemist named Roy Plunkett was working to create a new refrigerant, a new cooling substance. Plunkett was looking for an industrial refrigerant to replace the ones that existed at the time, which were toxic and flammable. Some, for example, could cause fatal poisoning if leaked. He was working with a gas called tetrafluoroethylene, or TFE, a highly flammable refrigerant. Plunkett stored TFE gas in cylinders, but one day he noticed that a cylinder of TFE no longer had gas in it. What was there? Well, powder. A solid. The TFE gas had solidified into this new powdery substance, polytetrafluoroethylene, or PTFE. What made PTFE remarkable was its almost unprecedented stability, its resistance to heat, chemicals, and friction. It reacted with other substances, making it ideal for industrial applications, like parts used in the aerospace industry, also medical devices and electronics. Eventually, PTFE began to be used in consumer products. Ever heard of Teflon, the non-stick coating on frying pans? That is PTFE, and it was used in homes around the world for many years. These days, you may be more likely to use stainless steel or cast iron cookware due to concerns with PTFE. Nevertheless, this is a classic example of serendipity in science. Plunkett wasn't trying to invent a non-stick surface, he stumbled upon it. This kind of discovery isn't rare. Scientists discovered x-rays, penicillin, and many other scientific and medical innovations while trying to do something else.
 
@@ -173,6 +177,7 @@ D
 ### Listen to a Talk in a Biology Class – Questions 1-4
 
 audio: canon-tk-038-audio.mp3
+image: canon-listening-image-man-purple-polo-glasses.png
 
 Professor: Trilobites were a group of ancient sea creatures. They're classified as arthropods. They're extinct now. Among modern animals, horseshoe crabs probably resemble trilobites the most. As arthropods, both trilobites and horseshoe crabs have segmented bodies, joints in their legs, and hard exoskeletons, kind of like shells. So we've known for years that trilobites had two compound eyes. There are different kinds of compound eyes, but for many trilobites, it meant that their eyes had thousands of tiny lenses. This is helpful for detecting motion, like noticing other creatures swimming around. Other types of compound eyes provided, say, sharper images, but having thousands of lenses was most common for trilobites. In a recent study, researchers examined a trilobite fossil that was damaged. Part of its head was missing. This allowed them to notice, in the middle of the trilobite's forehead, three tiny dark spots. They said, hmm, these don't seem random. In fact, the tiny spots are evidence of a median eye, that is, a third eye. Most arthropods have median eyes, which aren't really like compound eyes. They're simpler. But a median eye had never been found in trilobites before. Why? Well, researchers had believed it was only there during the larval stage, early in the development of a young trilobite, so researchers thought adult fossils wouldn't have it. But it would have been hidden underneath a thin, dark layer of shell, which was missing in this fossil. So you wouldn't see it in a fossil whose entire head was intact.
 
@@ -215,6 +220,7 @@ B
 ### Listen to a Talk in a Film Class – Questions 1-4
 
 audio: canon-tk-002-audio.mp3
+image: canon-listening-image-woman-purple-top-arms-crossed.png
 
 You're familiar with documentaries, non-fiction films that use things like interviews and news footage to tell a true story. Of course, they're likely to show the filmmaker's perspective. If the filmmaker has an axe to grind, that's the version of the story you'll learn. So, it's important to use caution before being too credulous about what you see in one. Documentaries have become much more popular over the last several years. It seems like every streaming service is showing them, and all the streaming services seem to be creating their own. One from a few years back, called My Octopus Teacher, was recognized for its high production value. My Octopus Teacher had a team of camera operators, editors, plus a compelling story and great music. On the other hand, we have ethnographic films. These are also non-fiction. But unlike documentaries, ethnographic films don't have such elaborate production. They're non-fiction films about people, particular cultures around the world. Forest of Bliss is one. Forest of Bliss is about daily life in a city in India. Now, researchers making ethnographic films might spend years living within a particular cultural group. This way, they learn about the everyday life of its people and integrate into the group. This enables them to make ethnographic films. They're more like research films than movies. They're not likely to have dramatic music or cinematography. Instead, they'll focus on everyday life and show the complexity of life while not trying to tell one particular story.
 
@@ -257,6 +263,7 @@ C
 ### Listen to a Talk on an Astronomy Podcast – Questions 1-4
 
 audio: canon-tk-043-audio.mp3
+image: canon-listening-image-man-shirt-and-tie.png
 
 I mean get this Pluto has a deep basin with three types of ice and New Horizons images suggest there's convection in the basin of ice With convection warmer ice rises to the surface then cools and sinks at the edge of the basin So the surface is continuously rejuvenating renewing itself Moreover under the basin of ice. There may be something astonishing a saltwater ocean Life could exist there. This means many neighbouring bodies in the Kuiper Belt could also have oceans and potentially be habitable
 
@@ -299,6 +306,7 @@ C
 ### Listen to a Talk on a Science Podcast – Questions 1-4
 
 audio: canon-tk-003-audio.mp3
+image: canon-listening-image-man-blue-jacket.png
 
 When we study ecosystems, we're not just looking at a collection of plants and animals scattered across the landscape We're diving into a dynamic web of interactions All of which shape the structure and function of the natural world One particularly fascinating concept within this field is that of Keystone species In architecture a Keystone is a central stone that locks an arch together Remove it and the arch collapses Similarly a Keystone species has a disproportionately large effect on its environment It cannot be removed without threatening the whole ecosystem A striking example is the gray wolf in Yellowstone National Park in the US In the early 20th century wolves were eradicated from the region due to widespread hunting through government predator control programs driven by concerns over livestock and human safety Without wolves elk populations, you probably know elk are a type of deer that wolves hunt and eat Um, the elk populations surged dramatically with their main predator gone And all these elk which eat many kinds of vegetation began overgrieving which suppressed the growth of trees and other plants in the area This destabilized the whole ecosystem Birds had fewer places to nest Mice and rabbits couldn't use plants to hide from predators And even bees had fewer flowers to feed from When wolves were reintroduced in the 1990s their presence reshaped the landscape Elk populations decreased which allowed plant and tree populations to recover And in turn all the animals who depended on them
 
@@ -341,6 +349,7 @@ A
 ### Listen to a Talk in a Music Class – Questions 1-4
 
 audio: canon-tk-042-audio.mp3
+image: canon-listening-image-man-white-shirt.png
 
 have you ever listened to a piece of music and felt like you were suddenly somewhere else Maybe walking through a Brazilian street market or climbing a misty mountain trail in China That's the magic of musical borrowing a practice where artists blend elements from different global traditions to create something fresh and Emotionally resonant take bossa nova for example It's a genre that merges the laid-back swing of United States jazz music with the rhythmic pulse of Brazilian Samba When you listen to bossa nova it feels both familiar and new at the same time But successful musical borrowing isn't just about mixing sounds. It's about respect When artists draw from other cultures, they need to understand the traditions behind the music Composer Tan Dun nails this in his score for the film Crouching Tiger, Hidden Dragon He blends Chinese instruments like the Erhu and pipa with Western orchestration, but not just for effect The Erhu's haunting tones and the pipa's intricate rhythms reflect centuries of Chinese musical storytelling Tan Dun doesn't just borrow he honors the culture letting its emotional depth shine through Of course fusion isn't always seamless Sometimes the mix feels forced or the original meaning gets lost But when it works when the traditions truly speak to each other It's proof that music can be a universal language capable of bridging worlds and telling stories that transcend borders
 
@@ -383,6 +392,7 @@ A
 ### Listen to a Talk in a History Class – Questions 1-4
 
 audio: canon-tk-037-audio.mp3
+image: canon-listening-image-man-red-tshirt.png
 
 Before we say any more about textile production, let's talk about the historical indigo trade. Indigo's a natural blue dye coming from the leaves of indigo fara plants. Today you see it most often in blue jeans. Indigo was a staple export for hundreds of years. There was a time when only rice was more valuable. The English began importing it during the early 1600s from India and British colonists started growing it in North America about a century later. Natural indigo nearly vanished from industrial use by the early 20th century after German chemists invented a synthetic indigo. Of course this was cheaper and more efficient in large scale production. And for decades the natural stuff survived only in niche applications and local traditions. Today indigo is back as a viable commercial crop in places like Bangladesh and the US. This is partly thanks to the fashion industry's efforts to be more environmentally sustainable and many now see natural indigo as a symbol of ethical consumption. Its value as a commodity also lies in its versatility. It's also used in cosmetics and food coloring. Farmers find it to be low maintenance with high returns. One hectare can yield thousands of kilograms of leaves. The economic incentive is clear. Minimal input, high output and growing international interest. That said, the traditional fermentation techniques for extracting the dye are extremely labor intensive, which makes natural indigo expensive. And some producers claiming natural methods still rely on harsh chemicals, which undermines the dye's eco-friendly reputation.
 
@@ -425,6 +435,7 @@ D
 ### Listen to a Talk in an Architecture Class – Questions 1-4
 
 audio: canon-tk-008-audio.mp3
+image: canon-listening-image-man-mint-shirt-glasses.png
 
 Construction materials have changed significantly over the centuries. The desire to employ more sustainable, more environmentally friendly building methods in recent years has led to advances in what we use for construction. For example, there's actually a new building in Amsterdam in the Netherlands whose structure is made with concrete that captures carbon from the atmosphere. And as you know, capturing atmospheric carbon helps mitigate global warming. However, a building technique doesn't need to be newly invented to be environmentally friendly. In fact, an ancient building technique involving the use of adobe bricks is making a comeback. So what's good about it? Well, for starters, adobe bricks are made from simple, natural materials. Clay, sand, water, and sometimes organic fibers. They're shaped and left to dry in the sun, which means we skip the energy-heavy manufacturing process. Pretty efficient, right? Adobe also has an amazing ability to regulate temperature. Its thermal mass absorbs heat during the day and slowly releases it at night. That means less need for air conditioning and more natural comfort. Adobe's insulation really shines in some places in the southwestern United States which experience huge temperature fluctuations and where native populations made adobe from local materials and used it thousands of years ago. Today's builders are rediscovering adobe as it blends tradition with sustainability. Using local materials cuts down on transportation costs and emissions. So, less need for transportation is another thing that makes adobe so eco-friendly.
 
@@ -467,6 +478,7 @@ D
 ### Listen to an Announcement – Questions 1-2
 
 audio: canon-an-062-audio.mp3
+image: canon-listening-image-woman-mint-shirt-glasses.png
 
 Attention, students! I'd like to provide instructions for using the new printing system in the computer lab. Starting next week, you will be able to run print jobs by scanning your student ID at the printer. You will no longer need to log in to a separate website to do so. This change is designed to streamline printing and reduce waste. Training sessions on the new system will be held on Monday and Wednesday. Attendance is required for student workers and recommended for everyone else.
 
